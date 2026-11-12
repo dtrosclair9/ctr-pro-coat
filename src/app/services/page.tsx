@@ -1,0 +1,64 @@
+import Link from 'next/link'
+import Breadcrumbs from '@/components/Breadcrumbs'
+import Schema from '@/components/Schema'
+import CtaBand from '@/components/CtaBand'
+import { site, services, cityPages } from '@/config/site'
+import { pageMeta } from '@/lib/meta'
+import { getServicePage } from '@/lib/content'
+
+export const metadata = pageMeta({
+  title: 'Coating, Tint & Detailing Services',
+  description: 'Ceramic coating from $1,499, window tinting, paint correction, auto detailing, boat ceramic coating and overspray removal at CTR Pro Coat in Lockport, LA.',
+  path: '/services',
+})
+
+export default function ServicesIndex() {
+  const items = services.map((s) => ({ ...s, page: getServicePage(s.key) }))
+  return (
+    <>
+      <Schema
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'ItemList',
+          name: 'CTR Pro Coat services',
+          itemListElement: items.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.nav, url: `${site.url}${s.href}` })),
+        }}
+      />
+      <section className="bg-paper">
+        <div className="wrap py-12 md:py-16">
+          <Breadcrumbs items={[{ href: '/', label: 'Home' }, { href: '/services', label: 'Services' }]} />
+          <h1 className="h1 mt-8">Auto Protection &amp; Detailing Services in Lockport, LA</h1>
+          <p className="mt-5 max-w-2xl text-lg">Everything we do at the shop on LA-1, from System X ceramic coating and window tint to emergency oil overspray cleanup for plant parking lots.</p>
+        </div>
+      </section>
+      <section className="section bg-white">
+        <ul className="wrap border-t border-coal/20">
+          {items.map((s, i) => (
+            <li key={s.key} className="border-b border-coal/20">
+              <div className="grid gap-4 py-8 md:grid-cols-[56px_1fr_220px] md:items-start md:gap-8">
+                <span className="font-display text-2xl font-extrabold text-red-dark" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                <div>
+                  <h2 className="h3 md:text-2xl"><Link href={s.href} className="hover:underline">{s.nav}</Link></h2>
+                  <p className="mt-2 max-w-2xl">{s.page?.intro}</p>
+                </div>
+                <div className="md:text-right">
+                  {s.page?.price ? <p className="font-semibold">{s.page.price.label} {s.page.price.amount}</p> : <p className="font-semibold">Quoted after we see it</p>}
+                  <Link href={s.href} className="link mt-2 inline-block">Details</Link>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div className="wrap mt-12">
+          <h2 className="h3">Near you</h2>
+          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3">
+            {cityPages.map((c) => (
+              <li key={c.slug}><Link className="link" href={`/services/${c.slug}`}>{c.service === 'ceramic-coating' ? 'Ceramic coating' : 'Window tinting'} in {c.city}</Link></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+      <CtaBand heading="Not sure which service you need?" body="Call the shop and describe the vehicle. We will tell you what it needs and what it does not." />
+    </>
+  )
+}
