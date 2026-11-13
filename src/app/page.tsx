@@ -44,21 +44,26 @@ export default function Home() {
 
       {/* HERO */}
       <section className="on-dark bg-ink text-white">
-        <div className="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-[1fr_414px] lg:items-center lg:gap-16">
-          <div>
-            <span className="rule-red" aria-hidden="true" />
-            <p className="label mt-5 text-silver">{home.eyebrow}</p>
-            <h1 className="h1 mt-4">{home.h1}</h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted md:text-xl">{home.intro}</p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href={site.booking} className="btn-red" target="_blank" rel="noopener">Book Online</a>
-              <a href={site.phoneHref} className="btn-ghost-dark">Call the Shop: {site.phone}</a>
-              <Link href="/contact" className="self-center font-semibold text-white underline underline-offset-4 sm:ml-2">Request a quote</Link>
+        {/* Hero layout: Codex art direction, hero loop round 2 (research/codex/hero-loop/round2.json) */}
+        <div className="wrap py-12 lg:py-16">
+          <span className="block h-1 w-14 bg-red" aria-hidden="true" />
+          <p className="mt-5 text-xs font-bold uppercase leading-4 tracking-[1.5px] text-silver">{home.eyebrow}</p>
+          <div className="mt-5 grid gap-10 lg:grid-cols-[minmax(0,1fr)_414px] lg:items-start lg:gap-16">
+            <div>
+              <h1 className="font-display text-[40px] font-extrabold leading-[1.08] md:text-[56px] lg:text-[72px] lg:leading-[72px] lg:tracking-[-1.8px]">
+                <span className="lg:block">Ceramic Coating </span>
+                <span className="lg:block">&amp; Window Tinting </span>
+                <span className="lg:block">in Lockport, LA</span>
+              </h1>
+              <p className="mt-6 max-w-[640px] text-lg leading-7 text-muted">{home.intro}</p>
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+                <a href={site.booking} className="btn-red" target="_blank" rel="noopener">Book Online</a>
+                <a href={site.phoneHref} className="btn-ghost-dark">Call the Shop: {site.phone}</a>
+              </div>
             </div>
-            <p className="mt-6 text-[15px] font-semibold text-silver">{home.heroServiceLine}</p>
-          </div>
-          <div className="mx-auto w-full max-w-[414px] lg:mx-0">
-            <Sq k="ctrVan" size={414} priority />
+            <div className="mx-auto w-full max-w-[414px] lg:mx-0 lg:mt-2">
+              <Sq k="challengerFront" size={414} priority />
+            </div>
           </div>
         </div>
       </section>
@@ -67,7 +72,7 @@ export default function Home() {
       <section className="border-b border-coal/15 bg-paper" aria-label="At a glance">
         <ul className="wrap grid grid-cols-2 lg:grid-cols-4">
           {home.trust.map((t, i) => (
-            <li key={t} className={`py-5 pr-4 text-[15px] font-semibold leading-snug md:text-base ${i > 0 ? 'lg:border-l lg:border-coal/20 lg:pl-6' : ''} ${i % 2 === 1 ? 'border-l border-coal/20 pl-4 lg:pl-6' : ''}`}>
+            <li key={t} className={`py-5 pr-4 text-[15px] font-semibold leading-snug md:text-base ${i > 0 ? 'lg:border-l lg:border-coal/20 lg:pl-6' : ''} ${i % 2 === 1 ? 'border-l border-coal/20 pl-4 lg:pl-6' : ''} ${i >= 2 ? 'border-t border-coal/20 lg:border-t-0' : ''}`}>
               {t}
             </li>
           ))}
@@ -161,7 +166,7 @@ export default function Home() {
             <Link href="/gallery" className="font-semibold text-white underline underline-offset-4">View the full gallery</Link>
           </div>
           <ul className="mt-10 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4">
-            {(['corvetteHex', 'blackHood', 'challengerFront', 'mustangHex', 'blackjackHull', 'porscheSide', 'semiChrome', 'genesisInterior'] as PhotoKey[]).map((k) => (
+            {(['corvetteHex', 'blackHood', 'cadillacGrille', 'mustangHex', 'blackjackHull', 'porscheSide', 'semiChrome', 'genesisInterior'] as PhotoKey[]).map((k) => (
               <li key={k} className="max-w-[300px]">
                 <Sq k={k} size={300} />
               </li>

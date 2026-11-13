@@ -8,7 +8,7 @@ export const home = {
   eyebrow: 'Lockport, Louisiana · LA-1',
   h1: 'Ceramic Coating & Window Tinting in Lockport, LA',
   intro:
-    'CTR Pro Coat is a ceramic coating and window tinting shop on LA-1 in Lockport. We coat cars, trucks and boats with System X, tint to Louisiana law, correct paint, detail interiors, and take emergency calls when a plant lot full of vehicles gets hit with oil overspray.',
+    'System X ceramic coating, window tinting and paint correction for cars, trucks and boats. Visit our shop on LA-1 in Lockport.',
   heroServiceLine: 'Ceramic coating · Window tinting · Paint correction · Detailing · Boats · Overspray',
   trust: [
     'System X ceramic coating from $1,499',
