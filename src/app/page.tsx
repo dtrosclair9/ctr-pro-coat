@@ -44,7 +44,7 @@ export default function Home() {
 
       {/* HERO */}
       <section className="on-dark bg-ink text-white">
-        <div className="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-[1fr_512px] lg:items-center lg:gap-16">
+        <div className="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-[1fr_414px] lg:items-center lg:gap-16">
           <div>
             <span className="rule-red" aria-hidden="true" />
             <p className="label mt-5 text-silver">{home.eyebrow}</p>
@@ -56,23 +56,10 @@ export default function Home() {
               <Link href="/contact" className="self-center font-semibold text-white underline underline-offset-4 sm:ml-2">Request a quote</Link>
             </div>
             <p className="mt-6 text-[15px] font-semibold text-silver">{home.heroServiceLine}</p>
-            {/* mobile thumbnails */}
-            <ul className="mt-8 grid grid-cols-3 gap-3 lg:hidden" aria-label="Recent work">
-              {(['f250Front', 'seacatHull', 'semiWheelsRed'] as PhotoKey[]).map((k) => (
-                <li key={k}><Sq k={k} size={140} /></li>
-              ))}
-            </ul>
           </div>
-          <figure className="hidden lg:block">
-            <div className="grid grid-cols-[336px_160px] gap-4">
-              <Sq k="f250Front" size={336} priority />
-              <div className="grid grid-rows-2 gap-4">
-                <Sq k="seacatHull" size={160} priority />
-                <Sq k="semiWheelsRed" size={160} priority />
-              </div>
-            </div>
-            <figcaption className="mt-3 text-sm text-muted">Black F-250 under the hexagon lights, a Sea Cat hull, and polished semi wheels. All real CTR Pro Coat work.</figcaption>
-          </figure>
+          <div className="mx-auto w-full max-w-[414px] lg:mx-0">
+            <Sq k="f250Front" size={414} priority />
+          </div>
         </div>
       </section>
 
@@ -177,7 +164,6 @@ export default function Home() {
             {(['corvetteHex', 'blackHood', 'challengerFront', 'mustangHex', 'blackjackHull', 'porscheSide', 'semiChrome', 'genesisInterior'] as PhotoKey[]).map((k) => (
               <li key={k} className="max-w-[300px]">
                 <Sq k={k} size={300} />
-                <p className="mt-2 text-sm text-silver">{photos[k].alt.replace(/ (at|in|inside|outside) (the )?CTR Pro Coat.*$/i, '')}</p>
               </li>
             ))}
           </ul>

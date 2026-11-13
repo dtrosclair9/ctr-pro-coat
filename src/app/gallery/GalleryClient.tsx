@@ -36,7 +36,6 @@ export default function GalleryClient({ items }: { items: Item[] }) {
             <button type="button" onClick={() => setIdx(i)} className="block w-full text-left" aria-label={`Open photo: ${p.alt}`}>
               <Image src={p.src} alt={p.alt} width={414} height={414} sizes="(min-width: 1024px) 300px, (min-width: 768px) 33vw, 50vw" className="photo" />
             </button>
-            <p className="mt-2 text-sm text-silver">{p.alt}</p>
           </li>
         ))}
       </ul>
@@ -44,7 +43,6 @@ export default function GalleryClient({ items }: { items: Item[] }) {
         {idx !== null && (
           <div>
             <Image src={items[idx].src} alt={items[idx].alt} width={414} height={414} className="mx-auto block w-full max-w-[414px]" sizes="414px" />
-            <p className="mt-3 text-sm text-silver">{items[idx].alt}</p>
             <div className="mt-4 flex items-center justify-between gap-2">
               <button type="button" onClick={() => step(-1)} className="btn-ghost-dark">Previous</button>
               <button type="button" onClick={close} className="btn-white">Close</button>
