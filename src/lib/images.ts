@@ -6,6 +6,7 @@ export type Photo = { src: string; alt: string }
 const p = (file: string, alt: string): Photo => ({ src: `/images/work/${file}.jpg`, alt })
 
 export const photos = {
+  ctrVan: p('ctr-pro-coat-wrapped-van', 'CTR Pro Coat work van with the red and black ceramic coating wrap'),
   corvetteHex: p('red-corvette-c8-hex-bay', 'Red C8 Corvette under the hexagon light ceiling at CTR Pro Coat in Lockport'),
   corvetteOutdoor: p('red-corvette-c8-front-outdoor', 'Front of a red C8 Corvette parked outside the CTR Pro Coat shop'),
   mustangHex: p('blue-mustang-gt-hex-bay', 'Blue Ford Mustang GT in the CTR Pro Coat bay with the honeycomb lights reflected in the paint'),

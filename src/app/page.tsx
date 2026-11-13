@@ -58,7 +58,7 @@ export default function Home() {
             <p className="mt-6 text-[15px] font-semibold text-silver">{home.heroServiceLine}</p>
           </div>
           <div className="mx-auto w-full max-w-[414px] lg:mx-0">
-            <Sq k="f250Front" size={414} priority />
+            <Sq k="ctrVan" size={414} priority />
           </div>
         </div>
       </section>
