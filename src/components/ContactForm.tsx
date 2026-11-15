@@ -5,7 +5,7 @@ import { site } from '@/config/site'
 
 // Formspree endpoint: create the form under daynetrosclair@icloud.com (testing),
 // then switch the form's recipient to ctrprocoat@gmail.com before launch.
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/FORMSPREE_ID'
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mdegegzl'
 
 type FormState = 'idle' | 'loading' | 'success' | 'error'
 
