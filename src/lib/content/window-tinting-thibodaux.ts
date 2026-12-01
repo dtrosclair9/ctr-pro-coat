@@ -70,7 +70,7 @@ export const windowTintingThibodaux: ServicePageContent = {
       },
       {
         name: 'Install, final check, keys back',
-        text: 'Once the film is on, we look it over with you, hand you the keys and go over how long to keep the windows closed.',
+        text: 'Once the film is on, we hand you the keys and tell you how long to keep the windows closed.',
       },
     ],
   },

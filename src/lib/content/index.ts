@@ -32,7 +32,7 @@ const TITLES: Record<string, string> = {
   'window-tinting': 'Window Tinting',
   'paint-correction': 'Paint Correction',
   'auto-detailing': 'Auto Detailing',
-  'boat-ceramic-coating': 'Boat Ceramic Coating',
+  'boat-ceramic-coating': 'Marine Ceramic Coating',
   'overspray-removal-louisiana': 'Overspray Removal',
   'emergency-oil-overspray-removal-louisiana': 'Emergency Oil & Fallout Removal',
   'ceramic-coating-houma-la': 'Ceramic Coating in Houma',

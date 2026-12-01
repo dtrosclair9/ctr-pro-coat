@@ -8,7 +8,7 @@ import { getServicePage } from '@/lib/content'
 
 export const metadata = pageMeta({
   title: 'Coating, Tint & Detailing Services',
-  description: 'Ceramic coating from $1,499, window tinting, paint correction, auto detailing, boat ceramic coating and overspray removal at CTR Pro Coat in Lockport, LA.',
+  description: 'Ceramic coating from $1,499, window tinting, paint correction, auto detailing, marine ceramic coating and overspray removal at CTR Pro Coat in Lockport, LA.',
   path: '/services',
 })
 
@@ -28,7 +28,7 @@ export default function ServicesIndex() {
         <div className="wrap py-12 md:py-16">
           <Breadcrumbs items={[{ href: '/', label: 'Home' }, { href: '/services', label: 'Services' }]} />
           <h1 className="h1 mt-8">Auto Protection &amp; Detailing Services in Lockport, LA</h1>
-          <p className="mt-5 max-w-2xl text-lg">Everything we do at the shop on LA-1, from System X ceramic coating and window tint to emergency oil overspray cleanup for plant parking lots.</p>
+          <p className="mt-5 max-w-2xl text-lg">Everything we do at the shop on LA-1, from ceramic coating and window tint to emergency oil overspray cleanup for plant parking lots.</p>
         </div>
       </section>
       <section className="section bg-white">

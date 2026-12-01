@@ -49,7 +49,7 @@ export const localBusinessSchema = {
     { '@type': 'AdministrativeArea', name: 'Terrebonne Parish' },
     { '@type': 'State', name: 'Louisiana' },
   ],
-  knowsAbout: ['Ceramic coating', 'System X ceramic coating', 'Window tinting', 'Paint correction', 'Auto detailing', 'Boat ceramic coating', 'Overspray removal', 'Industrial fallout removal'],
+  knowsAbout: ['Ceramic coating', 'Window tinting', 'Paint correction', 'Auto detailing', 'Marine ceramic coating', 'Overspray removal', 'Industrial fallout removal'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'CTR Pro Coat services',

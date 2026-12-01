@@ -6,15 +6,15 @@ export const paintCorrection: ServicePageContent = {
   service: "Paint Correction",
   metaTitle: "Paint Correction in Lockport, LA",
   metaDescription:
-    "Paint correction in Lockport, LA for swirl marks, light scratches, haze and water spot etching. Machine polishing before System X ceramic coating. Call us.",
+    "Paint correction in Lockport, LA for swirl marks, light scratches, haze and water spot etching. Machine polishing on its own or before a ceramic coating.",
   h1: "Paint Correction in Lockport, LA",
   eyebrow: "Swirl and Scratch Removal",
   intro:
-    "Paint correction is machine polishing that levels the clear coat to take out swirl marks, light scratches and haze. Most owners never notice how swirled their paint is until someone points it out in good light. We correct paint on cars, trucks and SUVs from around Lafourche and Terrebonne at our Lockport shop, and it is the prep step before a ceramic coating.",
+    "Paint correction is machine polishing that levels the clear coat to take out swirl marks, light scratches and haze. Most owners never notice how swirled their paint is until someone points it out in good light. We correct paint on cars, trucks and SUVs from around Lafourche and Terrebonne at our Lockport shop. Plenty of owners book it on its own to bring the gloss back, and it is also the prep step before a ceramic coating.",
   heroFacts: [
     "Machine polishing in our Lockport shop",
     "Single-stage and multi-stage correction",
-    "Prep step for System X ceramic coating",
+    "On its own or before ceramic coating",
     "Cars, trucks and SUVs",
   ],
   sections: [
@@ -58,9 +58,9 @@ export const paintCorrection: ServicePageContent = {
       ],
     },
     {
-      h2: "Paint correction before ceramic coating",
+      h2: "Paint correction with or without ceramic coating",
       body: [
-        "Paint correction and ceramic coating go together at our shop. A coating seals whatever is on the paint, so we polish out the swirls first and coat the clean surface second.",
+        "You can book paint correction on its own or with a ceramic coating. When a vehicle is getting coated, the correction comes first, because a coating seals whatever is on the paint.",
         "Coating over swirled paint just preserves the swirls under a glossy layer. Correction first means the finish you see at pickup is the finish the coating protects. If you only want correction for now, we do that too, and you can come back for coating later.",
       ],
     },
@@ -69,7 +69,7 @@ export const paintCorrection: ServicePageContent = {
       body: [
         "Corrected paint stays swirl-free only as long as the washing stays gentle. The same brush wash that put the swirls there will put them back in a few trips, so the way you wash afterward matters as much as the polishing.",
         "Use two buckets, one with soap and one for rinsing the mitt, so the grit you pull off the lower panels does not go back onto the hood. Rinse heavy mud off a truck with a hose before touching it with a mitt. Dry with a clean microfiber towel or a leaf blower, and keep a separate towel for wheels.",
-        "A ceramic coating on top of fresh correction makes this easier. Dirt releases faster from coated paint, so you rub less and scratch less. Ask about adding System X when you bring the vehicle in.",
+        "A ceramic coating on top of fresh correction makes this easier. Dirt releases faster from coated paint, so you rub less and scratch less. Ask about adding a ceramic coating when you bring the vehicle in.",
       ],
     },
     {
@@ -96,12 +96,12 @@ export const paintCorrection: ServicePageContent = {
     h2: "Our paint correction process",
     steps: [
       {
-        name: "Find every defect",
-        text: "We go around the paint with you and mark the swirls, scratches and etching so you know what we are working on.",
-      },
-      {
         name: "Strip the surface clean",
         text: "A hand wash, iron remover and clay bar pull off grime and bonded fallout that would otherwise get dragged around by the polisher.",
+      },
+      {
+        name: "Find every defect",
+        text: "Under the shop's LED lights we mark the swirls, scratches and etching that need attention.",
       },
       {
         name: "Dial in a test spot",
@@ -150,7 +150,7 @@ export const paintCorrection: ServicePageContent = {
     "boat-ceramic-coating",
   ],
   cta: {
-    h2: "Bring it by for a paint inspection",
-    body: "Pull into the shop at 5609 LA-1 in Lockport or call (985) 258-1414. We will look over your paint and tell you what level of correction it needs.",
+    h2: "Get a paint correction quote",
+    body: "Call (985) 258-1414 or pull into the shop at 5609 LA-1 in Lockport, and we will tell you what level of correction your paint needs.",
   },
 }

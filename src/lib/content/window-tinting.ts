@@ -84,7 +84,6 @@ export const windowTinting: ServicePageContent = {
       'Help picking a film type and shade that fits Louisiana law and how you use the vehicle',
       'Glass cleaned and prepped, with old film and adhesive removed if needed',
       'Film cut to fit each window on your vehicle',
-      'A look at the finished windows with you before you leave',
       'The installer label Louisiana requires on the driver side window',
       'Aftercare instructions for the first week',
     ],
@@ -105,8 +104,8 @@ export const windowTinting: ServicePageContent = {
         text: 'We clean every window, strip old film if there is any, and lay the new film inside the shop away from wind and dust.',
       },
       {
-        name: 'Walkaround and aftercare',
-        text: 'We look over the finished windows with you and explain how long to keep them up.',
+        name: 'Aftercare',
+        text: 'We tell you how long to keep the windows up after the film goes on.',
       },
     ],
   },

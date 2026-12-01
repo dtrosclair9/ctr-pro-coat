@@ -41,10 +41,10 @@ export default function AboutPage() {
             <p>The bay inside has black walls, a checkered floor and a full hexagon LED ceiling. Those lights show every swirl mark, scratch and high spot in a finish, which is what you want while you are correcting and coating paint. The honeycomb reflection you see in our photos is that ceiling, sitting in clear coat that has been polished flat.</p>
             <p>The vehicles are the ones you see on LA-1 every day: pickups that haul a boat on weekends, SUVs that sit in the sun all summer, work trucks with mud in the carpet. We also coat bass boats, bay boats and center consoles, and polish and detail semi trucks and tankers.</p>
             <h2 className="h2 mt-12">What we work on</h2>
-            <p className="mt-5">System X ceramic coating is the center of the business. It starts at $1,499 and carries a lifetime warranty with yearly maintenance. Around it we do window tinting to Louisiana law, paint correction, full interior and exterior detailing, and boat coating.</p>
+            <p className="mt-5">Ceramic coating is the center of the business. It starts at $1,499 with the glass, trim and wheel faces included, and it carries a lifetime warranty with yearly maintenance. Around it we do window tinting to Louisiana law, paint correction, full interior and exterior detailing, and marine ceramic coating.</p>
             <p>We also remove overspray. That covers the paint mist from a neighbor&apos;s house job, concrete splatter from a road crew, and the larger calls, like the refinery incident where roughly 100 employee vehicles were sprayed with oil and we spent about a month cleaning them.</p>
             <h2 className="h2 mt-12">The other business in the building</h2>
-            <p className="mt-5">If you need a lift kit, suspension, engine work or wheels and tires, that is <a href={site.sister.url} className="link">Elite Custom Automotive</a>. Same owner, same address, different specialty. If your truck is in the building for work at Elite, ask about coating or tint while it is there.</p>
+            <p className="mt-5">Colin also owns <a href={site.sister.url} className="link">Elite Custom Automotive</a>, in the same building. Elite handles tires, oil changes, lift kits, suspension and engine work, and CTR handles coating, tint and detailing, so the building works as a one-stop shop. If your truck is in for work at Elite, ask about coating or tint while it is there.</p>
           </div>
           <div className="space-y-4 self-start">
             <Image src={photos.bulletWide.src} alt={photos.bulletWide.alt} width={414} height={414} sizes="336px" className="photo border border-coal/10" />
@@ -60,7 +60,7 @@ export default function AboutPage() {
         </div>
       </section>
       <Faq faqs={faqs} heading="About the shop" />
-      <CtaBand heading="Bring your vehicle by the shop" body="Call (985) 258-1414 to set a time. We will look at the paint with you and quote the work." />
+      <CtaBand heading="Bring your vehicle by the shop" body="Call (985) 258-1414 with what you drive and what you want done, and we will give you a price and a day." />
     </>
   )
 }

@@ -76,7 +76,6 @@ export const oversprayRemoval: ServicePageContent = {
       'Solvent work where it is safe for the finish',
       'Machine polishing where specks have marked the clear coat',
       'Wheel and exterior trim cleaning',
-      'A walkaround with you at pickup',
     ],
   },
   process: {

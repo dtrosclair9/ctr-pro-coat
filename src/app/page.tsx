@@ -55,7 +55,12 @@ export default function Home() {
                 <span className="lg:block">&amp; Window Tinting </span>
                 <span className="lg:block">in Lockport, LA</span>
               </h1>
-              <p className="mt-6 max-w-[640px] text-lg leading-7 text-muted">{home.intro}</p>
+              <ul className="mt-6 space-y-2 text-lg font-semibold leading-7">
+                {home.heroServices.map((s) => (
+                  <li key={s} className="flex items-center gap-3"><span className="h-2 w-2 shrink-0 bg-red" aria-hidden="true" />{s}</li>
+                ))}
+              </ul>
+              <p className="mt-5 max-w-[640px] text-lg leading-7 text-muted">{home.heroVisit} <a href={site.directions} className="text-white underline underline-offset-4">{site.address.street}, {site.address.city}, {site.address.state}</a> · <a href={site.phoneHref} className="text-white underline underline-offset-4">{site.phone}</a></p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <a href={site.booking} className="btn-red" target="_blank" rel="noopener">Book Online</a>
                 <a href={site.phoneHref} className="btn-ghost-dark">Call the Shop: {site.phone}</a>
@@ -105,23 +110,6 @@ export default function Home() {
             ))}
           </ul>
           <p className="mt-8"><Link href="/services" className="link font-semibold">See all services and pricing</Link></p>
-        </div>
-      </section>
-
-      {/* EMERGENCY BAND */}
-      <section className="on-red bg-red-dark text-white border-t-2 border-white" aria-labelledby="emergency-h">
-        <div className="wrap grid gap-10 py-16 md:py-20 lg:grid-cols-[1fr_224px] lg:items-center lg:gap-16">
-          <div className="max-w-3xl">
-            <p className="label">{home.emergency.label}</p>
-            <h2 id="emergency-h" className="h2 mt-4">{home.emergency.h2}</h2>
-            {home.emergency.body.map((p) => <p key={p} className="mt-5 text-lg">{p}</p>)}
-            <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
-              <a href={site.phoneHref} className="btn-white">Call About an Incident</a>
-              <a href={site.phoneHref} className="font-display text-2xl font-bold underline-offset-4 hover:underline">{site.phone}</a>
-            </div>
-            <p className="mt-6"><Link href="/services/emergency-oil-overspray-removal-louisiana" className="link font-semibold">How emergency oil overspray removal works</Link></p>
-          </div>
-          <div className="w-40 lg:w-56"><Sq k="tankerSide" size={224} /></div>
         </div>
       </section>
 
@@ -182,7 +170,7 @@ export default function Home() {
           <div className="max-w-2xl">
             <h2 id="boats-h" className="h2">{home.boats.h2}</h2>
             <p className="mt-5">{home.boats.body}</p>
-            <p className="mt-5"><Link href="/services/boat-ceramic-coating" className="link font-semibold">Boat ceramic coating details</Link></p>
+            <p className="mt-5"><Link href="/services/boat-ceramic-coating" className="link font-semibold">Marine ceramic coating details</Link></p>
           </div>
         </div>
       </section>
@@ -195,7 +183,7 @@ export default function Home() {
             <p className="label flex items-center gap-3 text-red-dark"><span className="h-[3px] w-8 bg-red-dark" aria-hidden="true" />{home.about.label}</p>
             <h2 id="about-h" className="h2 mt-4">{home.about.h2}</h2>
             <p className="mt-5">{home.about.body}</p>
-            <p className="mt-5"><Link href="/about" className="link font-semibold">About CTR Pro Coat</Link></p>
+            <p className="mt-5 flex flex-wrap gap-x-6 gap-y-2"><Link href="/about" className="link font-semibold">About CTR Pro Coat</Link><a href={site.sister.url} className="link font-semibold">Elite Custom Automotive</a></p>
           </div>
         </div>
       </section>

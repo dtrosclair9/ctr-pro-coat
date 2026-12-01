@@ -7,18 +7,18 @@ export const ceramicCoatingHouma: ServicePageContent = {
   city: { name: 'Houma', parish: 'Terrebonne Parish' },
   metaTitle: 'Ceramic Coating in Houma, LA from $1,499',
   metaDescription:
-    'Ceramic coating for Houma, LA cars, trucks and boats. System X from $1,499 with a lifetime warranty and yearly maintenance, a short drive away in Lockport.',
+    'Ceramic coating for Houma, LA cars, trucks and boats from $1,499, with a lifetime warranty and yearly maintenance. A short drive over to our Lockport shop.',
   h1: 'Ceramic Coating in Houma, LA',
   eyebrow: 'Terrebonne Parish ceramic coating',
   intro:
-    "Ceramic coating for Houma, LA drivers is a 25 to 30 minute trip over to our Lockport shop. We install System X on cars, trucks, SUVs and boats for owners from Houma and the rest of Terrebonne Parish. Salt air, trucks parked at the dock for weeks and long weekends at the launch all wear on paint, and a coating helps with each of them.",
+    "Ceramic coating for Houma, LA drivers is a 25 to 30 minute trip over to our Lockport shop. We ceramic coat cars, trucks, SUVs and boats for owners from Houma and the rest of Terrebonne Parish. Salt air, trucks parked at the dock for weeks and long weekends at the launch all wear on paint, and a coating helps with each of them.",
   price: {
     amount: '$1,499',
     label: 'Starting at',
     note: 'Lifetime warranty with yearly maintenance',
   },
   heroFacts: [
-    'System X ceramic coating',
+    'Paint, glass, trim and wheel faces',
     'Starting at $1,499',
     'Lifetime warranty with yearly maintenance',
     'About 20 miles from Houma',
@@ -27,15 +27,15 @@ export const ceramicCoatingHouma: ServicePageContent = {
     {
       h2: 'How much does ceramic coating cost in Houma?',
       body: [
-        "Ceramic coating for Houma customers starts at $1,499 for System X, the same price we charge anyone who comes to the shop. The final number depends on the size of the vehicle and how much paint correction it needs before the coating goes on. A one-owner sedan that lives in a garage needs less prep than a work truck that has been through a few offshore seasons.",
-        "System X comes with a lifetime warranty with yearly maintenance. That yearly visit is part of the deal, and it gives us a chance to look over your paint and keep the coating in shape.",
+        "Ceramic coating for Houma customers starts at $1,499, the same price we charge anyone who comes to the shop, and it includes the glass, trim and wheel faces. Larger vehicles cost more because there is more surface to coat, and paint in rough shape can take extra correction. A one-owner sedan that lives in a garage needs less prep than a work truck that has been through a few offshore seasons.",
+        "The coating comes with a lifetime warranty with yearly maintenance. That yearly visit is part of the deal, and it gives us a chance to look over your paint and keep the coating in shape.",
       ],
     },
     {
       h2: 'Ceramic coating for Houma offshore trucks and tow rigs',
       body: [
         "A lot of trucks in Houma do two jobs. During the week it sits at a heliport or a dock lot, and on days off it pulls a bay boat down to the water. Both are hard on paint. A ceramic coated finish sheds water and grime better, so salt, bird droppings and launch mud rinse off with a lot less scrubbing.",
-        "We coat the boat too if you want it done. Bay boats, bass boats and center consoles get the same System X treatment on their gelcoat, and a matching truck and boat is a good-looking rig at the landing.",
+        "We coat the boat too if you want it done. Bay boats, bass boats and center consoles get the same ceramic coating treatment on their gelcoat, and a matching truck and boat is a good-looking rig at the landing.",
       ],
     },
   ],
@@ -53,10 +53,9 @@ export const ceramicCoatingHouma: ServicePageContent = {
     h2: 'Your Houma coating appointment includes',
     items: [
       'Full wash and decontamination to strip salt film and road grime',
-      'A paint inspection with you at drop-off',
-      'Paint correction quoted to your finish',
-      'System X ceramic coating applied in the shop',
-      'Wheels and exterior glass cleaned',
+      'A paint inspection under the shop lights after the wash',
+      'Paint correction matched to your finish',
+      'Ceramic coating on the paint, glass, trim and wheel faces',
       'Lifetime warranty with yearly maintenance',
     ],
   },
@@ -69,7 +68,7 @@ export const ceramicCoatingHouma: ServicePageContent = {
       },
       {
         name: 'Drive over to Lockport',
-        text: "Bring the vehicle to 5609 LA-1 and we will walk around it with you before you leave.",
+        text: "Bring the vehicle to 5609 LA-1 in Lockport and we take it from there.",
       },
       {
         name: 'Salt and grime come off first',
@@ -77,11 +76,11 @@ export const ceramicCoatingHouma: ServicePageContent = {
       },
       {
         name: 'Correction and coating',
-        text: "We correct the paint to the level we agreed on, then apply System X.",
+        text: "We correct the paint, then coat the paint, glass, trim and wheel faces.",
       },
       {
         name: 'Pickup and maintenance plan',
-        text: "You look over the finished paint with us at pickup, and we go over the yearly maintenance visit.",
+        text: "We call you when it is ready. The yearly maintenance visit keeps the lifetime warranty active.",
       },
     ],
   },

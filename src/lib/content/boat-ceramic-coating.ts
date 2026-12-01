@@ -3,14 +3,14 @@ import type { ServicePageContent } from "./types"
 export const boatCeramicCoating: ServicePageContent = {
   slug: "boat-ceramic-coating",
   kind: "hub",
-  service: "Boat Ceramic Coating",
-  metaTitle: "Boat Ceramic Coating in Lockport, LA",
+  service: "Marine Ceramic Coating",
+  metaTitle: "Boat & Marine Ceramic Coating in Lockport, LA",
   metaDescription:
     "Boat ceramic coating in Lockport, LA for bass boats, bay boats and center consoles. Gelcoat oxidation removal and marine ceramic coating. Call for a quote.",
-  h1: "Boat Ceramic Coating in Lockport, LA",
-  eyebrow: "Marine Ceramic Coating",
+  h1: "Marine Ceramic Coating in Lockport, LA",
+  eyebrow: "Boat ceramic coating",
   intro:
-    "Boat ceramic coating protects gelcoat and metal-flake finishes from the sun and salt that turn a hull chalky after a few seasons on the water. We coat bass boats, bay boats and center consoles at our Lockport shop, just up LA-1 from the launches at Leeville, Port Fourchon and Grand Isle. Trailer it over and we will compound away the oxidation before the coating goes on.",
+    "Marine ceramic coating protects gelcoat and metal-flake finishes from the sun and salt that turn a hull chalky after a few seasons on the water. We coat marine vessels, from bass boats and bay boats to center consoles, at our Lockport shop, just up LA-1 from the launches at Leeville, Port Fourchon and Grand Isle. Trailer it over and we will compound away the oxidation before the coating goes on.",
   heroFacts: [
     "Bass boats, bay boats and center consoles",
     "Gelcoat oxidation removal",
@@ -81,16 +81,15 @@ export const boatCeramicCoating: ServicePageContent = {
     },
   ],
   included: {
-    h2: "What a boat ceramic coating includes",
+    h2: "What a marine ceramic coating includes",
     items: [
-      "Walkaround of hull, deck and cowling with you",
+      "Inspection of hull, deck and cowling",
       "Thorough wash and degreasing",
       "Waterline and hull stain removal",
       "Machine compounding of oxidized gelcoat",
       "Polishing to restore gloss and metal flake",
       "Surface wipe-down before coating",
       "Marine ceramic coating on hull, deck and cowling",
-      "Wash-down and care tips at pickup",
     ],
   },
   process: {
@@ -98,7 +97,7 @@ export const boatCeramicCoating: ServicePageContent = {
     steps: [
       {
         name: "Check the gelcoat",
-        text: "We look over the hull, deck and cowling with you, test how deep the oxidation goes, and quote the job.",
+        text: "We check the hull, deck and cowling and test how deep the oxidation goes.",
       },
       {
         name: "Clean and remove staining",
@@ -110,12 +109,12 @@ export const boatCeramicCoating: ServicePageContent = {
       },
       {
         name: "Coat it and send it home",
-        text: "After a final wipe-down we apply the coating and let it cure inside. Then we go over how to wash the boat after a run.",
+        text: "After a final wipe-down we apply the coating and let it cure inside.",
       },
     ],
   },
   serviceArea: {
-    h2: "Boat ceramic coating for South Lafourche and beyond",
+    h2: "Marine ceramic coating for South Lafourche and beyond",
     body: "We coat boats for owners from Lockport, Larose, Cut Off, Galliano, Golden Meadow, Raceland, Mathews, Thibodaux, Houma, Gray and Bayou Blue. If you launch at Leeville, Fourchon or Grand Isle, our shop is right on the way home up LA-1.",
   },
   faqs: [
@@ -151,7 +150,7 @@ export const boatCeramicCoating: ServicePageContent = {
     "overspray-removal-louisiana",
   ],
   cta: {
-    h2: "Trailer it over for a boat coating quote",
+    h2: "Trailer it over for a marine coating quote",
     body: "Call (985) 258-1414 with your boat's make, length and how it has been stored. We will set a time for you to bring it by the Lockport shop so we can check the gelcoat and quote it.",
   },
 }

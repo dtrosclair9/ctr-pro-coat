@@ -50,7 +50,6 @@ export const windowTintingHouma: ServicePageContent = {
       'Film recommendations based on how much you drive and where the vehicle parks',
       'Removal of old, faded or bubbled film when needed',
       'Film installed indoors at our Lockport shop',
-      'A look at the finished windows with you',
       'Care instructions for the drive home and the first week',
     ],
   },
@@ -63,7 +62,7 @@ export const windowTintingHouma: ServicePageContent = {
       },
       {
         name: 'Drop it off on LA-1',
-        text: 'Bring it to 5609 LA-1 in Lockport. We go over the shade and the windows with you while you are there.',
+        text: 'Bring it to 5609 LA-1 in Lockport. We confirm the shade with you before the film goes on.',
       },
       {
         name: 'Tint goes on',
@@ -71,7 +70,7 @@ export const windowTintingHouma: ServicePageContent = {
       },
       {
         name: 'Pick up and head home',
-        text: 'We look over the finished windows with you and tell you how long to leave the windows up before you drive back to Houma.',
+        text: 'We tell you how long to leave the windows up before you drive back to Houma.',
       },
     ],
   },

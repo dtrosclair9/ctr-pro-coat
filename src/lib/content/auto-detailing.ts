@@ -67,7 +67,7 @@ export const autoDetailing: ServicePageContent = {
       h2: "Full detail as prep for ceramic coating",
       body: [
         "A full detail is the foundation for a ceramic coating. The coating needs a surface that is completely clean and free of bonded contamination, so the wash, decon and clay steps here are the same first steps we use before a coating.",
-        "If you are thinking about coating your vehicle, start with a detail and ask us about adding paint correction and System X ceramic coating. Getting it done in one visit saves you from cleaning the paint twice.",
+        "If you are thinking about coating your vehicle, start with a detail and ask us about adding paint correction and ceramic coating. Getting it done in one visit saves you from cleaning the paint twice.",
       ],
     },
     {
@@ -104,8 +104,8 @@ export const autoDetailing: ServicePageContent = {
     h2: "How a detail works at our shop",
     steps: [
       {
-        name: "Walk the vehicle",
-        text: "We go around the vehicle with you, note problem spots like stains, pet hair or tar, and agree on what the detail covers.",
+        name: "Tell us what it needs",
+        text: "When you book, mention problem spots like stains, pet hair or tar so we know what the detail needs to cover.",
       },
       {
         name: "Clean the interior",
@@ -116,7 +116,7 @@ export const autoDetailing: ServicePageContent = {
         text: "We hand wash, dissolve iron fallout, and clay the paint, then clean the wheels, tires and wheel wells.",
       },
       {
-        name: "Final walkaround",
+        name: "Final check",
         text: "Before you pick up, we go over the whole vehicle and touch up anything we missed.",
       },
     ],

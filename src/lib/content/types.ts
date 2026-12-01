@@ -26,7 +26,7 @@ export type ServicePageContent = {
   intro: string
   /** Only confirmed prices. Omit otherwise. */
   price?: { amount: string; label: string; note?: string }
-  /** Short scannable facts shown in the hero strip, e.g. "System X coating". 3–4 items, confirmed facts only. */
+  /** Short scannable facts shown in the hero strip, e.g. "Starting at $1,499". 3–4 items, confirmed facts only. */
   heroFacts: string[]
   sections: Section[]
   included: { h2: string; items: string[] }

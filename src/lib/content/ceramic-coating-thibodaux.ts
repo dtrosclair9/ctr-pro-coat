@@ -7,18 +7,18 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
   city: { name: 'Thibodaux', parish: 'Lafourche Parish' },
   metaTitle: 'Ceramic Coating in Thibodaux, LA from $1,499',
   metaDescription:
-    'Ceramic coating in Thibodaux, LA for trucks and cars that fight cane mud and oak sap. System X starts at $1,499, lifetime warranty with yearly maintenance.',
+    'Ceramic coating in Thibodaux, LA for trucks and cars that fight cane mud and oak sap. Starts at $1,499, with a lifetime warranty and yearly maintenance.',
   h1: 'Ceramic Coating in Thibodaux, LA',
   eyebrow: 'Up the bayou from our Lockport shop',
   intro:
-    "Thibodaux drivers come down Bayou Lafourche to our Lockport shop for ceramic coating that can handle cane season. CTR Pro Coat installs System X on trucks, cars and SUVs from Thibodaux and the rest of upper Lafourche Parish. A coated finish makes harvest mud, oak sap and lovebugs a lot easier to wash off.",
+    "Thibodaux drivers come down Bayou Lafourche to our Lockport shop for ceramic coating that can handle cane season. CTR Pro Coat ceramic coats trucks, cars and SUVs from Thibodaux and the rest of upper Lafourche Parish. A coated finish makes harvest mud, oak sap and lovebugs a lot easier to wash off.",
   price: {
     amount: '$1,499',
     label: 'Starting at',
     note: 'Lifetime warranty with yearly maintenance',
   },
   heroFacts: [
-    'System X ceramic coating',
+    'Paint, glass, trim and wheel faces',
     'Starting at $1,499',
     'Lifetime warranty with yearly maintenance',
     'About 25 minutes down LA-1',
@@ -27,15 +27,15 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
     {
       h2: 'What does ceramic coating cost for a Thibodaux vehicle?',
       body: [
-        "System X ceramic coating starts at $1,499 for Thibodaux vehicles. Where your price lands depends on how big the vehicle is and what shape the paint is in when it arrives. Swirl marks from years of gas station washes or a dull hood from parking under the oaks mean more correction before the coating goes on.",
-        "Every System X job carries a lifetime warranty with yearly maintenance. You bring the vehicle back once a year, and we inspect and maintain the coating.",
+        "Ceramic coating starts at $1,499 for Thibodaux vehicles, with the glass, trim and wheel faces included. Bigger vehicles cost more because there is more to coat, and paint that has taken years of gas station washes or parking under the oaks can need extra correction before the coating goes on.",
+        "Every ceramic coating job carries a lifetime warranty with yearly maintenance. You bring the vehicle back once a year, and we inspect and maintain the coating.",
       ],
     },
     {
       h2: 'Ceramic coating for lifted trucks and daily drivers in Thibodaux',
       body: [
         "Lifted trucks are everywhere in Thibodaux, and they have a lot of paint to keep clean. Tall doors, wide fenders and big wheels catch every bit of mud thrown up off a cane road. A ceramic coating gives all that surface a slick layer so a pressure rinse takes off most of what a weekend leaves behind.",
-        "We coat everyday cars too. Nicholls State students, faculty and commuters putting miles on Canal Blvd every day get the same System X install and the same yearly maintenance plan as a show truck.",
+        "We coat everyday cars too. Nicholls State students, faculty and commuters putting miles on Canal Blvd every day get the same coating and the same yearly maintenance plan as a show truck.",
       ],
     },
   ],
@@ -53,9 +53,8 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
     items: [
       'Hand wash and clay to pull cane dust and road film off the paint',
       'Sap and tar spot removal before correction',
-      'Paint correction to the level we agree on',
-      'System X ceramic coating on painted surfaces',
-      'A walkaround of the finished paint at pickup',
+      'Paint correction matched to the finish',
+      'Ceramic coating on the paint, glass, trim and wheel faces',
       'Lifetime warranty with yearly maintenance',
     ],
   },
@@ -72,15 +71,15 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
       },
       {
         name: 'We look at the paint',
-        text: "Sap spots, swirls and harvest grit get marked so we know exactly what correction the finish needs.",
+        text: "Once it is washed, the vehicle comes under the shop's LED lights, where sap spots, swirls and harvest grit show up and we can see what correction the finish needs.",
       },
       {
         name: 'Prep and install',
-        text: "After the paint is decontaminated and corrected, System X goes on in the shop.",
+        text: "After the paint is decontaminated and corrected, the coating goes on in the shop.",
       },
       {
-        name: 'Book your yearly visit',
-        text: "At pickup we set you up for the yearly maintenance that keeps the lifetime warranty active.",
+        name: 'Yearly maintenance',
+        text: "Bring it back once a year for the maintenance visit that keeps the lifetime warranty active.",
       },
     ],
   },
@@ -103,7 +102,7 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
     },
     {
       q: 'Do you ceramic coat lifted trucks from Thibodaux?',
-      a: "Yes, we ceramic coat lifted trucks from Thibodaux. A tall truck gets the same wash, correction and System X install as anything else we coat. Larger trucks have more paint to correct and coat, and that size shows up in the price. Call with your truck's details for a quote.",
+      a: "Yes, we ceramic coat lifted trucks from Thibodaux. A tall truck gets the same wash, correction and coating as anything else we coat. Larger trucks have more paint to correct and coat, and that size shows up in the price. Call with your truck's details for a quote.",
     },
   ],
   related: [
@@ -114,6 +113,6 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
   ],
   cta: {
     h2: 'Get your truck coated before the next harvest',
-    body: "Give us a call at (985) 258-1414 with your vehicle details. We will quote your System X coating and find a day for you to bring it down to Lockport.",
+    body: "Give us a call at (985) 258-1414 with your vehicle details. We will give you a price on the coating and find a day for you to bring it down to Lockport.",
   },
 }

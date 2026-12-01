@@ -4,20 +4,20 @@ export const ceramicCoating: ServicePageContent = {
   slug: "ceramic-coating",
   kind: "hub",
   service: "Ceramic Coating",
-  metaTitle: "System X Ceramic Coating in Lockport, LA",
+  metaTitle: "Ceramic Coating in Lockport, LA from $1,499",
   metaDescription:
-    "System X ceramic coating in Lockport, LA starting at $1,499, with a lifetime warranty that requires yearly maintenance. Paint correction comes first. Call us.",
+    "Ceramic coating in Lockport, LA from $1,499 with glass, trim and wheel faces included, plus a lifetime warranty that requires yearly maintenance. Call the shop.",
   h1: "Ceramic Coating in Lockport, LA",
-  eyebrow: "System X Ceramic Coating",
+  eyebrow: "Cars, trucks, SUVs and RVs",
   intro:
-    "Ceramic coating gives your paint a hard, slick layer on top of the clear coat. We apply System X ceramic coating at our shop on LA-1 in Lockport, and we correct the paint before any coating goes on. Pricing starts at $1,499, and the coating carries a lifetime warranty as long as you bring the vehicle back for yearly maintenance.",
+    "Ceramic coating gives your paint a hard, slick layer on top of the clear coat. We coat cars, trucks, SUVs and RVs at our shop on LA-1 in Lockport, and every job covers the paint, glass, trim and wheel faces. The paint is corrected before any coating goes on. Pricing starts at $1,499, and the coating carries a lifetime warranty as long as you bring the vehicle back for yearly maintenance.",
   price: {
     amount: "$1,499",
     label: "Starting at",
     note: "Includes a lifetime warranty with yearly maintenance. Bring the vehicle back once a year to keep coverage active.",
   },
   heroFacts: [
-    "System X ceramic coating",
+    "Paint, glass, trim and wheel faces",
     "Starting at $1,499",
     "Lifetime warranty with yearly maintenance",
     "Shop at 5609 LA-1, Lockport",
@@ -27,7 +27,7 @@ export const ceramicCoating: ServicePageContent = {
       h2: "What ceramic coating does on a South Louisiana vehicle",
       body: [
         "Ceramic coating bonds to your clear coat and forms a hard layer that sheds water, bugs and grime far better than wax ever did. Down here a vehicle lives outside most of the year. It sits in a plant parking lot all shift, rides down LA-1 through lovebug clouds, and parks under oak trees that drip sap all spring.",
-        "Bare clear coat takes all of that directly. Bug remains etch into it, and hard rinse water leaves mineral rings that will not wipe off. With System X on top, the coating takes that wear and the paint underneath keeps its gloss.",
+        "Bare clear coat takes all of that directly. Bug remains etch into it, and hard rinse water leaves mineral rings that will not wipe off. With a coating on top, it takes that wear and the paint underneath keeps its gloss.",
       ],
       subsections: [
         {
@@ -51,27 +51,21 @@ export const ceramicCoating: ServicePageContent = {
     {
       h2: "How much does ceramic coating cost in Lockport?",
       body: [
-        "System X ceramic coating at CTR Pro Coat starts at $1,499. That is the starting point, and most of what moves a price above it is the paint itself.",
-        "Your ceramic coating cost goes up from there based on a few things we can only judge once we see the vehicle. Bring it by, and we will look it over with you and give you a firm number.",
-      ],
-      bullets: [
-        "Vehicle size. A full-size crew cab or a Suburban has a lot more paint to correct and coat than a Corvette.",
-        "Paint condition. Heavy swirls, water spot etching and oxidation take more correction time.",
-        "Correction level. A single polishing step costs less than a multi-step correction.",
-        "Extra surfaces. Ask about wheels, glass and trim when you call.",
+        "Ceramic coating at CTR Pro Coat starts at $1,499. That is the price for a new small sedan, and it includes the paint, glass, trim and wheel faces.",
+        "Bigger vehicles cost more because there is more surface to correct and coat. A full-size crew cab or a Suburban has a lot more paint than a Corvette. Paint in very rough shape, with heavy swirls or oxidation, is the only other thing that changes the number. Call (985) 258-1414 with the year, make and model and we will give you the price for yours.",
       ],
     },
     {
       h2: "Why paint correction comes before the ceramic coating",
       body: [
         "A ceramic coating locks in whatever is under it, so the paint has to be corrected first. If swirl marks and light scratches are still there when the coating goes on, they stay under the coating and you will see them every time the sun hits the car.",
-        "That is why we pair paint correction with ceramic coating. We machine polish the paint to pull out swirls, haze and light defects, then wipe it down so the coating bonds to bare clear coat. What you look at when you pick the vehicle up is corrected paint under a fresh layer of System X.",
+        "That is why we pair paint correction with ceramic coating. We machine polish the paint to pull out swirls, haze and light defects, then wipe it down so the coating bonds to bare clear coat. What you look at when you pick the vehicle up is corrected paint under a fresh layer of ceramic coating.",
       ],
     },
     {
       h2: "The lifetime ceramic coating warranty and yearly maintenance",
       body: [
-        "Our System X coating comes with a lifetime warranty with yearly maintenance. Bring the vehicle back to the shop once a year for an inspection and maintenance service, and the warranty stays active.",
+        "Our ceramic coating comes with a lifetime warranty with yearly maintenance. Bring the vehicle back to the shop once a year for an inspection and maintenance service, and the warranty stays active.",
         "That yearly visit lets us check how the coating is holding up on your vehicle. Skip the yearly maintenance and the warranty lapses. For the details of what the warranty covers, call the shop at (985) 258-1414.",
       ],
     },
@@ -98,15 +92,14 @@ export const ceramicCoating: ServicePageContent = {
     },
   ],
   included: {
-    h2: "What comes with a System X ceramic coating",
+    h2: "What comes with a ceramic coating",
     items: [
-      "Paint inspection with you before we quote",
       "Hand wash and chemical decontamination",
       "Clay bar treatment to remove bonded contamination",
+      "Paint inspection under the shop's LED lights",
       "Machine paint correction matched to your paint",
       "Panel wipe so the coating bonds to bare clear coat",
-      "System X ceramic coating on painted surfaces",
-      "Aftercare walkthrough at pickup",
+      "Ceramic coating on the paint, glass, trim and wheel faces",
       "Lifetime warranty with yearly maintenance",
     ],
   },
@@ -114,20 +107,20 @@ export const ceramicCoating: ServicePageContent = {
     h2: "How a ceramic coating job runs at our Lockport shop",
     steps: [
       {
-        name: "Look it over together",
-        text: "We go over the paint with you, point out swirls and etching, and price the job.",
-      },
-      {
         name: "Wash and decontaminate",
         text: "The vehicle gets a full hand wash, an iron and fallout treatment, and a clay bar pass to pull out anything bonded to the clear.",
+      },
+      {
+        name: "Inspect under the LED lights",
+        text: "With the exterior clean, the vehicle comes into the shop under the hexagon LED ceiling, where we check the paint for swirls, scratches and etching.",
       },
       {
         name: "Correct the paint",
         text: "We machine polish to remove swirl marks and haze, then wipe every panel down so nothing sits between the paint and the coating.",
       },
       {
-        name: "Coat, cure and hand it back",
-        text: "System X goes on panel by panel and cures in the shop. At pickup we go over aftercare and set up your yearly maintenance visit.",
+        name: "Coat and cure",
+        text: "The coating goes on the paint, glass, trim and wheel faces and cures in the shop. The yearly maintenance visit keeps the lifetime warranty active.",
       },
     ],
   },
@@ -138,15 +131,15 @@ export const ceramicCoating: ServicePageContent = {
   faqs: [
     {
       q: "How much does ceramic coating cost at CTR Pro Coat?",
-      a: "System X ceramic coating starts at $1,499 at our Lockport shop. The final price depends on vehicle size, paint condition, how much correction the paint needs, and any extra surfaces you ask about, like wheels, glass or trim. We give you a firm number after we look at the vehicle.",
+      a: "Ceramic coating starts at $1,499 at our Lockport shop for a new small sedan, and that includes the glass, trim and wheel faces. Larger vehicles cost more because there is more surface to coat. Call (985) 258-1414 with your vehicle for a price.",
     },
     {
-      q: "What ceramic coating brand do you use?",
-      a: "We use System X ceramic coating. It is applied in our shop after the paint is washed, decontaminated and corrected.",
+      q: "What surfaces does the ceramic coating cover?",
+      a: "Every ceramic coating job at CTR Pro Coat covers the paint, the glass, the trim and the wheel faces. All of it is included in the price, which starts at $1,499. The coating is applied in our shop after the paint is washed, decontaminated and corrected.",
     },
     {
       q: "Does your ceramic coating come with a warranty?",
-      a: "Yes, System X coatings from our shop carry a lifetime warranty with yearly maintenance. You bring the vehicle back once a year for an inspection and maintenance service to keep the warranty active. Call the shop for the details of what the warranty covers.",
+      a: "Yes, ceramic coatings from our shop carry a lifetime warranty with yearly maintenance. You bring the vehicle back once a year for an inspection and maintenance service to keep the warranty active. Call the shop for the details of what the warranty covers.",
     },
     {
       q: "Do I need paint correction before ceramic coating?",
@@ -172,7 +165,7 @@ export const ceramicCoating: ServicePageContent = {
     "window-tinting",
   ],
   cta: {
-    h2: "Get a System X ceramic coating quote",
-    body: "Call (985) 258-1414 or use the contact form to tell us about your vehicle. System X starts at $1,499, and the condition of the paint sets the rest of the price.",
+    h2: "Get a ceramic coating price",
+    body: "Call (985) 258-1414 or use the contact form to tell us about your vehicle. Ceramic coating starts at $1,499 with the glass, trim and wheel faces included.",
   },
 }
