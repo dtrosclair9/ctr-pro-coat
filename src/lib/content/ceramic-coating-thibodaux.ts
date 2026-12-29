@@ -5,39 +5,39 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
   kind: 'city',
   service: 'Ceramic Coating',
   city: { name: 'Thibodaux', parish: 'Lafourche Parish' },
-  metaTitle: 'Ceramic Coating in Thibodaux, LA from $1,499',
+  metaTitle: "Ceramic Coating Services in Thibodaux, LA",
   metaDescription:
-    'Ceramic coating in Thibodaux, LA for trucks and cars that fight cane mud and oak sap. Starts at $1,499, with a lifetime warranty and yearly maintenance.',
+    "Ceramic coating for Thibodaux drivers at our Lockport shop. From $1,499 for a new small sedan. Lifetime warranty requires yearly maintenance. Call for a quote.",
   h1: 'Ceramic Coating in Thibodaux, LA',
   eyebrow: 'Up the bayou from our Lockport shop',
   intro:
     "Thibodaux drivers come down Bayou Lafourche to our Lockport shop for ceramic coating that can handle cane season. CTR Pro Coat ceramic coats trucks, cars and SUVs from Thibodaux and the rest of upper Lafourche Parish. A coated finish makes harvest mud, oak sap and lovebugs a lot easier to wash off.",
   price: {
-    amount: '$1,499',
-    label: 'Starting at',
-    note: 'Lifetime warranty with yearly maintenance',
+    "amount": "$1,499",
+    "label": "Starting at",
+    "note": "For a new small sedan. Car, truck and SUV lifetime warranty with yearly maintenance."
   },
   heroFacts: [
-    'Paint, glass, trim and wheel faces',
-    'Starting at $1,499',
-    'Lifetime warranty with yearly maintenance',
-    'About 25 minutes down LA-1',
+    "Paint, glass, trim and wheel faces",
+    "From $1,499 for a new small sedan",
+    "Car, truck and SUV lifetime warranty with yearly maintenance",
+    "About 25 minutes down LA-1"
   ],
   sections: [
     {
-      h2: 'What does ceramic coating cost for a Thibodaux vehicle?',
-      body: [
-        "Ceramic coating starts at $1,499 for Thibodaux vehicles, with the glass, trim and wheel faces included. Bigger vehicles cost more because there is more to coat, and paint that has taken years of gas station washes or parking under the oaks can need extra correction before the coating goes on.",
-        "Every ceramic coating job carries a lifetime warranty with yearly maintenance. You bring the vehicle back once a year, and we inspect and maintain the coating.",
-      ],
+      "h2": "What does ceramic coating cost for a Thibodaux vehicle?",
+      "body": [
+        "Ceramic coating starts at $1,499 for a new small sedan, with the glass, trim and wheel faces included. Bigger vehicles cost more because there is more to coat, and paint that has taken years of gas station washes or parking under the oaks can need extra correction before the coating goes on.",
+        "Car, truck and SUV coatings carry a lifetime warranty with yearly maintenance. You bring the vehicle back once a year, and we inspect and maintain the coating."
+      ]
     },
     {
-      h2: 'Ceramic coating for lifted trucks and daily drivers in Thibodaux',
-      body: [
+      "h2": "Ceramic coating for lifted trucks and daily drivers in Thibodaux",
+      "body": [
         "Lifted trucks are everywhere in Thibodaux, and they have a lot of paint to keep clean. Tall doors, wide fenders and big wheels catch every bit of mud thrown up off a cane road. A ceramic coating gives all that surface a slick layer so a pressure rinse takes off most of what a weekend leaves behind.",
-        "We coat everyday cars too. Nicholls State students, faculty and commuters putting miles on Canal Blvd every day get the same coating and the same yearly maintenance plan as a show truck.",
-      ],
-    },
+        "We coat everyday cars too. If you park at Nicholls State or commute along Canal Blvd, call with your vehicle and paint condition for a quote. Car, truck and SUV coatings have the same yearly maintenance requirement."
+      ]
+    }
   ],
   localContext: {
     h2: 'Cane season, oak sap and Thibodaux roads',
@@ -49,39 +49,39 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
     ],
   },
   included: {
-    h2: 'What a Thibodaux coating job covers',
-    items: [
-      'Hand wash and clay to pull cane dust and road film off the paint',
-      'Sap and tar spot removal before correction',
-      'Paint correction matched to the finish',
-      'Ceramic coating on the paint, glass, trim and wheel faces',
-      'Lifetime warranty with yearly maintenance',
-    ],
+    "h2": "What a Thibodaux coating job covers",
+    "items": [
+      "Wash and decontaminate",
+      "Inspect the paint under the hexagon LED ceiling",
+      "Paint correction before coating",
+      "Ceramic coating on paint, glass, trim and wheel faces",
+      "Car, truck and SUV lifetime warranty with yearly maintenance"
+    ]
   },
   process: {
-    h2: 'How a Thibodaux coating gets scheduled',
-    steps: [
+    "h2": "How a Thibodaux coating gets scheduled",
+    "steps": [
       {
-        name: 'Get a price on the phone',
-        text: "Call with the year, make and model, and we will give you a starting number and pick a date.",
+        "name": "Get a price on the phone",
+        "text": "Call with the year, make and model, and we will give you a starting number and pick a date."
       },
       {
-        name: 'Head down LA-1',
-        text: "Drop the vehicle at our Lockport shop, about 25 minutes from Thibodaux.",
+        "name": "Head down LA-1",
+        "text": "Drop the vehicle at our Lockport shop, about 25 minutes from Thibodaux."
       },
       {
-        name: 'We look at the paint',
-        text: "Once it is washed, the vehicle comes under the shop's LED lights, where sap spots, swirls and harvest grit show up and we can see what correction the finish needs.",
+        "name": "We look at the paint",
+        "text": "We wash and decontaminate first. Then the vehicle comes into the shop under the hexagon LED ceiling so we can inspect the paint before correction."
       },
       {
-        name: 'Prep and install',
-        text: "After the paint is decontaminated and corrected, the coating goes on in the shop.",
+        "name": "Correct and coat",
+        "text": "We correct the paint, then apply coating to the paint, glass, trim and wheel faces."
       },
       {
-        name: 'Yearly maintenance',
-        text: "Bring it back once a year for the maintenance visit that keeps the lifetime warranty active.",
-      },
-    ],
+        "name": "Yearly maintenance",
+        "text": "Bring it back once a year for the maintenance visit that keeps the lifetime warranty active."
+      }
+    ]
   },
   serviceArea: {
     h2: 'Ceramic coating around Thibodaux',

@@ -34,9 +34,6 @@ export const localBusinessSchema = {
   address,
   geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
   hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('CTR Pro Coat 5609 LA-1 Lockport LA 70374')}`,
-  openingHoursSpecification: [
-    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: site.hours.open, closes: site.hours.close },
-  ],
   areaServed: [
     { '@type': 'City', name: 'Lockport, LA' },
     { '@type': 'City', name: 'Houma, LA' },
@@ -49,7 +46,7 @@ export const localBusinessSchema = {
     { '@type': 'AdministrativeArea', name: 'Terrebonne Parish' },
     { '@type': 'State', name: 'Louisiana' },
   ],
-  knowsAbout: ['Ceramic coating', 'Window tinting', 'Paint correction', 'Auto detailing', 'Marine ceramic coating', 'Overspray removal', 'Industrial fallout removal'],
+  knowsAbout: ['Ceramic coating', 'Window tinting', 'Residential and commercial window tinting', 'Semi truck detailing and aluminum tanker polishing', 'Paint correction', 'Auto detailing', 'Marine ceramic coating', 'Overspray removal', 'Industrial fallout removal'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'CTR Pro Coat services',
@@ -57,7 +54,7 @@ export const localBusinessSchema = {
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name: s.nav, url: `${site.url}${s.href}` },
       ...(s.key === 'ceramic-coating'
-        ? { priceSpecification: { '@type': 'PriceSpecification', minPrice: site.ceramic.startingAt, priceCurrency: 'USD' } }
+        ? { description: 'Ceramic coating from $1,499 for a new small sedan. Car, truck and SUV lifetime warranty with yearly maintenance. Call for RV pricing and coverage.', priceSpecification: { '@type': 'PriceSpecification', minPrice: site.ceramic.startingAt, priceCurrency: 'USD' } }
         : {}),
     })),
   },
@@ -76,7 +73,6 @@ export const personSchema = {
   worksFor: { '@id': ids.business },
   url: `${site.url}/about`,
   address: { '@type': 'PostalAddress', addressLocality: 'Lockport', addressRegion: 'LA', addressCountry: 'US' },
-  sameAs: [site.social.facebook, site.sister.url],
 }
 
 export const websiteSchema = {
@@ -121,7 +117,7 @@ export function serviceSchema(opts: { name: string; serviceType: string; url: st
     provider: { '@id': ids.business },
     areaServed: opts.areaServed,
     ...(opts.price
-      ? { offers: { '@type': 'Offer', priceCurrency: 'USD', price: opts.price, priceSpecification: { '@type': 'PriceSpecification', minPrice: opts.price, priceCurrency: 'USD' }, description: 'Starting price. Lifetime warranty with yearly maintenance.' } }
+      ? { offers: { '@type': 'Offer', priceCurrency: 'USD', price: opts.price, priceSpecification: { '@type': 'PriceSpecification', minPrice: opts.price, priceCurrency: 'USD' }, description: 'Ceramic coating from $1,499 for a new small sedan. Car, truck and SUV lifetime warranty with yearly maintenance. Call for RV pricing and coverage.' } }
       : {}),
   }
 }

@@ -4,7 +4,7 @@ export const emergencyOilOverspray: ServicePageContent = {
   slug: 'emergency-oil-overspray-removal-louisiana',
   kind: 'statewide',
   service: 'Emergency Oil Overspray & Industrial Fallout Removal',
-  metaTitle: 'Emergency Oil Overspray & Fallout Removal | Louisiana',
+  metaTitle: "Emergency Oil & Fallout Removal in LA | CTR Pro Coat",
   absoluteTitle: true,
   metaDescription:
     'Emergency oil overspray and industrial fallout removal in Louisiana for refinery, plant and shipyard lots. Vehicle surface cleaning from our Lockport shop.',
@@ -13,153 +13,146 @@ export const emergencyOilOverspray: ServicePageContent = {
   intro:
     "CTR Pro Coat handles emergency oil overspray removal for vehicles that got hit in a Louisiana plant, refinery or yard parking lot. We clean oil mist, crude residue and industrial fallout off paint, glass, wheels and trim from our shop on LA-1 in Lockport. Safety managers, adjusters and employees from across South Louisiana can call the shop when a lot full of cars needs cleaning.",
   heroFacts: [
-    'Oil mist, crude residue and coating overspray',
-    'Worked a refinery lot of roughly 100 vehicles',
-    'Owner-operated shop in Lockport, LA',
-    'Calls taken from across Louisiana',
+    "Oil mist, crude residue and industrial fallout",
+    "Worked a refinery lot of roughly 100 vehicles",
+    "Owner-operated shop in Lockport, LA",
+    "Calls taken from across Louisiana"
   ],
   sections: [
     {
-      h2: 'Who calls us for emergency oil overspray removal',
-      body: [
-        "Emergency oil overspray removal calls usually start with whoever has to answer for the parking lot after something goes wrong at the unit. That might be a safety lead, or an adjuster who got the file the next morning. Each of them needs different things from us, and the notes below cover what we talk through with each one.",
+      "h2": "Who calls us for emergency oil overspray removal",
+      "body": [
+        "Safety managers, yard contacts, adjusters and vehicle owners can call about oil or industrial fallout on vehicles. Have the vehicle count, location and timing ready. We use those details to discuss the cleanup and a quote."
       ],
-      subsections: [
+      "subsections": [
         {
-          h3: 'Plant, refinery and chemical plant safety, HSE and risk managers',
-          body: "When a release, a flare event or a coating job puts residue on the employee lot, the HSE or risk group usually owns the cleanup plan. We can walk through the number of vehicles, where they are parked and how your shift schedule works. You get a person on the phone who has worked a full lot before.",
+          "h3": "Plant safety and risk managers",
+          "body": "Tell us what landed on the vehicles, where they are parked and any access rules. Have the vehicle count and timing ready for the first call."
         },
         {
-          h3: 'Shipyard and fabrication yard managers',
-          body: "Fab yards and shipyards along Bayou Lafourche run blasting and painting outside, and the wind does not always cooperate. Paint and coating overspray drifts onto trucks parked near the work. We clean those vehicles and talk with the yard about how to bring them through without pulling crews off the job.",
+          "h3": "Shipyard and fabrication yard managers",
+          "body": "For oil or industrial fallout on yard vehicles, call with the location and affected surfaces. Tell us if the vehicles are still in use and when they may be available."
         },
         {
-          h3: 'Claims managers and insurance adjusters',
-          body: "Adjusters need to know what is on the vehicle and what it will take to get it off. Call to talk through the documentation your claims team needs, and we will say what we can and cannot provide on a given job.",
+          "h3": "Claims managers and insurance adjusters",
+          "body": "Call for a quote for the cleanup. We will ask what is on the vehicles, how many are involved and when the residue landed."
         },
         {
-          h3: 'Contractors working inside the fence',
-          body: "Painting, blasting and insulation contractors sometimes end up owning an overspray problem on a client's lot. Call us early. The sooner we see the vehicles, the more options there are for getting the residue off without heavy correction.",
+          "h3": "Contractors working inside the fence",
+          "body": "If vehicles near your work have oil or industrial fallout on them, call with the details. Tell us about gate restrictions and who to contact about access."
         },
         {
-          h3: 'Employees whose cars got hit at work',
-          body: "If you walked out after a shift and found your truck speckled with oil, you are the person this page is really for. Read the section below on what to do first, then report it through your employer. We work with individual owners as well as plants.",
-        },
-      ],
+          "h3": "Employees whose cars got hit at work",
+          "body": "Report the incident through your employer and avoid scrubbing the residue. Call the shop with what landed on your vehicle and when to discuss the cleanup."
+        }
+      ]
     },
     {
-      h2: 'What does industrial fallout removal cover?',
-      body: [
-        "Industrial fallout removal covers anything airborne from a plant or job site that lands on a vehicle and sticks. Usually that means oil mist and hydrocarbon residue from a refinery or chemical plant, and paint or coating overspray from maintenance work. Each one bonds to paint differently, so each one comes off differently.",
-        "We use clay, polishing and solvents that are safe for the surface we are working on. Clear coat, glass, chrome, painted wheels and plastic trim all get their own approach. Some textured black trim holds residue deep in the grain, and we flag any part that may not come fully clean.",
+      "h2": "What does industrial fallout removal cover?",
+      "body": [
+        "We clean oil mist, crude residue and industrial fallout from vehicles after plant, refinery or yard incidents. Tell us what the residue is, if you know, and which surfaces it hit. That information helps us discuss the work needed.",
+        "Paint, glass and textured plastic do not all respond the same way to cleaning. Residue can settle into trim or mark the clear coat, especially after sitting in the sun. Call to discuss the condition before anyone tries to scrub it off."
       ],
-      bullets: [
-        'Oil mist and fine droplets on paint, roofs and hoods',
-        'Crude and heavy hydrocarbon residue',
-        'Industrial fallout and dust that has baked onto clear coat',
-        'Paint, epoxy and coating overspray from plant maintenance work',
-        'Film and specks on windshields, side glass and mirrors',
-        'Residue on wheels, tires, door handles and exterior trim',
-      ],
+      "bullets": [
+        "Oil mist and fine droplets on paint, roofs and hoods",
+        "Crude and heavy hydrocarbon residue",
+        "Industrial fallout and dust that has baked onto clear coat",
+        "Film and specks on windshields, side glass and mirrors",
+        "Residue on wheels, tires, door handles and exterior trim"
+      ]
     },
     {
-      h2: 'Why does speed matter with oil overspray on cars?',
-      body: [
+      "h2": "Why does speed matter with oil overspray on cars?",
+      "body": [
         "Speed matters because oil and overspray bond harder to clear coat the longer they sit, especially in heat and direct sun. Residue that comes off with a light clay in the first days can need machine polishing after a few hot weeks.",
-        "South Louisiana makes this worse. Plant lots are mostly open asphalt, and a parked truck's roof in July gets hot enough to bake residue into the finish. Calling early gives us more choices. We do not post a turnaround time here, because the schedule depends on the lot, so ask for it on the phone.",
-      ],
+        "South Louisiana makes this worse. Plant lots are mostly open asphalt, and a parked truck's roof in July gets hot enough to bake residue into the finish. Calling early gives us more choices. We do not post a turnaround time here, because the schedule depends on the lot, so ask for it on the phone."
+      ]
     },
     {
-      h2: 'A refinery parking lot oil overspray job: roughly 100 vehicles',
-      body: [
+      "h2": "A refinery parking lot oil overspray job: roughly 100 vehicles",
+      "body": [
         "One emergency oil overspray job came after an incident at a Louisiana refinery left roughly 100 employee vehicles in the parking lot sprayed with oil. CTR Pro Coat worked that cleanup for about a month.",
-        "These were employee vehicles, so each one belonged to someone who still had to get to work. That shapes how a job like this gets scheduled, and it is why the planning notes below start with shifts.",
-        "We keep the facility, the location and the details of the incident private. If you are a plant or claims contact and want to hear how a job that size runs, call Colin at the shop and ask.",
-      ],
+        "For a lot full of employee vehicles, have the timing and vehicle availability ready when you call. Each owner may still need a ride to work, so those details matter when discussing a possible schedule.",
+        "We keep the facility, the location and the details of the incident private. If you are a plant or claims contact and want to hear how a job that size runs, call Colin at the shop and ask."
+      ]
     },
     {
-      h2: 'If your car got hit at work',
-      body: [
-        "Before anything else, leave the residue alone until it has been photographed and reported. A few simple steps protect your paint and keep your claim clean. This is general advice from a shop that cleans these cars. It is not legal advice, and your employer's process comes first.",
+      "h2": "If your car got hit at work",
+      "body": [
+        "Leave the residue alone, take photos and report it through your employer. Scrubbing can drag grit across the finish. Have the location and timing ready when you call the shop about cleaning."
       ],
-      bullets: [
+      "bullets": [
         "Do not scrub it with a rag or a brush. Oil and grit drag across the paint and leave scratches.",
-        'Do not run it through an automatic car wash. Brushes and harsh soaps can smear residue and mark the clear coat.',
-        'Take photos in daylight of every side, the roof, the glass and the plate, plus a few close-ups.',
-        "Report it to your supervisor or your employer's incident or claims contact as soon as you can.",
-        'Ask your employer how they want the cleanup handled before you pay anyone out of pocket.',
-        'Call us if you want an opinion on what is on your vehicle and what it will take to remove.',
-      ],
+        "Do not run it through an automatic car wash. Brushes and harsh soaps can smear residue and mark the clear coat.",
+        "Take photos in daylight of every side, the roof, the glass and the plate, plus a few close-ups.",
+        "Report it to your supervisor or your employer's incident contact as soon as you can.",
+        "Ask your employer how they want the cleanup handled before you pay anyone out of pocket.",
+        "Call us if you want an opinion on what is on your vehicle and what it will take to remove."
+      ]
     },
     {
-      h2: 'How a large emergency overspray removal job gets organized',
-      body: [
-        "A lot full of vehicles takes planning, and we work that plan out with you at the start. Every site is different, so the list below is what we talk through on the first calls. It is a starting point for a conversation and not a fixed package.",
+      "h2": "What to have ready for the first call",
+      "body": [
+        "A lot full of vehicles takes planning. Have the details below ready so we can discuss what the cleanup may involve. Call (985) 258-1414 to ask about scheduling and get a quote."
       ],
-      subsections: [
+      "subsections": [
         {
-          h3: 'Scheduling around shifts',
-          body: "Employees still need to get to work. We talk with you about rotating vehicles around day and night shifts so nobody is stranded and the lot keeps moving.",
+          "h3": "Vehicle count and timing",
+          "body": "Tell us roughly how many vehicles were affected, when the residue landed and when the vehicles may be available. Mention shift changes or other timing limits."
         },
         {
-          h3: 'Staging vehicles',
-          body: "We discuss where vehicles wait, how they get from your lot to the work area, and how keys and drivers are handled. Your gate rules and site access rules shape all of this.",
+          "h3": "Location and access rules",
+          "body": "Have the address ready. Tell us about gate restrictions, parking limits and who can answer questions about access. Ask where the work can be done."
         },
         {
-          h3: 'Condition photos',
-          body: "Photos of each vehicle before and after help everyone on the claim. We talk with you about what your team wants captured and how you want it delivered.",
+          "h3": "What landed on the vehicles",
+          "body": "Describe the material if you know it, how heavy it is and which surfaces it hit. Mention any cleaning that has already been attempted."
         },
         {
-          h3: 'Talking with the owners',
-          body: "Employees have questions about their own vehicles. We agree with you up front on who answers them and how, so owners hear one consistent message.",
-        },
-      ],
+          "h3": "Photos and a site contact",
+          "body": "Tell us whether photos are needed and what information your team needs with a quote. Have a contact ready for questions about the vehicles and site. Ask what the shop can provide."
+        }
+      ]
     },
     {
-      h2: 'Call us about on-site work',
-      body: [
+      "h2": "Call us about on-site work",
+      "body": [
         "Large jobs sometimes raise the question of working at your facility instead of bringing every vehicle to Lockport. Call us about on-site work and we will talk it through for your specific site, your access rules and the number of vehicles involved.",
-        "Pricing on fallout jobs depends on how many vehicles are involved, how heavy the residue is, how long it has been sitting and what surfaces it hit. Call (985) 258-1414 and we will work up a quote once we know what you are dealing with.",
-      ],
-    },
+        "Pricing on fallout jobs depends on how many vehicles are involved, how heavy the residue is, how long it has been sitting and what surfaces it hit. Call (985) 258-1414 and we will work up a quote once we know what you are dealing with."
+      ]
+    }
   ],
   included: {
-    h2: 'What emergency fallout removal can include',
-    items: [
-      'Inspection of the residue on each vehicle',
-      'Hand wash with products chosen for the contaminant',
-      'Clay treatment on paint and glass',
-      'Solvent work where it is safe for the surface',
-      'Machine polishing where residue has etched the clear coat',
-      'Wheel, tire and exterior trim cleaning',
-      'Exterior glass and mirrors cleaned of film and specks',
-      'A final inspection of each vehicle',
-    ],
+    "h2": "Details to have ready for a cleanup quote",
+    "items": [
+      "Vehicle count and types",
+      "Location and access rules",
+      "What landed on the vehicles and when",
+      "Which surfaces were affected",
+      "Timing and vehicle availability",
+      "Whether photos are needed"
+    ]
   },
   process: {
-    h2: 'How an industrial fallout call usually goes',
-    steps: [
+    "h2": "What we ask about on the first call",
+    "steps": [
       {
-        name: 'You call the shop',
-        text: "Tell us what happened in general terms, how many vehicles are involved and when the residue landed.",
+        "name": "Describe the incident",
+        "text": "Tell us what landed, when it happened and how many vehicles were affected."
       },
       {
-        name: 'We look at the residue',
-        text: "Photos or a visit to a few vehicles show us what kind of contamination we are dealing with and how badly it has bonded.",
+        "name": "Explain the location",
+        "text": "Give us the address and any access rules. Ask where the cleanup can be done."
       },
       {
-        name: 'We test one panel',
-        text: "Before full work begins, we check how the residue comes off on a single panel so the method fits the job.",
+        "name": "Discuss timing and information needed",
+        "text": "Tell us when vehicles may be available and whether photos are needed. Ask what the shop can provide for this job."
       },
       {
-        name: 'We plan the lot together',
-        text: "Scheduling, staging and photos get worked out with your safety, claims or yard contact.",
-      },
-      {
-        name: 'Vehicles get cleaned and checked',
-        text: "Each vehicle is worked and inspected before it goes back to its owner.",
-      },
-    ],
+        "name": "Request a quote",
+        "text": "We quote the cleanup based on the vehicles and residue involved. Call to discuss the scope and schedule."
+      }
+    ]
   },
   whereWeRespond: {
     h2: 'Where we take emergency oil overspray calls from',
@@ -184,33 +177,33 @@ export const emergencyOilOverspray: ServicePageContent = {
   },
   faqs: [
     {
-      q: 'What is emergency oil overspray removal?',
-      a: "Emergency oil overspray removal is cleaning oil mist, crude residue or industrial fallout off vehicles after a plant or refinery incident. At CTR Pro Coat, emergency is the name of the service and the kind of situation it covers. It is a vehicle surface cleaning job done on paint, glass, wheels and trim.",
+      "q": "What is emergency oil overspray removal?",
+      "a": "Emergency oil overspray removal is cleaning oil mist, crude residue or industrial fallout off vehicles after a plant or refinery incident. It is a vehicle surface cleaning job done on paint, glass, wheels and trim."
     },
     {
-      q: 'Can industrial fallout be removed without repainting the car?',
-      a: "In most cases industrial fallout comes off with washing, clay, safe solvents and polishing, with no repaint needed. Residue that has sat for weeks in the sun can etch the clear coat and require heavier correction. We look at the vehicle and tell you what we expect before we start.",
+      "q": "Can industrial fallout be removed without repainting the car?",
+      "a": "In most cases industrial fallout comes off with washing, clay, safe solvents and polishing, with no repaint needed. Residue that has sat for weeks in the sun can etch the clear coat and require heavier correction. We look at the vehicle and tell you what we expect before we start."
     },
     {
-      q: 'What should I do if my car got hit with oil at a refinery or plant?',
-      a: "Leave it alone, take daylight photos of every side and report it to your employer's incident or claims contact. Do not scrub it or take it through an automatic car wash, since both can scratch or smear the paint. This is general guidance and not legal advice.",
+      "q": "What should I do if my car got hit with oil at a refinery or plant?",
+      "a": "Leave the residue alone, take daylight photos and report it to your employer's incident contact. Do not scrub it or take it through an automatic car wash, since grit can scratch the finish. Call with the details to discuss cleanup."
     },
     {
-      q: 'Who pays for industrial fallout removal on employee vehicles?',
-      a: "That depends on the facility, the contractor involved and the insurance carriers, so your employer's claims process is the place to start. We do not decide fault or coverage. Call to talk through the documentation your claims team needs from the shop.",
+      "q": "Who pays for industrial fallout removal on employee vehicles?",
+      "a": "That depends on who caused it and their coverage, and it's between you and them. We quote the cleanup; call with the details."
     },
     {
-      q: 'How much does emergency overspray removal cost?',
-      a: "Emergency overspray removal is quoted per job, based on the number of vehicles, the type of residue, how long it has been on and which surfaces it hit. A light mist on a few trucks prices very differently from heavy crude on a full lot. Call (985) 258-1414 for a quote.",
+      "q": "How much does emergency overspray removal cost?",
+      "a": "Emergency overspray removal is quoted per job, based on the number of vehicles, the type of residue, how long it has been on and which surfaces it hit. A light mist on a few trucks prices very differently from heavy crude on a full lot. Call (985) 258-1414 for a quote."
     },
     {
-      q: 'Do you handle paint overspray from plant maintenance or shipyard work?',
-      a: "Yes, we remove paint, epoxy and coating overspray that drifts onto vehicles from blasting and painting work at plants, fab yards and shipyards. The method depends on the coating and how long it has cured. Smaller residential and road-crew overspray jobs are covered on our overspray removal page.",
+      "q": "What information should a plant or yard have ready?",
+      "a": "Have the vehicle count, address, what landed on the vehicles and the timing ready. Mention access rules and whether photos are needed. Call (985) 258-1414 to discuss the cleanup and a quote."
     },
     {
-      q: 'Do you work on-site at plants in Louisiana?',
-      a: "Call us about on-site work and we will talk through your facility, access rules and vehicle count. Some jobs make sense to bring to our Lockport shop, and some need a different plan. We decide that with you job by job.",
-    },
+      "q": "Do you work on-site at plants in Louisiana?",
+      "a": "Call us about on-site work and we will talk through your facility, access rules and vehicle count. Some jobs make sense to bring to our Lockport shop, and some need a different plan. We decide that with you job by job."
+    }
   ],
   related: [
     'overspray-removal-louisiana',

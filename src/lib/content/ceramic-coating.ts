@@ -4,125 +4,130 @@ export const ceramicCoating: ServicePageContent = {
   slug: "ceramic-coating",
   kind: "hub",
   service: "Ceramic Coating",
-  metaTitle: "Ceramic Coating in Lockport, LA from $1,499",
+  metaTitle: "Ceramic Coating Services in Lockport, LA",
   metaDescription:
-    "Ceramic coating in Lockport, LA from $1,499 with glass, trim and wheel faces included, plus a lifetime warranty that requires yearly maintenance. Call the shop.",
+    "Ceramic coating from $1,499 for a new small sedan in Lockport, LA. Paint, glass, trim and wheel faces included. Lifetime warranty requires yearly maintenance.",
   h1: "Ceramic Coating in Lockport, LA",
-  eyebrow: "Cars, trucks, SUVs and RVs",
+  eyebrow: "Car, truck and SUV coatings. Ask about RVs.",
   intro:
-    "Ceramic coating gives your paint a hard, slick layer on top of the clear coat. We coat cars, trucks, SUVs and RVs at our shop on LA-1 in Lockport, and every job covers the paint, glass, trim and wheel faces. The paint is corrected before any coating goes on. Pricing starts at $1,499, and the coating carries a lifetime warranty as long as you bring the vehicle back for yearly maintenance.",
+    "We coat cars, trucks and SUVs at our shop on LA-1 in Lockport. The paint gets washed, decontaminated, inspected under the hexagon LED ceiling and corrected before coating. Pricing starts at $1,499 for a new small sedan and includes paint, glass, trim and wheel faces. Car, truck and SUV coatings carry a lifetime warranty with yearly maintenance. RV coating is quoted separately; call for pricing and coverage.",
   price: {
-    amount: "$1,499",
-    label: "Starting at",
-    note: "Includes a lifetime warranty with yearly maintenance. Bring the vehicle back once a year to keep coverage active.",
+    "amount": "$1,499",
+    "label": "Starting at",
+    "note": "For a new small sedan. Car, truck and SUV coatings carry a lifetime warranty with yearly maintenance."
   },
   heroFacts: [
     "Paint, glass, trim and wheel faces",
-    "Starting at $1,499",
-    "Lifetime warranty with yearly maintenance",
-    "Shop at 5609 LA-1, Lockport",
+    "From $1,499 for a new small sedan",
+    "Car, truck and SUV lifetime warranty with yearly maintenance",
+    "Shop at 5609 LA-1, Lockport"
   ],
   sections: [
     {
-      h2: "What ceramic coating does on a South Louisiana vehicle",
-      body: [
-        "Ceramic coating bonds to your clear coat and forms a hard layer that sheds water, bugs and grime far better than wax ever did. Down here a vehicle lives outside most of the year. It sits in a plant parking lot all shift, rides down LA-1 through lovebug clouds, and parks under oak trees that drip sap all spring.",
-        "Bare clear coat takes all of that directly. Bug remains etch into it, and hard rinse water leaves mineral rings that will not wipe off. With a coating on top, it takes that wear and the paint underneath keeps its gloss.",
+      "h2": "What ceramic coating does on a South Louisiana vehicle",
+      "body": [
+        "A coating makes washing easier and helps the paint shed water and grime. Down here, a vehicle may sit in an open lot all shift, ride through lovebug clouds on LA-1 and park under oak trees that drop sap.",
+        "The coating does not make that mess harmless. Bug remains and mineral deposits can still mark a coated finish if they sit too long. Regular washing matters, especially after a trip down the bayou or a stretch of wet weather."
       ],
-      subsections: [
+      "subsections": [
         {
-          h3: "Lovebugs and bug splatter",
-          body: "Lovebug season turns the front of a truck into a crust in a single drive to Thibodaux. On coated paint the bugs sit on top of the coating instead of baking into the clear, so a soak and a rinse gets most of them off without scrubbing.",
+          "h3": "Lovebugs and bug splatter",
+          "body": "Rinse bugs off soon after a drive. A coated surface can make cleanup easier, but leaving bug remains in the sun gives them more time to mark the finish."
         },
         {
-          h3: "Tree sap, bird droppings and UV",
-          body: "Sap and droppings get acidic as they bake in the afternoon sun. The coating slows that etching down and gives you time to clean it off. It also adds UV resistance that helps keep reds and blacks from going dull and chalky.",
+          "h3": "Tree sap and bird droppings",
+          "body": "Clean sap and droppings off promptly. A coating helps with cleanup, but it does not replace shade, regular washing or a cover when one is practical."
         },
         {
-          h3: "Salt air off the Gulf",
-          body: "If you live or work south of Lockport, toward Galliano, Golden Meadow or Port Fourchon, you know the film salt air leaves on everything. A coated surface lets that film rinse off the paint and trim with a hose.",
+          "h3": "Salt air off the Gulf",
+          "body": "Coastal air leaves salt film on vehicles around Galliano, Golden Meadow and Port Fourchon. Keep rinsing that film off coated paint instead of letting it build up."
         },
         {
-          h3: "Water spots and easier washing",
-          body: "Hard rinse water and rain that dries in the sun leave mineral spots on bare paint. Coated paint beads water up and sheds it, so fewer spots dry on the surface. Washing goes faster too, because dirt has a harder time grabbing hold.",
-        },
-      ],
+          "h3": "Water spots and washing",
+          "body": "Beading water can still leave mineral spots when it dries. Dry the vehicle after washing and avoid washing hot paint in direct sun."
+        }
+      ]
     },
     {
-      h2: "How much does ceramic coating cost in Lockport?",
-      body: [
-        "Ceramic coating at CTR Pro Coat starts at $1,499. That is the price for a new small sedan, and it includes the paint, glass, trim and wheel faces.",
-        "Bigger vehicles cost more because there is more surface to correct and coat. A full-size crew cab or a Suburban has a lot more paint than a Corvette. Paint in very rough shape, with heavy swirls or oxidation, is the only other thing that changes the number. Call (985) 258-1414 with the year, make and model and we will give you the price for yours.",
-      ],
+      "h2": "How much does ceramic coating cost in Lockport?",
+      "body": [
+        "Ceramic coating at CTR Pro Coat starts at $1,499 for a new small sedan. That includes the paint, glass, trim and wheel faces.",
+        "Bigger vehicles cost more because there is more surface to correct and coat. A full-size crew cab or a Suburban has a lot more paint than a Corvette. Paint condition also affects the price. Call (985) 258-1414 with the year, make and model and we will give you the price for yours."
+      ]
     },
     {
-      h2: "Why paint correction comes before the ceramic coating",
-      body: [
+      "h2": "Why paint correction comes before the ceramic coating",
+      "body": [
         "A ceramic coating locks in whatever is under it, so the paint has to be corrected first. If swirl marks and light scratches are still there when the coating goes on, they stay under the coating and you will see them every time the sun hits the car.",
-        "That is why we pair paint correction with ceramic coating. We machine polish the paint to pull out swirls, haze and light defects, then wipe it down so the coating bonds to bare clear coat. What you look at when you pick the vehicle up is corrected paint under a fresh layer of ceramic coating.",
-      ],
+        "We machine polish the paint to address swirls, haze and light defects before coating. Polishing has limits: a scratch through the clear coat needs paint work, and a coating will not hide it."
+      ]
     },
     {
-      h2: "The lifetime ceramic coating warranty and yearly maintenance",
-      body: [
-        "Our ceramic coating comes with a lifetime warranty with yearly maintenance. Bring the vehicle back to the shop once a year for an inspection and maintenance service, and the warranty stays active.",
-        "That yearly visit lets us check how the coating is holding up on your vehicle. Skip the yearly maintenance and the warranty lapses. For the details of what the warranty covers, call the shop at (985) 258-1414.",
-      ],
+      "h2": "The lifetime ceramic coating warranty and yearly maintenance",
+      "body": [
+        "Our car, truck and SUV ceramic coatings carry a lifetime warranty with yearly maintenance. Bring the vehicle back to the shop once a year for that maintenance service to keep coverage active. Call for RV or boat coverage details.",
+        "That yearly visit lets us check how the coating is holding up on your vehicle. Skip the yearly maintenance and the warranty lapses. For the details of what the warranty covers, call the shop at (985) 258-1414."
+      ]
     },
     {
-      h2: "Caring for your ceramic coated paint",
-      body: [
-        "A coated vehicle is easier to keep clean, but it still needs washing. A few habits keep the coating working the way it should.",
+      "h2": "Caring for your ceramic coated paint",
+      "body": [
+        "A coated vehicle is easier to keep clean, but it still needs washing. A few habits keep the coating working the way it should."
       ],
-      bullets: [
+      "bullets": [
         "Stay out of automatic car washes with brushes. They drag grit across the paint and wear the coating.",
         "Wash with a pH-neutral car soap, a clean wash mitt and a second bucket for rinsing the mitt.",
         "Dry with soft microfiber towels or blow it dry.",
         "Rinse off lovebugs, bird droppings and sap as soon as you can.",
         "Skip strong degreasers and harsh cleaners on the paint.",
-        "Ask us how long to wait before the first wash after pickup.",
-      ],
+        "Ask us how long to wait before the first wash after pickup."
+      ]
     },
     {
-      h2: "What a ceramic coating will not do",
-      body: [
+      "h2": "What a ceramic coating will not do",
+      "body": [
         "A ceramic coating is a protective layer, and it has limits. It will not stop rock chips from gravel trucks on LA-1, and it will not keep a key or a shopping cart from scratching the paint.",
-        "It also does not mean you never wash the vehicle again. What it does is make the paint easier to clean, hold its gloss longer and stand up better to sun, bugs and salt.",
-      ],
+        "It also does not mean you never wash the vehicle again. A coating makes washing easier and helps the paint shed water and grime. Keep cleaning bugs, sap and salt off promptly."
+      ]
     },
+    {
+      "h2": "RV ceramic coating",
+      "body": [
+        "We coat RVs at the Lockport shop. We wash and decontaminate first, then bring the RV into the shop under the hexagon LED ceiling to inspect it. Correction comes next, followed by coating.",
+        "RV pricing and coverage are separate from our car, truck and SUV offer. Call (985) 258-1414 with the RV's length and condition for a price and to ask what coverage applies. Mention how it is stored and any dull or weathered areas."
+      ]
+    }
   ],
   included: {
-    h2: "What comes with a ceramic coating",
-    items: [
-      "Hand wash and chemical decontamination",
-      "Clay bar treatment to remove bonded contamination",
-      "Paint inspection under the shop's LED lights",
-      "Machine paint correction matched to your paint",
-      "Panel wipe so the coating bonds to bare clear coat",
-      "Ceramic coating on the paint, glass, trim and wheel faces",
-      "Lifetime warranty with yearly maintenance",
-    ],
+    "h2": "What comes with a car, truck or SUV ceramic coating",
+    "items": [
+      "Wash and decontaminate",
+      "Paint inspection under the hexagon LED ceiling",
+      "Paint correction before coating",
+      "Ceramic coating on paint, glass, trim and wheel faces",
+      "Lifetime warranty with yearly maintenance for cars, trucks and SUVs"
+    ]
   },
   process: {
-    h2: "How a ceramic coating job runs at our Lockport shop",
-    steps: [
+    "h2": "How a ceramic coating job runs at our Lockport shop",
+    "steps": [
       {
-        name: "Wash and decontaminate",
-        text: "The vehicle gets a full hand wash, an iron and fallout treatment, and a clay bar pass to pull out anything bonded to the clear.",
+        "name": "Wash and decontaminate",
+        "text": "We wash and decontaminate the exterior before bringing the vehicle into the shop for inspection."
       },
       {
-        name: "Inspect under the LED lights",
-        text: "With the exterior clean, the vehicle comes into the shop under the hexagon LED ceiling, where we check the paint for swirls, scratches and etching.",
+        "name": "Inspect under the LED lights",
+        "text": "With the exterior clean, the vehicle comes into the shop under the hexagon LED ceiling, where we check the paint for swirls, scratches and etching."
       },
       {
-        name: "Correct the paint",
-        text: "We machine polish to remove swirl marks and haze, then wipe every panel down so nothing sits between the paint and the coating.",
+        "name": "Correct the paint",
+        "text": "We correct the paint before coating, addressing swirls and haze within the limits of the finish."
       },
       {
-        name: "Coat and cure",
-        text: "The coating goes on the paint, glass, trim and wheel faces and cures in the shop. The yearly maintenance visit keeps the lifetime warranty active.",
-      },
-    ],
+        "name": "Coat and cure",
+        "text": "We apply the coating after correction. Car, truck and SUV coatings carry a lifetime warranty with yearly maintenance. Call for RV coverage details."
+      }
+    ]
   },
   serviceArea: {
     h2: "Ceramic coating for Lockport and the Bayou Region",
@@ -130,33 +135,33 @@ export const ceramicCoating: ServicePageContent = {
   },
   faqs: [
     {
-      q: "How much does ceramic coating cost at CTR Pro Coat?",
-      a: "Ceramic coating starts at $1,499 at our Lockport shop for a new small sedan, and that includes the glass, trim and wheel faces. Larger vehicles cost more because there is more surface to coat. Call (985) 258-1414 with your vehicle for a price.",
+      "q": "How much does ceramic coating cost at CTR Pro Coat?",
+      "a": "Ceramic coating starts at $1,499 at our Lockport shop for a new small sedan, and that includes the glass, trim and wheel faces. Larger vehicles cost more because there is more surface to coat. Call (985) 258-1414 with your vehicle for a price."
     },
     {
-      q: "What surfaces does the ceramic coating cover?",
-      a: "Every ceramic coating job at CTR Pro Coat covers the paint, the glass, the trim and the wheel faces. All of it is included in the price, which starts at $1,499. The coating is applied in our shop after the paint is washed, decontaminated and corrected.",
+      "q": "What surfaces does the ceramic coating cover?",
+      "a": "Our car, truck and SUV coating covers paint, glass, trim and wheel faces. Pricing starts at $1,499 for a new small sedan. We wash and decontaminate, inspect under the hexagon LED ceiling, correct, then coat. Call for RV or boat scope and pricing."
     },
     {
-      q: "Does your ceramic coating come with a warranty?",
-      a: "Yes, ceramic coatings from our shop carry a lifetime warranty with yearly maintenance. You bring the vehicle back once a year for an inspection and maintenance service to keep the warranty active. Call the shop for the details of what the warranty covers.",
+      "q": "Does your ceramic coating come with a warranty?",
+      "a": "Car, truck and SUV ceramic coatings carry a lifetime warranty with yearly maintenance. Bring the vehicle back once a year for that service to keep coverage active. Call to ask what the warranty covers. RV and boat coverage must be discussed separately."
     },
     {
-      q: "Do I need paint correction before ceramic coating?",
-      a: "Yes, the paint gets corrected before it is coated. A ceramic coating seals in whatever is under it, including swirl marks and light scratches. Correcting first means the coating locks in clean, glossy paint.",
+      "q": "Do I need paint correction before ceramic coating?",
+      "a": "Yes, the paint gets corrected before it is coated. A ceramic coating seals in whatever is under it, including swirl marks and light scratches. Correcting first means the coating locks in clean, glossy paint."
     },
     {
-      q: "Will ceramic coating protect my paint from lovebugs?",
-      a: "Ceramic coating makes lovebugs much easier to remove and slows down the etching their remains cause. The bugs sit on top of the coating instead of baking into the clear coat. You still want to rinse them off soon after a drive.",
+      "q": "Will ceramic coating protect my paint from lovebugs?",
+      "a": "A coating can make bug cleanup easier, but bugs still need to come off promptly. Their remains can mark a coated finish if they sit in the sun. Rinse them off soon after a drive."
     },
     {
-      q: "Can I take a ceramic coated car through an automatic car wash?",
-      a: "Stay away from automatic washes that use brushes, because they drag grit across the paint and wear down the coating. A hand wash with pH-neutral soap and clean microfiber is the way to go. Touchless washes are gentler, but ask us before you use one.",
+      "q": "Can I take a ceramic coated car through an automatic car wash?",
+      "a": "Stay away from automatic washes that use brushes, because they drag grit across the paint and wear down the coating. A hand wash with pH-neutral soap and clean microfiber is the way to go. Touchless washes are gentler, but ask us before you use one."
     },
     {
-      q: "Does ceramic coating stop rock chips and scratches?",
-      a: "No, a ceramic coating does not stop rock chips or deep scratches. It is a thin, hard layer that helps with UV, bugs, sap, salt air and water spots. It also makes the vehicle easier to wash.",
-    },
+      "q": "Do you ceramic coat RVs?",
+      "a": "Yes, at our Lockport shop. Call (985) 258-1414 with the RV's length and condition for a price and to ask what coverage applies. RV pricing and coverage are separate from the car, truck and SUV offer."
+    }
   ],
   related: [
     "paint-correction",
@@ -165,7 +170,7 @@ export const ceramicCoating: ServicePageContent = {
     "window-tinting",
   ],
   cta: {
-    h2: "Get a ceramic coating price",
-    body: "Call (985) 258-1414 or use the contact form to tell us about your vehicle. Ceramic coating starts at $1,499 with the glass, trim and wheel faces included.",
+    "h2": "Get a ceramic coating price",
+    "body": "Call (985) 258-1414 or use the contact form to tell us about your vehicle. Car coating starts at $1,499 for a new small sedan, including glass, trim and wheel faces. Call for RV pricing and coverage."
   },
 }

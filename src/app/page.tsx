@@ -23,14 +23,6 @@ export const metadata: Metadata = {
   },
 }
 
-const howTo = {
-  '@context': 'https://schema.org',
-  '@type': 'HowTo',
-  name: home.process.h2,
-  description: home.process.intro,
-  step: home.process.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text })),
-}
-
 function Sq({ k, size, priority = false, className = '' }: { k: PhotoKey; size: number; priority?: boolean; className?: string }) {
   return (
     <Image src={photos[k].src} alt={photos[k].alt} width={414} height={414} priority={priority} sizes={`${size}px`} className={`photo ${className}`} />
@@ -40,7 +32,7 @@ function Sq({ k, size, priority = false, className = '' }: { k: PhotoKey; size: 
 export default function Home() {
   return (
     <>
-      <Schema data={[localBusinessSchema, websiteSchema, personSchema, howTo]} />
+      <Schema data={[localBusinessSchema, websiteSchema, personSchema]} />
 
       {/* HERO */}
       <section className="on-dark bg-ink text-white">
@@ -96,7 +88,7 @@ export default function Home() {
             <div className="mx-auto w-full max-w-[288px]"><Sq k="redHood" size={288} className="border border-coal/10" /></div>
           </div>
           <ul className="mt-12 grid border-t border-coal/20 md:grid-cols-2 md:gap-x-12">
-            {services.map((s, i) => (
+            {services.filter((s) => s.key !== 'emergency-oil-overspray-removal-louisiana').map((s, i) => (
               <li key={s.key} className="border-b border-coal/20">
                 <Link href={s.href} className="group grid grid-cols-[40px_1fr_24px] items-start gap-3 py-6">
                   <span className="pt-1 font-display text-sm font-bold text-red-dark">{String(i + 1).padStart(2, '0')}</span>
@@ -140,6 +132,7 @@ export default function Home() {
               <div key={w.h3} className="border-t border-coal/30 pt-5">
                 <h3 className="h3">{w.h3}</h3>
                 <p className="mt-2">{w.body}</p>
+                {w.h3 === 'Boats and big rigs welcome' && <Link href="/services/semi-truck-detailing-aluminum-polishing" className="link mt-3 inline-block">Semi truck and tanker detailing &amp; polishing &rarr;</Link>}
               </div>
             ))}
           </div>
@@ -204,7 +197,7 @@ export default function Home() {
               <li><Link className="link" href="/services/window-tinting-thibodaux-la">Window tinting in Thibodaux</Link></li>
               <li><Link className="link" href="/services/overspray-removal-louisiana">Overspray removal across Louisiana</Link></li>
             </ul>
-            <address className="mt-6 not-italic">{site.address.street}, {site.address.city}, {site.address.state} {site.address.zip} · {site.hours.display}</address>
+            <address className="mt-6 not-italic">{site.address.street}, {site.address.city}, {site.address.state} {site.address.zip} · Call <a href={site.phoneHref} className="link">{site.phone}</a> for shop hours</address>
           </div>
         </div>
       </section>

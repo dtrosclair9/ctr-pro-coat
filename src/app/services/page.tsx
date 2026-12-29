@@ -7,8 +7,8 @@ import { pageMeta } from '@/lib/meta'
 import { getServicePage } from '@/lib/content'
 
 export const metadata = pageMeta({
-  title: 'Coating, Tint & Detailing Services',
-  description: 'Ceramic coating from $1,499, window tinting, paint correction, auto detailing, marine ceramic coating and overspray removal at CTR Pro Coat in Lockport, LA.',
+  title: 'Coating, Tint & Detailing in Lockport, LA',
+  description: 'Ceramic coating from $1,499 for a new small sedan, auto tint, home and business tint, and detailing. CTR Pro Coat on LA-1 in Lockport, LA. Call for a quote.',
   path: '/services',
 })
 
@@ -27,8 +27,8 @@ export default function ServicesIndex() {
       <section className="bg-paper">
         <div className="wrap py-12 md:py-16">
           <Breadcrumbs items={[{ href: '/', label: 'Home' }, { href: '/services', label: 'Services' }]} />
-          <h1 className="h1 mt-8">Auto Protection &amp; Detailing Services in Lockport, LA</h1>
-          <p className="mt-5 max-w-2xl text-lg">Everything we do at the shop on LA-1, from ceramic coating and window tint to emergency oil overspray cleanup for plant parking lots.</p>
+          <h1 className="h1 mt-8">Ceramic Coating, Window Tinting &amp; Detailing in Lockport, LA</h1>
+          <p className="mt-5 max-w-2xl text-lg">Ceramic coating, auto tint, detailing and polishing at our shop on LA-1 in Lockport. We also install home and business window film on site across Lafourche and Terrebonne.</p>
         </div>
       </section>
       <section className="section bg-white">
@@ -42,8 +42,8 @@ export default function ServicesIndex() {
                   <p className="mt-2 max-w-2xl">{s.page?.intro}</p>
                 </div>
                 <div className="md:text-right">
-                  {s.page?.price ? <p className="font-semibold">{s.page.price.label} {s.page.price.amount}</p> : <p className="font-semibold">Quoted after we see it</p>}
-                  <Link href={s.href} className="link mt-2 inline-block">Details</Link>
+                  {s.page?.price ? <p className="font-semibold">From {s.page.price.amount} for a new small sedan</p> : <p className="font-semibold">Call for a quote</p>}
+                  <Link href={s.href} className="link mt-2 inline-block font-semibold">View details &rarr;</Link>
                 </div>
               </div>
             </li>

@@ -48,7 +48,7 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
       {/* Body sections: first section gets a side photo */}
       <div className="bg-white">
         {c.sections.map((s, i) => (
-          <section key={s.h2} className={`section ${i > 0 ? 'border-t border-coal/10' : ''}`}>
+          <section key={s.h2} className={`py-16 ${i > 0 ? 'border-t border-coal/10' : ''}`}>
             <div className={`wrap grid gap-10 ${i === 0 && sideKey ? 'lg:grid-cols-[1fr_288px] lg:gap-16' : ''}`}>
               <div className="max-w-3xl">
                 <h2 className="h2">{s.h2}</h2>
@@ -62,6 +62,7 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
                     ))}
                   </ul>
                 )}
+                {s.links && <ul className="mt-5 space-y-2">{s.links.map((link) => <li key={link.href}><Link href={link.href} className="link font-semibold">{link.label} &rarr;</Link></li>)}</ul>}
                 {s.subsections && (
                   <div className="mt-8 grid gap-8 md:grid-cols-2">
                     {s.subsections.map((h) => (
@@ -94,7 +95,7 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
             <aside className="self-start border-y border-coal/25 py-6">
               <h3 className="h3">Our Lockport shop</h3>
               <address className="mt-3 not-italic">{site.address.street}<br />{site.address.city}, {site.address.state} {site.address.zip}</address>
-              <p className="mt-2">{site.hours.display}</p>
+              <p className="mt-2">Call <a href={site.phoneHref} className="link">{site.phone}</a> for shop hours</p>
               <p className="mt-2"><a href={site.phoneHref} className="link font-bold">{site.phone}</a></p>
               <p className="mt-4"><a className="link" href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent('CTR Pro Coat, 5609 LA-1, Lockport, LA 70374')}`} rel="noopener">Get directions to the shop</a></p>
             </aside>
@@ -153,7 +154,7 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
           <div>
             <h2 className="h2">{c.serviceArea.h2}</h2>
             <p className="mt-5">{c.serviceArea.body}</p>
-            <p className="mt-5 text-[15px]"><span className="font-semibold">Towns we serve:</span> {serviceAreaTowns.join(', ')}.</p>
+            <p className="mt-5 text-[15px]"><span className="font-semibold">Towns we serve:</span> {(c.city?.name === 'Houma' ? [...serviceAreaTowns, 'Chauvin', 'Dulac', 'Montegut', 'Bayou Cane', 'Schriever'] : serviceAreaTowns).join(', ')}.</p>
           </div>
           <div>
             <h2 className="h3">Related services</h2>

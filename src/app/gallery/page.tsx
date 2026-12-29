@@ -7,7 +7,7 @@ import { pageMeta } from '@/lib/meta'
 import { photos, galleryPhotos } from '@/lib/images'
 
 export const metadata = pageMeta({
-  title: 'Coating & Detailing Work Gallery',
+  title: 'Coating & Detail Gallery in Lockport, LA',
   description: 'Photos of real CTR Pro Coat work in Lockport, LA: ceramic coated trucks and cars under our hexagon lights, coated boats, detailed interiors and polished semis.',
   path: '/gallery',
 })

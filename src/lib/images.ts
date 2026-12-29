@@ -76,6 +76,7 @@ export const pagePhotos: Record<string, PhotoKey[]> = {
   'window-tinting-houma-la': ['blackSuvOutdoor', 'cadillacRear', 'silverSuvGlass', 'lincoln', 'rangeRover'],
   'window-tinting-thibodaux-la': ['blackDoor', 'silveradoOutdoor', 'bmw', 'cadillacSuv', 'porscheSide'],
   'paint-correction': ['mustangHood', 'blueTruck', 'blackDoor', 'whitePanel', 'blackHood'],
+  'semi-truck-detailing-aluminum-polishing': ['tanker', 'semiWheelsRed', 'peterbilt', 'tankerSide', 'semiChrome', 'semiWheel'],
   'auto-detailing': ['truckFloor', 'genesisInterior', 'escaladeInterior', 'tanSeats', 'dashSeats', 'semiWheel'],
   'boat-ceramic-coating': ['bulletDecal', 'blackjackHull', 'seacatHull', 'mercury', 'sportsmanHull', 'tracker', 'yamaha'],
   'overspray-removal-louisiana': ['whitePanel', 'f250Side', 'challenger', 'blackFender', 'corvetteOutdoor'],

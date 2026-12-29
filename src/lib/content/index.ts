@@ -1,4 +1,6 @@
 import type { ServicePageContent } from './types'
+import { residentialCommercialWindowTinting } from './residential-commercial-window-tinting'
+import { semiTruckDetailing } from './semi-truck-detailing-aluminum-polishing'
 import { ceramicCoating } from './ceramic-coating'
 import { paintCorrection } from './paint-correction'
 import { boatCeramicCoating } from './boat-ceramic-coating'
@@ -14,9 +16,11 @@ import { ceramicCoatingThibodaux } from './ceramic-coating-thibodaux'
 export const servicePages: ServicePageContent[] = [
   ceramicCoating,
   windowTinting,
+  residentialCommercialWindowTinting,
   paintCorrection,
   autoDetailing,
   boatCeramicCoating,
+  semiTruckDetailing,
   oversprayRemoval,
   emergencyOilOverspray,
   ceramicCoatingHouma,
@@ -30,6 +34,8 @@ export const getServicePage = (slug: string) => servicePages.find((p) => p.slug 
 const TITLES: Record<string, string> = {
   'ceramic-coating': 'Ceramic Coating',
   'window-tinting': 'Window Tinting',
+  'residential-commercial-window-tinting': 'Residential & Commercial Window Tinting',
+  'semi-truck-detailing-aluminum-polishing': 'Semi Truck & Tanker Polishing',
   'paint-correction': 'Paint Correction',
   'auto-detailing': 'Auto Detailing',
   'boat-ceramic-coating': 'Marine Ceramic Coating',

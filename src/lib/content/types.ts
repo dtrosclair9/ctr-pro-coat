@@ -5,6 +5,7 @@ export type Section = {
   /** Paragraphs. Plain text, no markdown. First sentence after a question H2 must answer it directly. */
   body: string[]
   bullets?: string[]
+  links?: { href: string; label: string }[]
   subsections?: { h3: string; body: string }[]
 }
 
@@ -26,7 +27,7 @@ export type ServicePageContent = {
   intro: string
   /** Only confirmed prices. Omit otherwise. */
   price?: { amount: string; label: string; note?: string }
-  /** Short scannable facts shown in the hero strip, e.g. "Starting at $1,499". 3–4 items, confirmed facts only. */
+  /** Short scannable facts shown in the hero strip, e.g. "From $1,499 for a new small sedan". 3–4 items, confirmed facts only. */
   heroFacts: string[]
   sections: Section[]
   included: { h2: string; items: string[] }

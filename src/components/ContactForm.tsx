@@ -14,7 +14,11 @@ const SERVICE_OPTIONS = [
   'Window tinting',
   'Paint correction',
   'Auto detailing',
-  'Boat ceramic coating',
+  'Marine ceramic coating',
+  'Residential or commercial window tint',
+  'Car waxing',
+  'RV ceramic coating',
+  'Semi truck or tanker polishing',
   'Overspray removal',
   'Emergency oil overspray / industrial fallout',
   'Something else',
@@ -63,7 +67,7 @@ export default function ContactForm() {
     return (
       <div role="status" className="border-l-4 border-red bg-paper p-6">
         <h2 className="h3">Thanks, we got it.</h2>
-        <p className="mt-2">We will get back to you during shop hours. If it is urgent, call {site.phone}.</p>
+        <p className="mt-2">We will get back to you about your request. If it is urgent, call {site.phone}.</p>
       </div>
     )
   }
@@ -94,7 +98,7 @@ export default function ContactForm() {
           </select>
         </div>
         <div>
-          <label htmlFor="vehicle" className={lbl}>Vehicle or boat (year, make, model)</label>
+          <label htmlFor="vehicle" className={lbl}>Vehicle, boat or property (year, make, model or address)</label>
           <input id="vehicle" name="vehicle" className={field} />
         </div>
       </div>

@@ -19,6 +19,7 @@ export const site = {
     parish: 'Lafourche Parish',
   },
   geo: { lat: 29.6446, lng: -90.5414 },
+  // UNCONFIRMED — do not render until Colin confirms
   hours: { days: 'Monday to Friday', open: '07:30', close: '17:00', display: 'Mon to Fri, 7:30 AM to 5:00 PM' },
   // OrbisX online booking (from CTR's Facebook page, fbclid stripped). Dayne 2026-11-11.
   booking: 'https://orbisx.ca/app/booknow/VSSpn',
@@ -28,7 +29,7 @@ export const site = {
   },
   sister: { name: 'Elite Custom Automotive', url: 'https://elitecustomauto.co' },
   description:
-    'CTR Pro Coat is a ceramic coating, window tinting and auto detailing shop on LA-1 in Lockport, Louisiana. It also does paint correction, marine ceramic coating, overspray removal, and emergency oil overspray and industrial fallout removal for plants across South Louisiana.',
+    'CTR Pro Coat is a ceramic coating, window tinting and auto detailing shop on LA-1 in Lockport, Louisiana. It also offers on-site home and business window tint across Lafourche and Terrebonne, car waxing, RV and marine ceramic coating, semi truck and aluminum tanker detailing and polishing, paint correction, overspray removal, and emergency oil and industrial fallout cleanup.',
   // Colin 2026-12-01 call: never name the coating brand. Price includes glass, trim and wheel faces.
   ceramic: { startingAt: 1499, includes: 'paint, glass, trim and wheel faces', warranty: 'Lifetime warranty with yearly maintenance' },
 }
@@ -36,6 +37,8 @@ export const site = {
 export type ServiceKey =
   | 'ceramic-coating'
   | 'window-tinting'
+  | 'residential-commercial-window-tinting'
+  | 'semi-truck-detailing-aluminum-polishing'
   | 'paint-correction'
   | 'auto-detailing'
   | 'boat-ceramic-coating'
@@ -44,10 +47,12 @@ export type ServiceKey =
 
 export const services: { key: ServiceKey; nav: string; short: string; href: string }[] = [
   { key: 'ceramic-coating', nav: 'Ceramic Coating', short: 'Ceramic coating for cars, trucks, SUVs and RVs', href: '/services/ceramic-coating' },
-  { key: 'window-tinting', nav: 'Window Tinting', short: 'Car and truck window tint, metered to Louisiana law', href: '/services/window-tinting' },
+  { key: 'window-tinting', nav: 'Window Tinting', short: 'Car, truck and SUV tint installed to Louisiana law', href: '/services/window-tinting' },
+  { key: 'residential-commercial-window-tinting', nav: 'Residential & Commercial Tint', short: 'Home and business window film installed on site', href: '/services/residential-commercial-window-tinting' },
   { key: 'paint-correction', nav: 'Paint Correction', short: 'Swirl and scratch removal that brings back the gloss', href: '/services/paint-correction' },
-  { key: 'auto-detailing', nav: 'Auto Detailing', short: 'Full interior and exterior detailing', href: '/services/auto-detailing' },
+  { key: 'auto-detailing', nav: 'Auto Detailing', short: 'Full interior and exterior detailing, plus car waxing', href: '/services/auto-detailing' },
   { key: 'boat-ceramic-coating', nav: 'Marine Ceramic Coating', short: 'Gelcoat protection for marine vessels', href: '/services/boat-ceramic-coating' },
+  { key: 'semi-truck-detailing-aluminum-polishing', nav: 'Semi Truck & Tanker Polishing', short: 'Semi truck and aluminum tanker detailing and polishing', href: '/services/semi-truck-detailing-aluminum-polishing' },
   { key: 'overspray-removal-louisiana', nav: 'Overspray Removal', short: 'Paint, concrete and tar overspray off your vehicle', href: '/services/overspray-removal-louisiana' },
   { key: 'emergency-oil-overspray-removal-louisiana', nav: 'Emergency Oil & Fallout Removal', short: 'Emergency oil overspray and industrial fallout removal for plant lots', href: '/services/emergency-oil-overspray-removal-louisiana' },
 ]

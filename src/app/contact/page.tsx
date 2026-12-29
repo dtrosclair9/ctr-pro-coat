@@ -6,7 +6,7 @@ import { pageMeta } from '@/lib/meta'
 import { ids } from '@/lib/schema'
 
 export const metadata = pageMeta({
-  title: 'Contact Us in Lockport, LA',
+  title: 'Contact & Book Our Shop in Lockport, LA',
   description: 'Call (985) 258-1414 or send a quote request for ceramic coating, window tinting, detailing or overspray removal at CTR Pro Coat, 5609 LA-1 in Lockport, LA.',
   path: '/contact',
 })
@@ -21,7 +21,11 @@ export default function ContactPage() {
         <div className="wrap py-12 md:py-16">
           <Breadcrumbs items={[{ href: '/', label: 'Home' }, { href: '/contact', label: 'Contact' }]} />
           <h1 className="h1 mt-8">Contact CTR Pro Coat in Lockport, LA</h1>
-          <p className="mt-5 max-w-2xl text-lg">Tell us about the vehicle or boat and what you want done. We answer quote requests during shop hours. For an oil overspray incident at a plant, calling is faster.</p>
+          <p className="mt-5 max-w-2xl text-lg">Call (985) 258-1414, book online or send a quote request below.</p>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a href={site.phoneHref} className="btn-red">Call {site.phone}</a>
+            <a href={site.booking} className="btn-ghost-light" target="_blank" rel="noopener">Book Online</a>
+          </div>
         </div>
       </section>
       <section className="section bg-white">
@@ -39,7 +43,7 @@ export default function ContactPage() {
             <div className="border-t-2 border-coal pt-5">
               <h2 className="h3">Call the shop</h2>
               <p className="mt-2"><a href={site.phoneHref} className="font-display text-2xl font-bold hover:underline">{site.phone}</a></p>
-              <p className="mt-1">{site.hours.display}</p>
+              <p className="mt-1">Call <a href={site.phoneHref} className="link">{site.phone}</a> for shop hours</p>
             </div>
             <div className="border-t-2 border-coal pt-5">
               <h2 className="h3">Visit</h2>
