@@ -10,7 +10,7 @@ export const windowTinting: ServicePageContent = {
   h1: 'Car Window Tinting in Lockport, LA',
   eyebrow: 'Window Tinting on LA-1',
   intro:
-    "Car window tinting at CTR Pro Coat is done inside our shop on LA-1 in Lockport. We tint cars, trucks and SUVs for people up and down Bayou Lafourche who are tired of a cab that cooks in the parking lot. The film you pick has to fit Louisiana's 2025 tint law, and your factory glass counts toward that number.",
+    "We install car window tint inside our shop on LA-1 in Lockport. We tint cars, trucks and SUVs for people up and down Bayou Lafourche who are tired of a cab that cooks in the parking lot. The film you pick has to fit Louisiana's 2025 tint law, and your factory glass counts toward that number.",
   heroFacts: [
     'Cars, trucks and SUVs',
     "Built to Louisiana's 2025 tint law",
@@ -27,31 +27,17 @@ export const windowTinting: ServicePageContent = {
       ]
     },
     {
-      "h2": "Ceramic tint vs dyed and carbon window film",
+      "h2": "Picking the right tint film for Louisiana heat",
       "body": [
-        "Dyed, carbon and ceramic describe broad types of window film. These are general differences, not a list of films stocked at our shop. Call to ask which films we install for your vehicle."
+        "Darker tint does not automatically block more heat. Film options range from basic shade film up to higher heat-rejection films that keep a cab cooler even in a lighter, legal shade. Tell us what you drive and whether your main goal is cutting heat, cutting glare or matching factory privacy glass, and we'll go over the films we carry."
       ],
-      "subsections": [
-        {
-          "h3": "Dyed film",
-          "body": "Dyed film uses dye for shade and glare control. Color stability and heat performance depend on the product. Ask an installer how a particular film holds up in the sun."
-        },
-        {
-          "h3": "Carbon film",
-          "body": "Carbon film uses carbon particles. Its appearance and heat control vary by product, so compare the film specifications instead of choosing by the name alone."
-        },
-        {
-          "h3": "Ceramic tint",
-          "body": "Ceramic films use ceramic particles to control heat while allowing visible light through. A lighter shade can still offer heat control. Call to ask which films we install for your vehicle."
-        }
-      ]
     },
     {
       "h2": "What window tint is legal in Louisiana?",
       "body": [
         "For passenger cars, Louisiana requires at least 25 percent light transmission on front and rear side windows and 12 percent on the back glass, with film and factory glass measured together. On trucks, SUVs and other multipurpose vehicles, the light-transmission rule does not apply behind the driver. See our Louisiana tint law guide for the full rules.",
         "The law reads the film and the glass as one number. Factory glass already blocks some light, so a 25 percent film on top of it can read lower than 25 on a meter. The film has to be picked with your glass in mind, and sometimes the legal choice is a shade lighter than you expected.",
-        "Reflectance is capped at 20 percent, so mirror-style film is out. On the windshield, Louisiana allows a strip across the top that cannot reach more than five inches down and cannot be red or amber. Our Louisiana window tint law guide breaks down every window, the medical exemption and what changed in 2025."
+        "Reflectance is capped at 20 percent, so mirror-style film is out. On the windshield, Louisiana allows a strip across the top that cannot reach more than five inches down and cannot be red or amber."
       ]
     },
     {
@@ -64,7 +50,6 @@ export const windowTinting: ServicePageContent = {
         "The film available for your vehicle and the shade you choose",
         "How many windows you want done, from just the front two to the whole vehicle",
         "Vehicle size and glass shape, because a crew cab or a curved back glass takes more film and more time",
-        "If your vehicle already has tint, call before booking and we'll tell you what it needs.",
         "Add-ons like a windshield strip"
       ]
     },
@@ -101,7 +86,7 @@ export const windowTinting: ServicePageContent = {
       },
       {
         "name": "Prep and install",
-        "text": "We prepare the glass and install the film inside the shop. If your vehicle already has tint, call before booking and we'll tell you what it needs."
+        "text": "We prep the glass and install the new film indoors. Let us know ahead of time if there is old film on the windows."
       },
       {
         "name": "Aftercare",
@@ -116,7 +101,7 @@ export const windowTinting: ServicePageContent = {
   faqs: [
     {
       "q": "How dark can car window tint be in Louisiana?",
-      "a": "For passenger cars, Louisiana requires at least 25 percent light transmission on front and rear side windows and 12 percent on the back glass, with film and factory glass measured together. On trucks, SUVs and other multipurpose vehicles, the light-transmission rule does not apply behind the driver. See our Louisiana tint law guide for the full rules."
+      "a": "For passenger cars, Louisiana requires at least 25% light transmission on front and rear side windows and 12% on the back glass, with factory glass and film measured together. Trucks, SUVs and other multipurpose vehicles have no darkness limit behind the driver, though front doors still must meet 25%."
     },
     {
       "q": "Is ceramic tint worth it over regular tint?",
@@ -124,7 +109,7 @@ export const windowTinting: ServicePageContent = {
     },
     {
       "q": "How much does window tinting cost in Lockport, LA?",
-      "a": "Window tint pricing depends on the vehicle, the windows you want covered and the film. Call (985) 258-1414 with the year, make and model for a quote. If your vehicle already has tint, call before booking and we'll tell you what it needs."
+      "a": "Window tint pricing depends on the vehicle, the windows you want covered and the film. Call (985) 258-1414 with the year, make and model for a quote."
     },
     {
       "q": "Can you tint my windshield in Louisiana?",
@@ -140,7 +125,7 @@ export const windowTinting: ServicePageContent = {
     },
     {
       "q": "Can you remove old, bubbled or purple tint?",
-      "a": "If your vehicle already has tint, call before booking and we'll tell you what it needs."
+      "a": "If your vehicle already has old tint on the glass, call (985) 258-1414 before booking and we will tell you whether we can take the job."
     }
   ],
   related: [

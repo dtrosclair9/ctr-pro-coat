@@ -6,10 +6,11 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import { site, services } from '@/config/site'
 
-export default function Header() {
+export default function Header({ callFirstPaths }: { callFirstPaths: string[] }) {
   const [open, setOpen] = useState(false)
   const [svcOpen, setSvcOpen] = useState(false)
   const pathname = usePathname()
+  const callFirst = callFirstPaths.includes(pathname)
   const menuRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -106,7 +107,11 @@ export default function Header() {
             <Link href="/about" className="mt-2 py-3 text-lg font-semibold text-white">About</Link>
             <Link href="/contact" className="py-3 text-lg font-semibold text-white">Contact</Link>
             <a href={site.phoneHref} className="btn-red mt-3 w-full">Call {site.phone}</a>
-            <a href={site.booking} className="btn-ghost-dark mt-3 w-full" target="_blank" rel="noopener">Book Online</a>
+            {callFirst ? (
+              <Link href="/contact" className="btn-ghost-dark mt-3 w-full">Request a quote</Link>
+            ) : (
+              <a href={site.booking} className="btn-ghost-dark mt-3 w-full" target="_blank" rel="noopener">Book Online</a>
+            )}
           </nav>
         </div>
       )}

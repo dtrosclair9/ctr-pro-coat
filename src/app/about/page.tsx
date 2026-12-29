@@ -52,7 +52,7 @@ export default function AboutPage() {
             <div className="border-t-2 border-coal pt-5">
               <h2 className="h3">Find us</h2>
               <address className="mt-2 not-italic">{site.address.street}<br />{site.address.city}, {site.address.state} {site.address.zip}</address>
-              <p className="mt-2">Call <a href={site.phoneHref} className="link">{site.phone}</a> for shop hours</p>
+              <p className="mt-2">Call for shop hours</p>
               <p className="mt-2"><a href={site.phoneHref} className="link font-bold">{site.phone}</a></p>
               <p className="mt-4"><Link href="/services" className="link">See our services</Link></p>
             </div>

@@ -65,7 +65,7 @@ export const home = {
   },
   boats: {
     "h2": "Boat ceramic coating for bayou and Gulf boats",
-    "body": "Chalky gelcoat comes with time in the sun and salt around Leeville, Fourchon and Grand Isle. We compound oxidized gelcoat before coating bass boats, bay boats and center consoles. Call to discuss the surfaces you want coated and ask about coverage for your boat."
+    "body": "Chalky gelcoat comes with time in the sun and salt around Leeville, Fourchon and Grand Isle. We compound oxidized gelcoat before coating bass boats, bay boats and center consoles. Call (985) 258-1414 with your boat's size and condition for a quote."
   },
   about: {
     "label": "Owner-operated in Lockport",
@@ -74,7 +74,7 @@ export const home = {
   },
   area: {
     "h2": "Serving Lafourche and Terrebonne from Lockport",
-    "body": "The shop is at 5609 LA-1, right on Bayou Lafourche. Thibodaux and Houma are each about 20 miles away, and South Lafourche from Larose to Golden Meadow is a short drive down the bayou. Call (985) 258-1414 for shop hours."
+    "body": "The shop is at 5609 LA-1, right on Bayou Lafourche. Thibodaux and Houma are each about 20 miles away, and South Lafourche from Larose to Golden Meadow is a short drive down the bayou."
   },
   faqs: [
     {

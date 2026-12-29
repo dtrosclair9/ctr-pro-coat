@@ -11,7 +11,7 @@ export const windowTintingThibodaux: ServicePageContent = {
   h1: 'Car Window Tinting in Thibodaux, LA',
   eyebrow: 'Down the bayou from Thibodaux',
   intro:
-    "Thibodaux is about a 25 minute drive down Bayou Lafourche from our Lockport shop. We tint cars, trucks and SUVs to Louisiana law. Call with your vehicle and which windows you want tinted before making the trip down LA-1.",
+    "Our Lockport shop is about a 25 minute drive down Bayou Lafourche from Thibodaux. We tint cars, trucks and SUVs to Louisiana law. Call with your vehicle and which windows you want tinted before making the trip down LA-1.",
   heroFacts: [
     'About 25 minutes from Thibodaux',
     'Tinted to the 2025 Louisiana law',
@@ -30,7 +30,7 @@ export const windowTintingThibodaux: ServicePageContent = {
     {
       "h2": "Car window tinting for Nicholls students and first cars",
       "body": [
-        "Heading to class at Nicholls or commuting through Thibodaux? Tell us where the sun hits you on the drive and which windows you want tinted. If your vehicle already has tint, call before booking and we'll tell you what it needs.",
+        "Heading to class at Nicholls or commuting through Thibodaux? Tell us where the sun hits you on the drive and which windows you want tinted.",
         "For a vehicle parked in an open campus lot, ask about heat and glare control at a legal shade. Darker film does not always mean better heat control. Call to ask which films we install for your vehicle."
       ]
     },
@@ -38,7 +38,19 @@ export const windowTintingThibodaux: ServicePageContent = {
       "h2": "Is 25 percent tint legal in Thibodaux?",
       "body": [
         "For passenger cars, Louisiana requires at least 25 percent light transmission on front and rear side windows and 12 percent on the back glass, with film and factory glass measured together. On trucks, SUVs and other multipurpose vehicles, the light-transmission rule does not apply behind the driver. See our Louisiana tint law guide for the full rules.",
-        "Since factory glass blocks some light on its own, a film labeled 25 percent can read darker once it is on. Ask us to check your glass before you pick a shade. The full breakdown is on our Louisiana window tint law page."
+        "Since factory glass blocks some light on its own, a film labeled 25 percent can read darker once it is on. Ask us to check your glass before you pick a shade."
+      ]
+    },
+    {
+      "h2": "Commercial window tinting in Thibodaux",
+      "body": [
+        "We also install window film on site at businesses and homes across Lafourche Parish."
+      ],
+      "links": [
+        {
+          "href": "/services/residential-commercial-window-tinting",
+          "label": "Home and business window tinting"
+        }
       ]
     }
   ],
@@ -56,7 +68,7 @@ export const windowTintingThibodaux: ServicePageContent = {
     steps: [
       {
         name: 'Get a quote by phone',
-        text: 'Call (985) 258-1414 and tell us the vehicle, which windows you want done and whether there is old tint on it now.',
+        text: "Call (985) 258-1414 and tell us the vehicle and which windows you want done.",
       },
       {
         name: 'Drive it down LA-1',
@@ -91,10 +103,16 @@ export const windowTintingThibodaux: ServicePageContent = {
     },
     {
       "q": "Will 25 percent film pass in Thibodaux?",
-      "a": "A film labeled 25 percent can read below that once it is on factory glass. The law measures the two together. For passenger cars, Louisiana requires at least 25 percent light transmission on front and rear side windows and 12 percent on the back glass, with film and factory glass measured together. On trucks, SUVs and other multipurpose vehicles, the light-transmission rule does not apply behind the driver. See our Louisiana tint law guide for the full rules."
+      "a": "For passenger cars, Louisiana requires at least 25% light transmission on front and rear side windows and 12% on the back glass, with factory glass and film measured together. Trucks, SUVs and other multipurpose vehicles have no darkness limit behind the driver, though front doors still must meet 25%."
     }
   ],
-  related: ['window-tinting', 'louisiana-window-tint-law', 'ceramic-coating-thibodaux-la', 'auto-detailing'],
+  related: [
+    "window-tinting",
+    "louisiana-window-tint-law",
+    "ceramic-coating-thibodaux-la",
+    "auto-detailing",
+    "residential-commercial-window-tinting"
+  ],
   cta: {
     "h2": "Call for a Thibodaux tint quote",
     "body": "Call the shop at (985) 258-1414 with your car or truck details and what you want tinted. We will give you a price and a time to bring it down to Lockport."

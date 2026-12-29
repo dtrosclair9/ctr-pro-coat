@@ -1,50 +1,47 @@
 import type { ServicePageContent } from './types'
 
 export const residentialCommercialWindowTinting: ServicePageContent = {
+  absoluteTitle: true,
+  ctaMode: "call-first",
   slug: 'residential-commercial-window-tinting',
   kind: 'hub',
   service: 'Residential & Commercial Window Tinting',
-  metaTitle: 'Home & Commercial Window Tinting, Houma LA',
-  metaDescription: 'Home and business window tint installed on site across Lafourche and Terrebonne. Heat, glare and daytime privacy film from CTR Pro Coat. Call for a quote.',
+  metaTitle: "Residential & Commercial Window Tint | Houma & Thibodaux",
+  metaDescription: "On-site residential and commercial window tinting in Houma, Thibodaux and Lockport. Heat control, sun control and daytime privacy film. Call (985) 258-1414.",
   h1: 'Residential & Commercial Window Tinting in Houma, Thibodaux and Lockport',
   eyebrow: 'Home and business window film',
-  intro: 'We install window film on site at homes and businesses across Lafourche and Terrebonne. Film cuts glare and heat coming through the glass and adds daytime privacy. Call our Lockport shop about heat control, sun control or privacy film for your windows.',
+  intro: "We install residential and commercial window tint on site in Houma, Thibodaux, Lockport and across Lafourche and Terrebonne. Heat control, sun control and privacy film cut heat and glare through the glass, and privacy film makes it harder to see in during the day. Call (985) 258-1414 for a quote.",
   heroFacts: ['Installed on site', 'Homes, offices and storefronts', 'Lafourche and Terrebonne', 'Call for a quote'],
   sections: [
     {
-      h2: 'Cut the glare where you spend your day',
+      h2: "Residential window tinting in Houma and Thibodaux",
       body: [
-        'Afternoon sun through a living room window can make a screen hard to see and a favorite chair uncomfortable. At a business, the same glare can hit a desk or shine across a counter. Tell us which windows cause the problem and what time of day it happens.',
-        'Heat control and sun control film reduce heat and glare coming through the glass. The right choice depends on the windows and how you use the room. Film does not replace blinds or air conditioning, and the darkest look is not the only thing to consider.',
+        "West- and south-facing living rooms, sunrooms, patio doors and home offices take hours of direct Louisiana afternoon sun. Heat control and sun control film cut the heat and glare coming through the glass so rooms stay more comfortable without keeping blinds shut all day. Daytime privacy film also makes it harder to see in from the street while keeping daylight coming through."
       ],
     },
     {
       h2: 'Daytime privacy and what changes at night',
       body: [
         'Reflective film can give you privacy during daylight when it is brighter outside than inside. It can help keep a room open to daylight while making it harder to see in from the street.',
-        'At night, with the lights on inside, people outside can see in. Plan on blinds or curtains if you need privacy after dark. Explain how you use the room when you call, especially for bedrooms or offices that stay open late.',
+        "At night, with the lights on inside, people outside can see in. Plan on blinds or curtains if you need privacy after dark.",
       ],
     },
     {
-      h2: 'What to have ready when you call',
+      h2: "Get a window tint quote",
       body: [
-        'Start with your address and a rough window count. Sizes or photos help describe the job. Let us know which side gets afternoon sun and where heat, glare or privacy is the main concern.',
-        'Mention windows that are high up or hard to reach. Tell us if you know the glass type, including double-pane glass, or if there is already film on it. You do not need every answer before calling, but those details help with the quote.',
-      ],
-      bullets: ['Address in Lafourche or Terrebonne', 'Window count and sizes or photos', 'Which side gets afternoon sun', 'Rooms or work areas where glare is a problem', 'Glass type and any existing film, if known'],
-    },
-    {
-      h2: 'Questions to ask before choosing window film',
-      body: [
-        'Ask any installer which film type they recommend and why it fits your glass. Ask whether it is safe for the glass you have, including double-pane windows. Different glass and film combinations need different checks.',
-        'Ask what warranty applies to the film and labor, and get the terms before agreeing to the work. Ask how the film will look from inside and outside and how to clean it afterward. These questions help you compare quotes that may cover different work.',
+        "Call (985) 258-1414 with your address, approximate window count and the rooms or work areas you want tinted. Sizes or photos are helpful. Mention existing film, double-pane glass and windows that are hard to reach."
       ],
     },
     {
-      h2: 'Home and storefront glass follows different rules from a car',
+      h2: "Film for your existing glass",
       body: [
-        'Louisiana vehicle tint limits apply to vehicles, not homes or storefronts. A legal shade for a car is not the way to choose film for a living room or office.',
-        'For a property, focus on the glass type, the sunlight and how much privacy you need. If you also want a car tinted, see our auto tint page and Louisiana tint law guide for the vehicle rules.',
+        "Let us know if you have double-pane windows or film already on the glass. We'll tell you which film suits your windows and what warranty, if any, applies."
+      ],
+    },
+    {
+      h2: "Commercial window tinting in Thibodaux and Houma",
+      body: [
+        "Front glass on a storefront, waiting room or office along MLK Blvd, Canal Blvd or LA-1 bakes anyone near the window and puts harsh glare on counters and monitors. Sun control and heat control film cut that glare for staff and customers, and daytime privacy film adds privacy for street-facing offices without blocking your view out."
       ],
     },
   ],
@@ -53,25 +50,25 @@ export const residentialCommercialWindowTinting: ServicePageContent = {
     items: ['On-site installation across Lafourche and Terrebonne', 'Heat control and sun control film', 'Privacy film for daytime use', 'Homes, offices and storefronts'],
   },
   process: {
-    h2: 'Start with a call about your windows',
+    h2: "From quote to on-site installation",
     steps: [
-      { name: 'Describe the property', text: 'Call (985) 258-1414 with your address, window count and the areas where sun or glare is a problem.' },
-      { name: 'Ask about the film and glass', text: 'Have sizes or photos ready if available. Ask which film suits your glass and what coverage applies to the work.' },
-      { name: 'Discuss the quote and visit', text: 'We install on site. Call to discuss the scope, price and arrangements for your home or business.' },
+      { name: "Call with the basics", text: "Give us your address, roughly how many windows you want done and whether heat, glare or privacy is the main issue." },
+      { name: "Match the film and quote it", text: "We talk through your glass (including double-pane windows or existing film), recommend heat control, sun control or privacy film, and price the job." },
+      { name: "On-site install", text: "We come to your home or business in Houma, Thibodaux, Lockport or nearby to install the film." },
     ],
   },
   serviceArea: {
     h2: 'On-site window tint in Lafourche and Terrebonne',
-    body: 'We install home and business window film across Lafourche and Terrebonne, including Houma, Thibodaux and Lockport. Call the shop with your address and window details for a quote.',
+    body: "We travel from our Lockport shop to install residential and commercial window film across Houma, Bayou Cane, Gray, Thibodaux, Raceland, Mathews, Larose, Cut Off, Galliano and Golden Meadow.",
   },
   faqs: [
-    { q: 'Do you come to the home or business to install film?', a: 'Yes. We install home and business window film on site across Lafourche and Terrebonne. Call (985) 258-1414 with your address and window count to discuss the job.' },
-    { q: 'Does window film help with heat and glare?', a: 'Yes. Heat control and sun control film cut heat and glare coming through the glass. Tell us which side gets afternoon sun and where glare is a problem so we can discuss the film for those windows.' },
+    { q: 'Do you come to the home or business to install film?', a: "Yes. We install home and business window film on site across Lafourche and Terrebonne." },
+    { q: 'Does window film help with heat and glare?', a: "Yes. Heat control and sun control film cut heat and glare coming through the glass." },
     { q: 'Will privacy film keep people from seeing in at night?', a: 'Reflective film works for privacy in daylight when it is brighter outside. At night with the lights on inside, people can see in. Use blinds or curtains when you need privacy after dark.' },
-    { q: 'Can film be installed on double-pane glass?', a: 'Ask whether the proposed film is safe for your specific glass. Tell the installer if the windows are double-pane and provide any glass information you have before choosing a film.' },
+    { q: 'Can film be installed on double-pane glass?', a: "Double-pane and specialty glass need a film matched to that glass. Let us know about it when you call and we'll go over what fits before we quote." },
     { q: 'Does Louisiana car tint law apply to house windows?', a: 'No. Louisiana vehicle tint limits cover vehicles, not homes or storefronts. Film for a property should be chosen around its glass, sunlight and privacy needs.' },
-    { q: 'What should I have ready for a quote?', a: 'Have the address, window count and sizes or photos ready. Tell us which side gets afternoon sun, what rooms need help and whether you know the glass type. Call even if you do not have every detail yet.' },
+    { q: 'What should I have ready for a quote?', a: "The address, number of windows, glass type and access affect the quote. The “Get a window tint quote” section above covers the details." },
   ],
   related: ['window-tinting', 'window-tinting-houma-la', 'window-tinting-thibodaux-la', 'louisiana-window-tint-law'],
-  cta: { h2: 'Call about film for your home or business', body: 'Call (985) 258-1414 with your address and window count, or send a quote request with the areas you want tinted.' },
+  cta: { h2: 'Call about film for your home or business', body: "We install heat control, sun control and privacy film at homes, offices and storefronts across Lafourche and Terrebonne." },
 }

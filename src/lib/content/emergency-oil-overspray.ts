@@ -1,6 +1,7 @@
 import type { ServicePageContent } from './types'
 
 export const emergencyOilOverspray: ServicePageContent = {
+  ctaMode: "emergency",
   slug: 'emergency-oil-overspray-removal-louisiana',
   kind: 'statewide',
   service: 'Emergency Oil Overspray & Industrial Fallout Removal',
@@ -11,7 +12,7 @@ export const emergencyOilOverspray: ServicePageContent = {
   h1: 'Emergency Oil Overspray & Industrial Fallout Removal in Louisiana',
   eyebrow: 'Plant, refinery and shipyard parking lots',
   intro:
-    "CTR Pro Coat handles emergency oil overspray removal for vehicles that got hit in a Louisiana plant, refinery or yard parking lot. We clean oil mist, crude residue and industrial fallout off paint, glass, wheels and trim from our shop on LA-1 in Lockport. Safety managers, adjusters and employees from across South Louisiana can call the shop when a lot full of cars needs cleaning.",
+    "We handle emergency oil overspray removal for vehicles that got hit in a Louisiana plant, refinery or yard parking lot. We clean oil mist, crude residue and industrial fallout off paint, glass, wheels and trim from our shop on LA-1 in Lockport. Safety managers, adjusters and employees from across South Louisiana can call the shop when a lot full of cars needs cleaning.",
   heroFacts: [
     "Oil mist, crude residue and industrial fallout",
     "Worked a refinery lot of roughly 100 vehicles",
@@ -64,14 +65,14 @@ export const emergencyOilOverspray: ServicePageContent = {
     {
       "h2": "Why does speed matter with oil overspray on cars?",
       "body": [
-        "Speed matters because oil and overspray bond harder to clear coat the longer they sit, especially in heat and direct sun. Residue that comes off with a light clay in the first days can need machine polishing after a few hot weeks.",
+        "Speed matters because oil and overspray bond harder to clear coat the longer they sit, especially in heat and direct sun. Residue that cleans up easily in the first few days can bake into the clear coat after a few hot weeks and take heavier correction to remove.",
         "South Louisiana makes this worse. Plant lots are mostly open asphalt, and a parked truck's roof in July gets hot enough to bake residue into the finish. Calling early gives us more choices. We do not post a turnaround time here, because the schedule depends on the lot, so ask for it on the phone."
       ]
     },
     {
       "h2": "A refinery parking lot oil overspray job: roughly 100 vehicles",
       "body": [
-        "One emergency oil overspray job came after an incident at a Louisiana refinery left roughly 100 employee vehicles in the parking lot sprayed with oil. CTR Pro Coat worked that cleanup for about a month.",
+        "One emergency oil overspray job came after an incident at a Louisiana refinery left roughly 100 employee vehicles in the parking lot sprayed with oil. We worked that cleanup for about a month.",
         "For a lot full of employee vehicles, have the timing and vehicle availability ready when you call. Each owner may still need a ride to work, so those details matter when discussing a possible schedule.",
         "We keep the facility, the location and the details of the incident private. If you are a plant or claims contact and want to hear how a job that size runs, call Colin at the shop and ask."
       ]
@@ -91,34 +92,11 @@ export const emergencyOilOverspray: ServicePageContent = {
       ]
     },
     {
-      "h2": "What to have ready for the first call",
+      "h2": "Planning the cleanup",
       "body": [
-        "A lot full of vehicles takes planning. Have the details below ready so we can discuss what the cleanup may involve. Call (985) 258-1414 to ask about scheduling and get a quote."
-      ],
-      "subsections": [
-        {
-          "h3": "Vehicle count and timing",
-          "body": "Tell us roughly how many vehicles were affected, when the residue landed and when the vehicles may be available. Mention shift changes or other timing limits."
-        },
-        {
-          "h3": "Location and access rules",
-          "body": "Have the address ready. Tell us about gate restrictions, parking limits and who can answer questions about access. Ask where the work can be done."
-        },
-        {
-          "h3": "What landed on the vehicles",
-          "body": "Describe the material if you know it, how heavy it is and which surfaces it hit. Mention any cleaning that has already been attempted."
-        },
-        {
-          "h3": "Photos and a site contact",
-          "body": "Tell us whether photos are needed and what information your team needs with a quote. Have a contact ready for questions about the vehicles and site. Ask what the shop can provide."
-        }
-      ]
-    },
-    {
-      "h2": "Call us about on-site work",
-      "body": [
-        "Large jobs sometimes raise the question of working at your facility instead of bringing every vehicle to Lockport. Call us about on-site work and we will talk it through for your specific site, your access rules and the number of vehicles involved.",
-        "Pricing on fallout jobs depends on how many vehicles are involved, how heavy the residue is, how long it has been sitting and what surfaces it hit. Call (985) 258-1414 and we will work up a quote once we know what you are dealing with."
+        "We discuss where and when the work happens based on the vehicles, location and access rules.",
+        "Pricing on fallout jobs depends on how many vehicles are involved, how heavy the residue is, how long it has been sitting and what surfaces it hit.",
+        "Have any existing photos and a site contact’s name and number ready. Mention information your team needs with the cleanup quote. Tell us if your team needs photos with the quote."
       ]
     }
   ],
@@ -130,27 +108,27 @@ export const emergencyOilOverspray: ServicePageContent = {
       "What landed on the vehicles and when",
       "Which surfaces were affected",
       "Timing and vehicle availability",
-      "Whether photos are needed"
+      "Available photos and a site contact"
     ]
   },
   process: {
-    "h2": "What we ask about on the first call",
+    "h2": "How the cleanup goes",
     "steps": [
       {
-        "name": "Describe the incident",
-        "text": "Tell us what landed, when it happened and how many vehicles were affected."
+        "name": "Call with the incident details",
+        "text": "We use the incident details to discuss the cleanup and quote the work."
       },
       {
-        "name": "Explain the location",
-        "text": "Give us the address and any access rules. Ask where the cleanup can be done."
+        "name": "Plan where and when the work happens",
+        "text": "We agree on the location and schedule for the vehicles involved."
       },
       {
-        "name": "Discuss timing and information needed",
-        "text": "Tell us when vehicles may be available and whether photos are needed. Ask what the shop can provide for this job."
+        "name": "Clean the vehicles",
+        "text": "We clean the affected vehicles as agreed for the job."
       },
       {
-        "name": "Request a quote",
-        "text": "We quote the cleanup based on the vehicles and residue involved. Call to discuss the scope and schedule."
+        "name": "Return the vehicles",
+        "text": "We return the vehicles after cleanup."
       }
     ]
   },
@@ -173,7 +151,7 @@ export const emergencyOilOverspray: ServicePageContent = {
   },
   serviceArea: {
     h2: 'Our home base on Bayou Lafourche',
-    body: "CTR Pro Coat works out of 5609 LA-1 in Lockport, close to Larose, Cut Off, Galliano, Raceland, Mathews and Golden Meadow. The shop handles plant and refinery vehicles alongside our regular ceramic coating and detailing work.",
+    body: "We work out of 5609 LA-1 in Lockport, close to Larose, Cut Off, Galliano, Raceland, Mathews and Golden Meadow. We clean plant and refinery vehicles alongside our regular ceramic coating and detailing work.",
   },
   faqs: [
     {
@@ -182,7 +160,7 @@ export const emergencyOilOverspray: ServicePageContent = {
     },
     {
       "q": "Can industrial fallout be removed without repainting the car?",
-      "a": "In most cases industrial fallout comes off with washing, clay, safe solvents and polishing, with no repaint needed. Residue that has sat for weeks in the sun can etch the clear coat and require heavier correction. We look at the vehicle and tell you what we expect before we start."
+      "a": "Whether cleanup can avoid repainting depends on the residue and the condition of the finish. Call with what landed on the vehicle, when it happened and which surfaces were affected."
     },
     {
       "q": "What should I do if my car got hit with oil at a refinery or plant?",
@@ -198,11 +176,11 @@ export const emergencyOilOverspray: ServicePageContent = {
     },
     {
       "q": "What information should a plant or yard have ready?",
-      "a": "Have the vehicle count, address, what landed on the vehicles and the timing ready. Mention access rules and whether photos are needed. Call (985) 258-1414 to discuss the cleanup and a quote."
+      "a": "Have the vehicle count, address, what landed on the vehicles and the timing ready. Mention access rules and whether photos are available."
     },
     {
       "q": "Do you work on-site at plants in Louisiana?",
-      "a": "Call us about on-site work and we will talk through your facility, access rules and vehicle count. Some jobs make sense to bring to our Lockport shop, and some need a different plan. We decide that with you job by job."
+      "a": "Call us to discuss where the work can happen for your job. The location, access rules and vehicle count affect the plan."
     }
   ],
   related: [

@@ -44,7 +44,7 @@ export default function Footer() {
           </address>
           <p className="mt-3"><a href={site.phoneHref} className="font-bold text-white hover:underline">{site.phone}</a></p>
           <p className="mt-1"><a href={`mailto:${site.email}`} className="text-muted hover:text-white hover:underline">{site.email}</a></p>
-          <p className="mt-3 text-muted">Call <a href={site.phoneHref} className="link">{site.phone}</a> for shop hours</p>
+          <p className="mt-3 text-muted">Call for shop hours</p>
           <p className="mt-3"><a href={site.social.facebook} className="text-muted hover:text-white hover:underline" rel="noopener">Facebook</a></p>
         </div>
       </div>

@@ -14,7 +14,6 @@ import { titleFor, hrefFor } from '@/lib/content'
 export default function ServicePageView({ c }: { c: ServicePageContent }) {
   const keys = pagePhotos[c.slug] ?? []
   const [heroKey, sideKey, ...rest] = keys
-  const isEmergency = c.slug.startsWith('emergency')
   // Parent service slug for city pages (derived from the route, never from display text).
   const svc = c.kind === 'city' ? c.slug.replace(/-(houma|thibodaux)-la$/, '') : c.slug
   const area =
@@ -42,7 +41,7 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
         facts={c.heroFacts}
         price={c.price}
         photo={heroKey ? photos[heroKey] : undefined}
-        emergency={isEmergency}
+        ctaMode={c.ctaMode}
       />
 
       {/* Body sections: first section gets a side photo */}
@@ -95,7 +94,7 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
             <aside className="self-start border-y border-coal/25 py-6">
               <h3 className="h3">Our Lockport shop</h3>
               <address className="mt-3 not-italic">{site.address.street}<br />{site.address.city}, {site.address.state} {site.address.zip}</address>
-              <p className="mt-2">Call <a href={site.phoneHref} className="link">{site.phone}</a> for shop hours</p>
+              <p className="mt-2">Call for shop hours</p>
               <p className="mt-2"><a href={site.phoneHref} className="link font-bold">{site.phone}</a></p>
               <p className="mt-4"><a className="link" href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent('CTR Pro Coat, 5609 LA-1, Lockport, LA 70374')}`} rel="noopener">Get directions to the shop</a></p>
             </aside>
@@ -173,7 +172,7 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
       </section>
 
       <Faq faqs={c.faqs} heading={c.kind === 'city' && c.city ? `${titleFor(svc)} questions from ${c.city.name}` : `${titleFor(c.slug)} FAQ`} />
-      <CtaBand heading={c.cta.h2} body={c.cta.body} emergency={isEmergency} />
+      <CtaBand heading={c.cta.h2} body={c.cta.body} ctaMode={c.ctaMode} />
     </>
   )
 }

@@ -40,6 +40,7 @@ export type ServicePageContent = {
   faqs: FAQ[]
   /** slugs of related service/city pages (route segment after /services/) */
   related: string[]
+  ctaMode?: 'call-first' | 'emergency'
   cta: { h2: string; body: string }
 }
 

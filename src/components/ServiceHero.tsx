@@ -3,6 +3,7 @@ import Link from 'next/link'
 import Breadcrumbs, { type Crumb } from './Breadcrumbs'
 import { site } from '@/config/site'
 import type { Photo } from '@/lib/images'
+import type { ServicePageContent } from '@/lib/content/types'
 
 export default function ServiceHero(props: {
   crumbs: Crumb[]
@@ -13,12 +14,16 @@ export default function ServiceHero(props: {
   price?: { amount: string; label: string; note?: string }
   photo?: Photo
   caption?: string
-  emergency?: boolean
+  ctaMode?: ServicePageContent['ctaMode']
 }) {
-  const { crumbs, eyebrow, h1, intro, facts, price, photo, caption, emergency } = props
+  const { crumbs, eyebrow, h1, intro, facts, price, photo, caption, ctaMode } = props
   return (
     <section className="bg-paper">
-      <div className="wrap grid gap-10 py-12 md:py-16 lg:grid-cols-[1fr_360px] lg:items-center lg:gap-16">
+      <div className={`wrap grid gap-10 py-12 md:py-16 ${
+        photo
+          ? 'lg:grid-cols-[1fr_360px] lg:items-center lg:gap-16'
+          : 'lg:grid-cols-1'
+      }`}>
         <div>
           <Breadcrumbs items={crumbs} />
           <p className="label mt-8 flex items-center gap-3 text-red-dark">
@@ -35,10 +40,15 @@ export default function ServiceHero(props: {
             </div>
           )}
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-            {emergency ? (
+            {ctaMode === 'emergency' ? (
               <>
                 <a href={site.phoneHref} className="btn-red">Call About an Incident: {site.phone}</a>
                 <Link href="/contact?service=emergency" className="btn-ghost-light">Send Incident Details</Link>
+              </>
+            ) : ctaMode === 'call-first' ? (
+              <>
+                <a href={site.phoneHref} className="btn-red">Call the Shop: {site.phone}</a>
+                <Link href="/contact" className="btn-ghost-light">Request a quote</Link>
               </>
             ) : (
               <>

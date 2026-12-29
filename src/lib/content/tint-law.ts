@@ -8,13 +8,12 @@ export const tintLaw: GuideContent = {
   h1: 'Louisiana Window Tint Law (2025 Update)',
   eyebrow: 'Tint law guide',
   intro:
-    'Louisiana tint law allows 25 percent light transmission on the front side windows, 25 percent on the rear side windows and 12 percent on the rear window, with the film and factory glass measured together. The front side limit dropped from 40 percent to 25 percent on August 1, 2025. This page walks through each window, the reflectance limit, the windshield strip and the medical exemption, based on the statute itself.',
+    "For passenger cars, Louisiana requires at least 25% light transmission through the front and rear side windows and 12% through the back glass, counting film and glass together. The rear-window limits do not apply behind the driver on trucks, buses, trailers, motor homes or multipurpose passenger vehicles, including many SUVs.",
   updated: '2026-11-11',
   sections: [
     {
       h2: 'What is the legal tint limit in Louisiana in 2025?',
       body: [
-        'The legal tint limit in Louisiana is at least 25 percent light transmission on the front side windows and the side windows behind the driver, and at least 12 percent on the rearmost windows. The rule is in Louisiana Revised Statute 32:361.1, Subsection C.',
         'Light transmission is the share of light that makes it through the window. A higher number means lighter glass. So 25 percent tint lets a quarter of the light through, and anything that reads under 25 on a front door window is too dark for Louisiana roads.',
         'On top of the darkness limit, the statute caps luminous reflectance at 20 percent for all sun screening devices. That rules out the shiny, mirror-looking films you sometimes see on older vehicles.',
       ],
@@ -70,8 +69,8 @@ export const tintLaw: GuideContent = {
     h2: 'Louisiana tint law quick reference',
     rows: [
       { window: 'Front side windows', rule: 'At least 25% light transmission, film and glass combined' },
-      { window: 'Rear side windows', rule: 'At least 25% light transmission, film and glass combined' },
-      { window: 'Rear window', rule: 'At least 12% light transmission, film and glass combined' },
+      { window: "Rear side windows (passenger cars)", rule: 'At least 25% light transmission, film and glass combined' },
+      { window: "Rear window (passenger cars)", rule: 'At least 12% light transmission, film and glass combined' },
       { window: 'Windshield', rule: 'Strip across the top only, no more than 5 inches down, not red or amber' },
       { window: 'Reflectance (all film)', rule: 'No more than 20% luminous reflectance' },
       {

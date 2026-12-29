@@ -5,6 +5,9 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { site } from '@/config/site'
 import { ogImage } from '@/lib/schema'
+import { servicePages } from '@/lib/content'
+
+const callFirstPaths = servicePages.filter((page) => page.ctaMode === 'call-first').map((page) => `/services/${page.slug}`)
 
 const display = Libre_Franklin({ subsets: ['latin'], weight: ['600', '700', '800'], variable: '--font-display', display: 'swap' })
 const body = Source_Sans_3({ subsets: ['latin'], weight: ['400', '600', '700'], variable: '--font-body', display: 'swap' })
@@ -35,7 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
         <a href="#main" className="skip-link">Skip to main content</a>
-        <Header />
+        <Header callFirstPaths={callFirstPaths} />
         <main id="main">{children}</main>
         <Footer />
       </body>

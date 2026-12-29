@@ -6,14 +6,14 @@ export const boatCeramicCoating: ServicePageContent = {
   service: "Marine Ceramic Coating",
   metaTitle: "Boat & Marine Ceramic Coating in Lockport, LA",
   metaDescription:
-    "Boat ceramic coating in Lockport, LA for bass boats, bay boats and center consoles. Gelcoat oxidation removal and marine ceramic coating. Call for a quote.",
+    "Boat ceramic coating in Lockport, LA for bass boats, bay boats and center consoles. We compound oxidized gelcoat before coating. Call the shop for a quote.",
   h1: "Marine Ceramic Coating in Lockport, LA",
   eyebrow: "Boat ceramic coating",
   intro:
     "We coat bass boats, bay boats and center consoles at our Lockport shop, up LA-1 from the launches at Leeville, Port Fourchon and Grand Isle. Oxidized gelcoat gets compounded before coating. Call with your boat's size and condition to discuss the surfaces you want coated and get a quote.",
   heroFacts: [
     "Bass boats, bay boats and center consoles",
-    "Gelcoat oxidation removal",
+    "Oxidized gelcoat compounded before coating",
     "Call to confirm surfaces and coverage",
     "Trailer it to 5609 LA-1, Lockport"
   ],
@@ -37,7 +37,7 @@ export const boatCeramicCoating: ServicePageContent = {
         },
         {
           "h3": "Bay boats and center consoles",
-          "body": "Bay boats and center consoles spend plenty of time in salt and sun. Call with the boat's size and condition, and tell us which surfaces you want coated. We will confirm the scope with your quote."
+          "body": "Salt spray on the run back from Fourchon or Grand Isle bakes right into hull sides, gunwales and consoles. Coating those surfaces makes the post-trip wash-down much faster."
         },
         {
           "h3": "Different surfaces need different care",
@@ -56,7 +56,7 @@ export const boatCeramicCoating: ServicePageContent = {
       "h2": "Hull staining and the brown waterline",
       "body": [
         "Boats that sit in bayou water pick up a brown stain along the waterline and up the bow. Tannins from marsh water and minerals in the water cause it, and regular soap barely touches it.",
-        "Tell the shop about waterline stains when you call. Staining and oxidation are different problems, and a coating will not hide either one. Ask what prep is needed and which surfaces the quote covers."
+        "Let us know about waterline staining when you call. Stains and chalky oxidation need to be addressed before coating, since a coating will not hide them."
       ]
     },
     {
@@ -69,14 +69,13 @@ export const boatCeramicCoating: ServicePageContent = {
     {
       "h2": "How much does boat ceramic coating cost?",
       "body": [
-        "Boat ceramic coating is quoted per boat, so call (985) 258-1414 and tell us what you run. Our car and truck pricing does not carry over to boats, because the surfaces and prep are so different.",
-        "Length and beam help describe the amount of surface involved. Tell us how oxidized the gelcoat is and which areas you want coated. Ask about warranty coverage for boats when you call, and we will explain what applies."
+        "Boat coating is quoted by the boat. A 26-foot offshore center console takes a lot more time and product than an 18-foot bass boat, and heavy oxidation adds compounding time. Call (985) 258-1414 with your boat's length, beam, condition and the areas you want coated, and we will price it out and tell you what warranty coverage, if any, applies."
       ]
     },
     {
       "h2": "Bringing your boat to the shop",
       "body": [
-        "Boat coating is done at our shop, so trailer the boat to 5609 LA-1 in Lockport. Working inside keeps the hull out of the sun and wind while we compound and coat it. If your boat lives in the water, call us about on-site work and we can talk through it."
+        "Boat coating is done at our shop, so trailer the boat to 5609 LA-1 in Lockport. Working inside keeps the hull out of the sun and wind while we compound and coat it. If your boat lives in the water, call (985) 258-1414 to ask whether we can take the job."
       ]
     }
   ],
@@ -85,9 +84,7 @@ export const boatCeramicCoating: ServicePageContent = {
     "items": [
       "Bass boats, bay boats and center consoles",
       "Wash and decontaminate before shop inspection",
-      "Compound oxidized gelcoat before coating",
-      "Call to confirm which surfaces are included",
-      "Ask about warranty coverage for boats"
+      "Compound oxidized gelcoat before coating"
     ]
   },
   process: {
@@ -107,7 +104,7 @@ export const boatCeramicCoating: ServicePageContent = {
       },
       {
         "name": "Apply the coating",
-        "text": "We coat the surfaces agreed on for your boat. Call to discuss the scope before booking."
+        "text": "We apply the marine ceramic coating to the agreed hull and topside surfaces once the gelcoat is prepped."
       }
     ]
   },
@@ -138,7 +135,7 @@ export const boatCeramicCoating: ServicePageContent = {
     },
     {
       "q": "Do I have to bring my boat to the shop?",
-      "a": "Boat coating is done at our Lockport shop, so most owners trailer the boat to 5609 LA-1. Working indoors keeps sun and wind off the hull during compounding and coating. If your boat stays in the water, call us about on-site work."
+      "a": "Boat coating is done at our Lockport shop, so trailer the boat to 5609 LA-1. Working indoors keeps sun and wind off the hull during compounding and coating. If your boat stays in the water, call (985) 258-1414 to ask whether we can take the job."
     }
   ],
   related: [

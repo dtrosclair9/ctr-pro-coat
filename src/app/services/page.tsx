@@ -8,9 +8,17 @@ import { getServicePage } from '@/lib/content'
 
 export const metadata = pageMeta({
   title: 'Coating, Tint & Detailing in Lockport, LA',
-  description: 'Ceramic coating from $1,499 for a new small sedan, auto tint, home and business tint, and detailing. CTR Pro Coat on LA-1 in Lockport, LA. Call for a quote.',
+  description: 'Ceramic coating, auto and building tint, paint correction, detailing, boat coating, semi polishing and overspray removal in Lockport, LA. Call (985) 258-1414.',
   path: '/services',
 })
+
+const serviceDescriptions: Record<string, string> = {
+  'residential-commercial-window-tinting': 'On-site window film for homes, offices and storefronts across Houma, Thibodaux, Lockport and the Bayou Region. Heat control, sun control and daytime privacy film.',
+  'auto-detailing': 'Full interior and exterior detailing for cars, trucks and SUVs at our Lockport shop, plus car waxing for a quick boost of gloss.',
+  'boat-ceramic-coating': 'Marine ceramic coating for bass boats, bay boats and center consoles, with oxidized gelcoat compounded before coating. Just up LA-1 from Leeville, Port Fourchon and Grand Isle.',
+  'semi-truck-detailing-aluminum-polishing': 'Detailing and metal polishing for semi trucks and aluminum tanker trailers at our shop on LA-1. Call ahead so we have yard space ready for an oversized rig.',
+  'overspray-removal-louisiana': 'Paint mist, concrete splatter, road tar and spray foam removed from vehicles at our Lockport shop for car owners and contractors across Louisiana.',
+}
 
 export default function ServicesIndex() {
   const items = services.map((s) => ({ ...s, page: getServicePage(s.key) }))
@@ -39,7 +47,7 @@ export default function ServicesIndex() {
                 <span className="font-display text-2xl font-extrabold text-red-dark" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
                 <div>
                   <h2 className="h3 md:text-2xl"><Link href={s.href} className="hover:underline">{s.nav}</Link></h2>
-                  <p className="mt-2 max-w-2xl">{s.page?.intro}</p>
+                  <p className="mt-2 max-w-2xl">{serviceDescriptions[s.key] ?? s.page?.intro}</p>
                 </div>
                 <div className="md:text-right">
                   {s.page?.price ? <p className="font-semibold">From {s.page.price.amount} for a new small sedan</p> : <p className="font-semibold">Call for a quote</p>}

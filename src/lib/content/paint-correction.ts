@@ -53,7 +53,7 @@ export const paintCorrection: ServicePageContent = {
       "h2": "Scratches paint correction cannot remove",
       "body": [
         "Some scratches go too deep for polishing. If a scratch has cut through the clear coat into the color coat or down to primer, polishing cannot fix it, and that panel needs paint work from a body shop.",
-        "A scratch that catches your fingernail may be too deep to polish out completely. Call the shop to ask whether paint correction is suitable for the damage. The condition and thickness of the remaining clear coat matter.",
+        "A scratch that catches your fingernail is usually too deep to polish out completely. Bring it by the shop and we'll tell you whether polishing makes sense or it needs paint work.",
         "Clear coat is also only so thick. Removing too much of it to chase one deep scratch can leave a weak spot that fails later. Leaving a faint mark is safer than thinning the clear coat past what it can spare."
       ]
     },
@@ -102,7 +102,7 @@ export const paintCorrection: ServicePageContent = {
       },
       {
         "name": "Correct the paint",
-        "text": "We correct the finish within the limits of the paint. Scratches through the clear coat cannot be polished away."
+        "text": "We machine polish out swirls, haze and light scratches without thinning the clear coat past what is safe."
       },
       {
         "name": "Add coating if booked",

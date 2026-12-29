@@ -22,8 +22,8 @@ export const oversprayRemoval: ServicePageContent = {
     {
       "h2": "Paint overspray removal for car owners",
       "body": [
-        "A lot of paint overspray starts with a neighbor painting a house on a breezy day. A few days later you notice the car feels rough, or there is a haze of tiny colored dots across the hood and roof. That is paint overspray, and most of it can come off without a repaint.",
-        "Depending on the material, overspray usually comes off with clay, suitable solvents or polishing. Those are general methods, not a fixed sequence for every vehicle. Clear coat, glass and plastic can react differently, so the affected surface matters as much as the overspray itself."
+        "A lot of paint overspray starts with a neighbor painting a house on a breezy day. A few days later you notice the car feels rough, or there is a haze of tiny colored dots across the hood and roof.",
+        "Paint overspray can often come off clear coat and glass without repainting. Clear coat, glass and trim each react differently depending on what landed on them and how long it has cured."
       ]
     },
     {
@@ -43,8 +43,8 @@ export const oversprayRemoval: ServicePageContent = {
     {
       "h2": "What overspray removal can and cannot fix",
       "body": [
-        "Most overspray on painted surfaces and glass comes all the way off. Some materials are harder to clean than others.",
-        "Textured black plastic trim is the biggest problem area. Paint and foam settle into the grain, and some of it may stay no matter how carefully it is worked. Older single-stage paint, faded trim, rubber seals and soft convertible tops all have limits too. We look at the vehicle first and tell you what we expect to come out clean and what may not."
+        "The result depends on the material, the surface underneath and how long the overspray has cured.",
+        "Textured black plastic trim is the biggest problem area. Paint and foam settle into the grain, and some of it may stay no matter how carefully it is worked. Older single-stage paint, faded trim, rubber seals and soft convertible tops all have limits too."
       ]
     },
     {
@@ -94,7 +94,7 @@ export const oversprayRemoval: ServicePageContent = {
       },
       {
         "name": "Remove the overspray",
-        "text": "The work depends on the material and the surface underneath. Call to discuss the cleanup and any correction needed."
+        "text": "We remove the overspray with the method that suits the material and surface."
       },
       {
         "name": "Ask about coating",
@@ -125,7 +125,7 @@ export const oversprayRemoval: ServicePageContent = {
   faqs: [
     {
       "q": "Can paint overspray be removed without damaging the car?",
-      "a": "Paint overspray can often come off without repainting. Depending on the material, general removal methods include clay, suitable solvents or polishing. The finish and how long the overspray has been there affect the result. Call before trying to scrub it off."
+      "a": "Paint overspray can often come off without repainting. The finish and how long the overspray has been there affect the result. Call before trying to scrub it off."
     },
     {
       "q": "How do you get concrete overspray off a car?",
@@ -133,11 +133,11 @@ export const oversprayRemoval: ServicePageContent = {
     },
     {
       "q": "Will a car wash remove overspray?",
-      "a": "A car wash will not remove most overspray, because the specks are bonded to the paint and need clay, solvent or polish to come off. Automatic brushes can also drag the gritty specks across the finish. A gentle rinse is fine, but leave the rest to a shop."
+      "a": "A car wash will not remove most overspray because the specks are bonded to the paint, and automatic brushes can drag grit across the finish. A gentle rinse is fine, then leave removal to us."
     },
     {
       "q": "Can overspray be removed from textured plastic trim?",
-      "a": "Overspray can often be reduced on textured plastic trim, but some of it may stay in the grain. Paint and foam settle into the texture where clay and polish cannot reach well. We tell you before the job starts what we expect from your trim."
+      "a": "Overspray can often be reduced on textured plastic trim, but some of it may stay in the grain. Paint and foam settle into the texture and can be hard to reach."
     },
     {
       "q": "Who pays for overspray removal when a contractor caused it?",

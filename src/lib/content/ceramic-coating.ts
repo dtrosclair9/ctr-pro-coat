@@ -93,8 +93,7 @@ export const ceramicCoating: ServicePageContent = {
     {
       "h2": "RV ceramic coating",
       "body": [
-        "We coat RVs at the Lockport shop. We wash and decontaminate first, then bring the RV into the shop under the hexagon LED ceiling to inspect it. Correction comes next, followed by coating.",
-        "RV pricing and coverage are separate from our car, truck and SUV offer. Call (985) 258-1414 with the RV's length and condition for a price and to ask what coverage applies. Mention how it is stored and any dull or weathered areas."
+        "Motorhomes, fifth wheels and campers spend months in Louisiana sun and take a wall of lovebugs on every highway trip, leaving a huge surface to scrub. We ceramic coat RVs at our Lockport shop to make wash-downs easier and help the finish shed road grime. Because RV size and condition vary so much, RV pricing and warranty coverage are quoted separately from our car, truck and SUV offer. Call (985) 258-1414 with your RV's length, how it is stored and any dull or weathered spots for a quote."
       ]
     }
   ],
@@ -121,11 +120,11 @@ export const ceramicCoating: ServicePageContent = {
       },
       {
         "name": "Correct the paint",
-        "text": "We correct the paint before coating, addressing swirls and haze within the limits of the finish."
+        "text": "We correct the paint before coating to remove swirls and haze."
       },
       {
         "name": "Coat and cure",
-        "text": "We apply the coating after correction. Car, truck and SUV coatings carry a lifetime warranty with yearly maintenance. Call for RV coverage details."
+        "text": "We coat the paint, glass, trim and wheel faces. Car, truck and SUV coatings carry a lifetime warranty with yearly maintenance. RV coverage is quoted separately."
       }
     ]
   },
@@ -144,7 +143,7 @@ export const ceramicCoating: ServicePageContent = {
     },
     {
       "q": "Does your ceramic coating come with a warranty?",
-      "a": "Car, truck and SUV ceramic coatings carry a lifetime warranty with yearly maintenance. Bring the vehicle back once a year for that service to keep coverage active. Call to ask what the warranty covers. RV and boat coverage must be discussed separately."
+      "a": "Car, truck and SUV ceramic coatings carry a lifetime warranty with yearly maintenance. Bring the vehicle back once a year for that service to keep coverage active. Call to ask what the warranty covers. RV and boat coatings are quoted separately, so call us for pricing and warranty details."
     },
     {
       "q": "Do I need paint correction before ceramic coating?",

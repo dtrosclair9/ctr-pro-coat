@@ -21,19 +21,8 @@ export const autoDetailing: ServicePageContent = {
     {
       "h2": "Interior car detailing",
       "body": [
-        "Mud from boots, spilled drinks and damp air can leave a cab looking tired. We offer full interior detailing at the shop on LA-1. Call with the vehicle and the areas you want addressed to confirm what the job includes.",
-        "Seat materials and the age of a stain affect what cleaning can do. Worn fabric, cracked surfaces and permanent discoloration may still show after a detail. Describe those concerns when you call so the quote fits your vehicle."
+        "We offer full interior detailing at our Lockport shop. For a quote, include your vehicle, seat material and any stains or problem areas. Ask about specific treatments before booking. Worn fabric, cracks and permanent discoloration may remain after cleaning."
       ],
-      "subsections": [
-        {
-          "h3": "Tell us about the interior",
-          "body": "Mention the seat material, the overall condition and any areas you are worried about. Photos can help explain a spot that is hard to describe over the phone."
-        },
-        {
-          "h3": "Ask about specific work",
-          "body": "If you need a particular treatment, ask before booking. A full detail does not mean every repair or cleaning method is included. Call (985) 258-1414 to confirm the scope."
-        }
-      ]
     },
     {
       "h2": "Work trucks and job site vehicles",
@@ -58,22 +47,21 @@ export const autoDetailing: ServicePageContent = {
     {
       "h2": "Exterior car detailing",
       "body": [
-        "Road film, rain and coastal air leave dirt across the outside of a vehicle. Full exterior detailing is available at CTR Pro Coat. Call with the vehicle and the areas that need attention so we can confirm the work and price.",
+        "Road film, rain and coastal air leave dirt across the outside of a vehicle. We offer full exterior detailing at our Lockport shop. Call with the vehicle and the areas that need attention so we can confirm the work and price.",
         "Cleaning and correcting paint are different jobs. A wash can remove dirt, but swirls and light scratches may need paint correction. If the finish still looks dull when it is clean, ask which service makes sense before booking."
       ]
     },
     {
       "h2": "Car waxing in Lockport",
       "body": [
-        "We offer car waxing for a quick boost of gloss and protection. Call the shop with your vehicle and paint condition for a quote. Wax can be a useful choice when you want a fresh finish without booking a ceramic coating.",
-        "Wax does not remove scratches or repair damaged paint. If the finish is dull or swirled, ask about paint correction. For longer protection, ask about ceramic coating and the care it needs."
+        "We wax cars, trucks and SUVs at our Lockport shop. Wax adds gloss and helps water bead, but it won't take out swirl marks or scratches. If the paint looks dull or swirled, paint correction is the fix, and ceramic coating is the step up for longer protection."
       ]
     },
     {
-      "h2": "Full detail as prep for ceramic coating",
+      "h2": "Exterior prep before ceramic coating",
       "body": [
         "Ceramic coating starts with a clean exterior. We wash and decontaminate first, bring the vehicle into the shop under the hexagon LED ceiling to inspect it, then correct the paint before coating.",
-        "If coating is your goal, tell us when you call. Full interior detailing is a separate need from preparing the paint for a coating. We can discuss what you want inside and out and quote the work."
+        "Interior detailing is separate from coating prep. If you want both, include the interior work in your quote request."
       ]
     },
     {
@@ -98,8 +86,7 @@ export const autoDetailing: ServicePageContent = {
       "Full interior detailing",
       "Full exterior detailing",
       "Car waxing",
-      "Semi truck and aluminum tanker detailing and polishing",
-      "Call to confirm specific treatments and what your quote includes"
+      "Semi truck and aluminum tanker detailing and polishing"
     ]
   },
   process: {
@@ -133,8 +120,8 @@ export const autoDetailing: ServicePageContent = {
       "a": "Call (985) 258-1414 and describe the condition inside and out. Tell us about any stains or damage so we can discuss what cleaning may address and quote the work."
     },
     {
-      "q": "Should I ask about a specific interior treatment before booking?",
-      "a": "Yes. Mention the seat material and the problem you want addressed. Ask what work is available for that surface and what the quote includes before arranging a drop-off."
+      "q": "Can you get stains out of my seats?",
+      "a": "It depends on the stain, the seat material and how long it has set. Tell us what you're dealing with when you call and we'll give you an honest answer before we quote."
     },
     {
       "q": "Do you detail semi trucks?",
@@ -150,7 +137,7 @@ export const autoDetailing: ServicePageContent = {
     },
     {
       "q": "Do you offer car waxing in Lockport?",
-      "a": "Yes. We offer car waxing for a quick boost of gloss and protection. Call with your vehicle for a quote. For longer protection, ask about ceramic coating."
+      "a": "Yes. We wax cars, trucks and SUVs at our Lockport shop. Call (985) 258-1414 with your vehicle for a price."
     }
   ],
   related: [

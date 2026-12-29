@@ -11,7 +11,7 @@ export const ceramicCoatingThibodaux: ServicePageContent = {
   h1: 'Ceramic Coating in Thibodaux, LA',
   eyebrow: 'Up the bayou from our Lockport shop',
   intro:
-    "Thibodaux drivers come down Bayou Lafourche to our Lockport shop for ceramic coating that can handle cane season. CTR Pro Coat ceramic coats trucks, cars and SUVs from Thibodaux and the rest of upper Lafourche Parish. A coated finish makes harvest mud, oak sap and lovebugs a lot easier to wash off.",
+    "Thibodaux drivers come down Bayou Lafourche to our Lockport shop for ceramic coating that can handle cane season. We ceramic coat trucks, cars and SUVs from Thibodaux and the rest of upper Lafourche Parish. A coated finish makes harvest mud, oak sap and lovebugs a lot easier to wash off.",
   price: {
     "amount": "$1,499",
     "label": "Starting at",

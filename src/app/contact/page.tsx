@@ -43,7 +43,7 @@ export default function ContactPage() {
             <div className="border-t-2 border-coal pt-5">
               <h2 className="h3">Call the shop</h2>
               <p className="mt-2"><a href={site.phoneHref} className="font-display text-2xl font-bold hover:underline">{site.phone}</a></p>
-              <p className="mt-1">Call <a href={site.phoneHref} className="link">{site.phone}</a> for shop hours</p>
+              <p className="mt-1">Call for shop hours</p>
             </div>
             <div className="border-t-2 border-coal pt-5">
               <h2 className="h3">Visit</h2>
