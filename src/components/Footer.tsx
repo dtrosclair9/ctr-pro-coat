@@ -17,7 +17,7 @@ export default function Footer() {
           <h2 className="font-display text-lg font-bold">Services</h2>
           <ul className="mt-4 space-y-2">
             {services.map((s) => (
-              <li key={s.key}><Link href={s.href} className="text-muted hover:text-white hover:underline">{s.nav}</Link></li>
+              <li key={s.key}><Link href={s.href} className="inline-block py-1 text-muted hover:text-white hover:underline">{s.nav}</Link></li>
             ))}
           </ul>
         </div>
@@ -26,13 +26,13 @@ export default function Footer() {
           <ul className="mt-4 space-y-2">
             {cityPages.map((c) => (
               <li key={c.slug}>
-                <Link href={`/services/${c.slug}`} className="text-muted hover:text-white hover:underline">
+                <Link href={`/services/${c.slug}`} className="inline-block py-1 text-muted hover:text-white hover:underline">
                   {c.service === 'ceramic-coating' ? 'Ceramic Coating' : 'Window Tinting'} in {c.city}
                 </Link>
               </li>
             ))}
-            <li><Link href="/louisiana-window-tint-law" className="text-muted hover:text-white hover:underline">Louisiana Tint Law</Link></li>
-            <li><Link href="/gallery" className="text-muted hover:text-white hover:underline">Gallery</Link></li>
+            <li><Link href="/louisiana-window-tint-law" className="inline-block py-1 text-muted hover:text-white hover:underline">Louisiana Tint Law</Link></li>
+            <li><Link href="/gallery" className="inline-block py-1 text-muted hover:text-white hover:underline">Gallery</Link></li>
           </ul>
         </div>
         <div>
