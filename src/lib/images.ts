@@ -1,4 +1,4 @@
-// Real CTR Pro Coat job photos (Facebook-saved, 414x414). Every alt describes what is
+// Real CTR Pro Coat job photos. Shots where the coating-brand wall sign is legible were removed 2026-12-29 (Colin: never name the brand) (Facebook-saved, 414x414). Every alt describes what is
 // actually in frame (checked on an EXIF-corrected contact sheet, 2026-11-11).
 // Display rule: never render one of these wider than ~420 CSS px.
 export type Photo = { src: string; alt: string }
@@ -7,29 +7,21 @@ const p = (file: string, alt: string): Photo => ({ src: `/images/work/${file}.jp
 
 export const photos = {
   ctrVan: p('ctr-pro-coat-wrapped-van', 'CTR Pro Coat work van with the red and black ceramic coating wrap'),
-  corvetteHex: p('red-corvette-c8-hex-bay', 'Red C8 Corvette under the hexagon light ceiling at CTR Pro Coat in Lockport'),
   corvetteOutdoor: p('red-corvette-c8-front-outdoor', 'Front of a red C8 Corvette parked outside the CTR Pro Coat shop'),
   mustangHex: p('blue-mustang-gt-hex-bay', 'Blue Ford Mustang GT in the CTR Pro Coat bay with the honeycomb lights reflected in the paint'),
   mustangHood: p('blue-mustang-hood-honeycomb', 'Close view of a blue Mustang hood reflecting the hexagon ceiling lights'),
-  cadillacGrille: p('black-cadillac-ct5-grille', 'Front grille of a black Cadillac CT5 sedan inside the CTR Pro Coat shop'),
   cadillacRear: p('black-cadillac-ct5-rear', 'Rear view of a black Cadillac CT5 with glossy paint under the shop lights'),
   blackFender: p('black-wheel-fender-gloss', 'Glossy black front fender and wheel with honeycomb light reflections'),
-  f250Front: p('black-f250-front-hex', 'Front of a black Ford F-250 Super Duty reflecting the hexagon light ceiling'),
   f250Side: p('black-f250-side-hex', 'Black Ford F-250 Super Duty on the checkered shop floor at CTR Pro Coat'),
   blackHood: p('black-hood-honeycomb-reflection', 'Black hood with a full honeycomb reflection from the shop light ceiling'),
   redHood: p('red-hood-honeycomb-reflection', 'Red hood showing a sharp hexagon light reflection after coating'),
-  silveradoFront: p('white-silverado-hd-front', 'Front grille of a white Chevrolet Silverado HD in the CTR Pro Coat bay'),
   silveradoOutdoor: p('white-silverado-hd-outdoor', 'White Chevrolet Silverado HD parked outside the shop on LA-1'),
   redSilverado: p('red-silverado-outdoor', 'Red Chevrolet Silverado pickup parked outside the CTR Pro Coat building'),
-  yukonHex: p('grey-yukon-hex-bay', 'Grey GMC Yukon under the hexagon lights at CTR Pro Coat'),
-  tahoeHex: p('grey-suburban-hex-bay', 'Grey Chevrolet SUV with honeycomb reflections across the hood and windshield'),
   blueTruck: p('blue-truck-front-reflection', 'Dark blue Ford with the honeycomb ceiling reflected across the paint'),
-  blueHood: p('blue-hood-closeup-reflection', 'Close view of deep blue paint reflecting the hexagon shop lights'),
   blackDoor: p('black-door-panel-reflection', 'Black door panel and mirror reflecting the hexagon light ceiling'),
   whitePanel: p('white-panel-reflection', 'White hood and fender with the honeycomb light pattern reflected in the clear coat'),
   porscheRear: p('white-porsche-rear-quarter', 'Rear quarter of a white Porsche Panamera in the CTR Pro Coat bay'),
   porscheSide: p('white-porsche-panamera-side', 'Side of a white Porsche Panamera under the hexagon lights'),
-  redPorsche: p('red-porsche-hex-bay', 'Red Porsche in the CTR Pro Coat shop with honeycomb reflections on the fender'),
   rangeRover: p('white-range-rover-hex-bay', 'White Range Rover Sport inside the CTR Pro Coat shop'),
   tesla: p('red-tesla-hex-bay', 'Red Tesla Model Y in the CTR Pro Coat bay with hexagon reflections on the hood'),
   challenger: p('red-challenger-hex-bay', 'Red Dodge Challenger on the checkered shop floor at CTR Pro Coat'),
@@ -76,14 +68,14 @@ export type PhotoKey = keyof typeof photos
 
 /** Per-page photo sets. Order = render order. No page repeats a photo inside its own set. */
 export const pagePhotos: Record<string, PhotoKey[]> = {
-  home: ['corvetteHex', 'blackHood', 'bulletWide', 'mustangHex', 'redHood', 'blackjackHull', 'f250Front', 'semiChrome', 'porscheSide'],
-  'ceramic-coating': ['redHood', 'f250Front', 'mustangHood', 'cadillacGrille', 'yukonHex', 'porscheRear'],
-  'ceramic-coating-houma-la': ['silveradoFront', 'blackFender', 'rangeRover', 'challengerFront', 'cadillacSuv'],
-  'ceramic-coating-thibodaux-la': ['redSilverado', 'tahoeHex', 'whitePanel', 'tesla', 'superDuty'],
+  home: ['tesla', 'blackHood', 'bulletWide', 'mustangHex', 'redHood', 'blackjackHull', 'f250Side', 'semiChrome', 'porscheSide'],
+  'ceramic-coating': ['redHood', 'f250Side', 'mustangHood', 'cadillacRear', 'superDuty', 'porscheRear'],
+  'ceramic-coating-houma-la': ['silveradoOutdoor', 'blackFender', 'rangeRover', 'challengerFront', 'cadillacSuv'],
+  'ceramic-coating-thibodaux-la': ['redSilverado', 'challenger', 'whitePanel', 'tesla', 'superDuty'],
   'window-tinting': ['blackSuvGlass', 'cadillacSuv', 'blackSuvSide', 'lincoln'],
-  'window-tinting-houma-la': ['blackSuvOutdoor', 'cadillacRear', 'silverSuvGlass', 'yukonHex', 'rangeRover'],
-  'window-tinting-thibodaux-la': ['blackDoor', 'silveradoOutdoor', 'bmw', 'tahoeHex', 'porscheSide'],
-  'paint-correction': ['blueHood', 'blueTruck', 'blackDoor', 'whitePanel', 'redPorsche'],
+  'window-tinting-houma-la': ['blackSuvOutdoor', 'cadillacRear', 'silverSuvGlass', 'lincoln', 'rangeRover'],
+  'window-tinting-thibodaux-la': ['blackDoor', 'silveradoOutdoor', 'bmw', 'cadillacSuv', 'porscheSide'],
+  'paint-correction': ['mustangHood', 'blueTruck', 'blackDoor', 'whitePanel', 'blackHood'],
   'auto-detailing': ['truckFloor', 'genesisInterior', 'escaladeInterior', 'tanSeats', 'dashSeats', 'semiWheel'],
   'boat-ceramic-coating': ['bulletDecal', 'blackjackHull', 'seacatHull', 'mercury', 'sportsmanHull', 'tracker', 'yamaha'],
   'overspray-removal-louisiana': ['whitePanel', 'f250Side', 'challenger', 'blackFender', 'corvetteOutdoor'],
@@ -91,9 +83,9 @@ export const pagePhotos: Record<string, PhotoKey[]> = {
 }
 
 export const galleryPhotos: PhotoKey[] = [
-  'corvetteHex', 'mustangHex', 'blackHood', 'bulletWide', 'f250Front', 'redHood', 'blackjackHull', 'porscheSide',
-  'cadillacGrille', 'semiChrome', 'yukonHex', 'bulletDecal', 'challengerFront', 'genesisInterior', 'rangeRover',
-  'seacatHull', 'blueTruck', 'tesla', 'mercury', 'lincoln', 'peterbilt', 'redPorsche', 'tanker', 'sportsmanHull',
-  'silveradoFront', 'tahoeHex', 'escaladeInterior', 'yamaha', 'bmw', 'cadillacSuv', 'semiWheel', 'blackjackConsole',
+  'challenger', 'mustangHex', 'blackHood', 'bulletWide', 'f250Side', 'redHood', 'blackjackHull', 'porscheSide',
+  'cadillacRear', 'semiChrome', 'superDuty', 'bulletDecal', 'challengerFront', 'genesisInterior', 'rangeRover',
+  'seacatHull', 'blueTruck', 'tesla', 'mercury', 'lincoln', 'peterbilt', 'porscheRear', 'tanker', 'sportsmanHull',
+  'silveradoOutdoor', 'mustangHood', 'escaladeInterior', 'yamaha', 'bmw', 'cadillacSuv', 'semiWheel', 'blackjackConsole',
   'corvetteOutdoor', 'tracker', 'whitePanel', 'utv',
 ]

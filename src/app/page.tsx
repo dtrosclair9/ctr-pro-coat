@@ -154,7 +154,7 @@ export default function Home() {
             <Link href="/gallery" className="font-semibold text-white underline underline-offset-4">View the full gallery</Link>
           </div>
           <ul className="mt-10 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4">
-            {(['corvetteHex', 'blackHood', 'cadillacGrille', 'mustangHex', 'blackjackHull', 'porscheSide', 'semiChrome', 'genesisInterior'] as PhotoKey[]).map((k) => (
+            {(['tesla', 'blackHood', 'bmw', 'mustangHex', 'blackjackHull', 'porscheSide', 'semiChrome', 'genesisInterior'] as PhotoKey[]).map((k) => (
               <li key={k} className="max-w-[300px]">
                 <Sq k={k} size={300} />
               </li>
