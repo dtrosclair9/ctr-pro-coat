@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import Reviews from '@/components/Reviews'
+import { pageReviews } from '@/lib/reviews'
 import Schema from '@/components/Schema'
 import Faq from '@/components/Faq'
 import CtaBand from '@/components/CtaBand'
@@ -105,25 +107,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PROCESS */}
-      <section className="section bg-white" aria-labelledby="process-h">
-        <div className="wrap">
-          <h2 id="process-h" className="h2">{home.process.h2}</h2>
-          <p className="mt-4 max-w-2xl">{home.process.intro}</p>
-          <ol className="mt-10 grid border-t-2 border-coal md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-            {home.process.steps.map((s, i) => (
-              <li key={s.name} className="border-b border-coal/20 py-6 lg:border-b-0">
-                <span className="font-display text-2xl font-extrabold text-red-dark" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-                <h3 className="h3 mt-2">{s.name}</h3>
-                <p className="mt-2 text-[16px]">{s.text}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
+      <Reviews items={pageReviews.home} />
 
       {/* WHY */}
-      <section className="section bg-paper" aria-labelledby="why-h">
+      <section className="section bg-white" aria-labelledby="why-h">
         <div className="wrap">
           <span className="rule-red" aria-hidden="true" />
           <h2 id="why-h" className="h2 mt-5 max-w-3xl">{home.why.h2}</h2>

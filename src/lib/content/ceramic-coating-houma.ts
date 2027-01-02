@@ -35,7 +35,7 @@ export const ceramicCoatingHouma: ServicePageContent = {
       "h2": "Ceramic coating for Houma offshore trucks and tow rigs",
       "body": [
         "A lot of trucks in Houma do two jobs. During the week it sits at a heliport or a dock lot, and on days off it pulls a bay boat down to the water. Both are hard on paint. A ceramic coated finish sheds water and grime better, so salt, bird droppings and launch mud rinse off with a lot less scrubbing.",
-        "We also coat bay boats, bass boats and center consoles. Oxidized gelcoat gets compounded before coating. Call with the boat's size and condition for a separate quote and ask about warranty coverage for boats."
+        "We also coat bay boats, bass boats and center consoles. Oxidized gelcoat gets compounded before coating. Call (985) 258-1414 with your boat's size and condition for a quote."
       ]
     }
   ],

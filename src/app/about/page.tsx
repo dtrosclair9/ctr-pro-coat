@@ -1,6 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import Breadcrumbs from '@/components/Breadcrumbs'
+import Reviews from '@/components/Reviews'
+import { pageReviews } from '@/lib/reviews'
 import Schema from '@/components/Schema'
 import Faq from '@/components/Faq'
 import CtaBand from '@/components/CtaBand'
@@ -59,6 +61,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <Reviews items={pageReviews.about} />
       <Faq faqs={faqs} heading="About the shop" />
       <CtaBand heading="Bring your vehicle by the shop" body="Call (985) 258-1414 with what you drive and what you want done, and we will give you a price and a day." />
     </>

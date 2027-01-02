@@ -4,6 +4,8 @@ import ServiceHero from './ServiceHero'
 import Faq from './Faq'
 import CtaBand from './CtaBand'
 import PhotoRow from './PhotoRow'
+import Reviews from '@/components/Reviews'
+import { pageReviews } from '@/lib/reviews'
 import Schema from './Schema'
 import { serviceSchema } from '@/lib/schema'
 import { photos, pagePhotos } from '@/lib/images'
@@ -145,6 +147,8 @@ export default function ServicePageView({ c }: { c: ServicePageContent }) {
           </div>
         </div>
       </section>
+
+      {pageReviews[c.slug] && <Reviews items={pageReviews[c.slug]} />}
 
       <PhotoRow keys={rest} heading="From the shop floor" dark />
 

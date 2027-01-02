@@ -20,46 +20,24 @@ export const home = {
     "h2": "What we do at the Lockport shop",
     "body": "Ceramic coating, auto tint, paint correction, detailing, marine coating, rig polishing and overspray removal at our Lockport shop on LA-1. Home and business tint is installed on site."
   },
-  process: {
-    "h2": "How a ceramic coating job goes",
-    "intro": "Here is the order a ceramic coating job runs in at our Lockport shop.",
-    "steps": [
-      {
-        "name": "Wash and decontaminate",
-        "text": "We wash and decontaminate the exterior before it comes into the shop for inspection."
-      },
-      {
-        "name": "Inspect the paint",
-        "text": "With the exterior clean, we bring the vehicle into the shop under the hexagon LED ceiling to check for swirls, scratches and water spots."
-      },
-      {
-        "name": "Correct the finish",
-        "text": "Machine polishing takes out the swirls and haze the coating would otherwise lock in."
-      },
-      {
-        "name": "Apply the coating",
-        "text": "The coating goes on the paint, glass, trim and wheel faces. Car, truck and SUV coatings carry a lifetime warranty with yearly maintenance."
-      }
-    ]
-  },
   why: {
     "h2": "Why people bring their vehicles to CTR Pro Coat",
     "items": [
       {
-        "h3": "A bay lit for paint work",
-        "body": "Our bay has a full hexagon LED ceiling. Every swirl and scratch shows under it, so we can see exactly what the paint needs before it gets corrected and coated."
+        "h3": "Paint corrected before it's coated",
+        "body": "We wash and decontaminate, inspect the paint under our hexagon LED ceiling, then machine polish out the swirls and haze. Then the coating goes on."
       },
       {
         "h3": "A posted starting price",
         "body": "Our ceramic coating services start at $1,499. That includes the glass, trim and wheel faces."
       },
       {
-        "h3": "Built for South Louisiana weather",
-        "body": "Lovebugs, live oak sap and salt air can leave a mess on clear coat. A coating makes washing easier and helps the paint shed water and grime. It still needs regular cleaning."
+        "h3": "Easier washing in South Louisiana",
+        "body": "Lovebugs, live oak sap and salt air are hard on paint. A coating helps it shed water and grime, so cleanup takes a lot less scrubbing."
       },
       {
         "h3": "Boats and big rigs welcome",
-        "body": "We coat bass boats, bay boats and center consoles, and we polish and detail semi trucks and tankers. Give the shop a call first on anything oversized so there is room for it."
+        "body": "We coat bass boats, bay boats and center consoles, and we polish and detail semi trucks and tankers. Call ahead on anything oversized so we have room ready."
       }
     ]
   },
@@ -74,7 +52,7 @@ export const home = {
   },
   area: {
     "h2": "Serving Lafourche and Terrebonne from Lockport",
-    "body": "The shop is at 5609 LA-1, right on Bayou Lafourche. Thibodaux and Houma are each about 20 miles away, and South Lafourche from Larose to Golden Meadow is a short drive down the bayou."
+    "body": "The shop is at 5609 LA-1, right on Bayou Lafourche, a short drive down LA-1 from Raceland. Thibodaux and Houma are each about 20 miles away, and South Lafourche from Larose to Golden Meadow is a short drive down the bayou."
   },
   faqs: [
     {
@@ -83,11 +61,11 @@ export const home = {
     },
     {
       "q": "What does the lifetime ceramic coating warranty require?",
-      "a": "Car, truck and SUV ceramic coatings carry a lifetime warranty with yearly maintenance at the shop. Call to ask what coverage applies to an RV or boat before booking."
+      "a": "Car, truck and SUV ceramic coatings carry a lifetime warranty with yearly maintenance. Bring your vehicle back to our Lockport shop once a year for that service and your warranty stays active."
     },
     {
       "q": "Do I need paint correction before a ceramic coating?",
-      "a": "Most vehicles need some correction before coating. A coating locks in whatever is on the paint, so swirls and haze get polished out first. We also do paint correction on its own if you just want the gloss back."
+      "a": "Yes, and it's part of every coating job. A coating locks in whatever is on the paint, so swirls and haze get polished out first. We also do paint correction on its own if you just want the gloss back."
     },
     {
       "q": "How dark can I tint my windows in Louisiana?",

@@ -51,7 +51,7 @@ export const oversprayRemoval: ServicePageContent = {
       "h2": "Contractors: call us to quote the cleanup",
       "body": [
         "Painters, concrete crews, striping crews and spray foam installers sometimes find out about overspray from an angry phone call. If your job put overspray on a customer's or a neighbor's vehicle, get it looked at before anyone tries to wash it off. Fresh overspray usually takes less work to remove than overspray that has cured for weeks.",
-        "Vehicle owners, contractors and adjusters can call us for a cleanup quote. Tell us the material involved, when it landed and how many vehicles were affected. We quote the cleaning work."
+        "Vehicle owners and contractors can call (985) 258-1414 for a cleanup quote. Tell us the material involved, when it landed and how many vehicles were affected."
       ]
     },
     {
@@ -63,7 +63,7 @@ export const oversprayRemoval: ServicePageContent = {
     {
       "h2": "What does overspray removal cost in Louisiana?",
       "body": [
-        "Overspray removal is priced per vehicle after we see it, because the job changes so much from one car to the next. The type of material, how long it has been on, how much of the vehicle it covers and what surfaces it hit all move the price. A few paint specks on a hood take far less time than a truck covered in cured concrete. Call (985) 258-1414 with the details and we will give you a number."
+        "Overspray removal is priced per vehicle after we see it, because the job changes so much from one car to the next. The type of material, how long it has been on, how much of the vehicle it covers and what surfaces it hit all move the price. A few paint specks on a hood take far less time than a truck covered in cured concrete. Call (985) 258-1414 with the details and we'll set a time to look at it and give you a price."
       ]
     }
   ],
@@ -141,7 +141,7 @@ export const oversprayRemoval: ServicePageContent = {
     },
     {
       "q": "Who pays for overspray removal when a contractor caused it?",
-      "a": "That depends on who caused it and their coverage, and it's between you and them. We quote the cleanup; call with the details."
+      "a": "That's between you and the contractor. We can quote the cleanup for either one of you. Call (985) 258-1414 and tell us what landed on the vehicle and when."
     },
     {
       "q": "Do you remove overspray from boats?",

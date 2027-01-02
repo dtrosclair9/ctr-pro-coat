@@ -10,32 +10,51 @@ export const autoDetailing: ServicePageContent = {
   h1: "Auto Detailing in Lockport, LA",
   eyebrow: "Interior and Exterior Car Detailing",
   intro:
-    "Bring your car, truck or SUV to our Lockport shop for full interior and exterior detailing. Tell us what needs attention and what shape the vehicle is in so we can quote the work. We also offer car waxing and detailing for big rigs.",
+    "Get your car, truck or SUV cleaned up inside and out at our shop on LA-1 in Lockport. We detail daily drivers, family SUVs, work trucks and big rigs, and we can add a coat of wax for extra gloss. Call (985) 258-1414 or book online.",
   heroFacts: [
-    "Interior and exterior detailing",
+    "Full interior and exterior detailing",
     "Cars, trucks, SUVs and semis",
-    "Car waxing available",
-    "Shop on LA-1 in Lockport"
+    "Car waxing for added gloss",
+    "5609 LA-1 in Lockport"
   ],
   sections: [
     {
       "h2": "Interior car detailing",
       "body": [
-        "We offer full interior detailing at our Lockport shop. For a quote, include your vehicle, seat material and any stains or problem areas. Ask about specific treatments before booking. Worn fabric, cracks and permanent discoloration may remain after cleaning."
-      ],
-    },
-    {
-      "h2": "Work trucks and job site vehicles",
-      "body": [
-        "A work truck may carry road film outside and dirt tracked into the cab. Tell us how you use it and what needs the most attention. Full interior and exterior detailing is available at the Lockport shop.",
-        "If several trucks need work, call with the vehicle count and condition of each one. Ask about the schedule before arranging drop-offs. Different trucks may need different work, even when they belong to the same fleet."
+        "Wet boots, job site dirt, spilled drinks and dog hair add up fast down here. Our full interior detail gets your cab clean again, whether it's a family SUV or the truck you live out of all week.",
+        "One customer called after hours with an interior emergency. Colin took the call and had it done first thing the next morning."
       ]
     },
     {
-      "h2": "Big rigs and semi trucks are welcome",
+      "h2": "Exterior car detailing",
       "body": [
-        "We detail and polish semi trucks and aluminum tanker trailers at our shop on LA-1. Call ahead so we can make room for an oversized rig.",
-        "Tell us the truck or trailer type, its condition and what you want polished. The semi truck and tanker page below has more information on aluminum care and what to have ready for a quote."
+        "Road film, lovebugs and salt air build up on anything that runs LA-1. A full exterior detail gets that grime off and leaves the outside looking like you take care of it.",
+        "Still see swirls or haze once it's clean? That's what paint correction is for. We machine polish the paint to bring the gloss back."
+      ],
+      "links": [
+        { "href": "/services/paint-correction", "label": "Paint correction and polishing" }
+      ]
+    },
+    {
+      "h2": "Car waxing in Lockport",
+      "body": [
+        "Wax gives your car, truck or SUV more gloss and makes water bead up on the paint. Add it to your exterior detail. If you want protection that lasts longer than wax, step up to ceramic coating."
+      ],
+      "links": [
+        { "href": "/services/ceramic-coating", "label": "Ceramic coating from $1,499" }
+      ]
+    },
+    {
+      "h2": "Work truck and fleet detailing",
+      "body": [
+        "Work trucks haul mud into the carpet and road film down the doors. We detail them inside and out at our Lockport shop.",
+        "Got several trucks? Call (985) 258-1414 with how many you have and what shape they're in. We'll price them and set up a schedule."
+      ]
+    },
+    {
+      "h2": "Semi truck and tanker detailing",
+      "body": [
+        "We detail and polish semi trucks and aluminum tanker trailers right here on LA-1. Call ahead with the size of your rig so we have room ready."
       ],
       "links": [
         {
@@ -45,38 +64,22 @@ export const autoDetailing: ServicePageContent = {
       ]
     },
     {
-      "h2": "Exterior car detailing",
+      "h2": "Auto detailing for Raceland drivers",
       "body": [
-        "Road film, rain and coastal air leave dirt across the outside of a vehicle. We offer full exterior detailing at our Lockport shop. Call with the vehicle and the areas that need attention so we can confirm the work and price.",
-        "Cleaning and correcting paint are different jobs. A wash can remove dirt, but swirls and light scratches may need paint correction. If the finish still looks dull when it is clean, ask which service makes sense before booking."
+        "Raceland is a short run up LA-1 from the shop. Bring us your daily driver or work truck for an interior detail, an exterior detail or both. You can also book window tint or a ceramic coating at the same shop."
       ]
     },
     {
-      "h2": "Car waxing in Lockport",
+      "h2": "Keeping your interior clean in South Louisiana humidity",
       "body": [
-        "We wax cars, trucks and SUVs at our Lockport shop. Wax adds gloss and helps water bead, but it won't take out swirl marks or scratches. If the paint looks dull or swirled, paint correction is the fix, and ceramic coating is the step up for longer protection."
-      ]
-    },
-    {
-      "h2": "Exterior prep before ceramic coating",
-      "body": [
-        "Ceramic coating starts with a clean exterior. We wash and decontaminate first, bring the vehicle into the shop under the hexagon LED ceiling to inspect it, then correct the paint before coating.",
-        "Interior detailing is separate from coating prep. If you want both, include the interior work in your quote request."
-      ]
-    },
-    {
-      "h2": "Keeping a car interior clean in Bayou Region humidity",
-      "body": [
-        "Damp air is the reason a detailed interior can start smelling musty again. Wet boots, a soaked floor mat after a rainstorm, or a towel left on the back seat will hold moisture in a closed cab for days in our summers.",
-        "Pull wet mats out and let them dry in the sun before they go back in. Rubber all-weather mats help a lot in work trucks, because mud and water stay in the mat instead of soaking into the carpet. Crack the windows in a covered spot when you can, and clean up spills before the heat bakes them in.",
-        "If you haul a dog, a washable seat cover helps keep hair off the upholstery. Clean the cover regularly so dirt does not work its way into the fabric."
+        "Damp air is why a clean interior can start smelling musty again. Pull wet mats out and dry them in the sun before they go back in. Rubber mats help in work trucks because the mud and water stay in the mat instead of the carpet.",
+        "If you haul a dog, a washable seat cover keeps the hair off your upholstery."
       ]
     },
     {
       "h2": "How much does auto detailing cost in Lockport?",
       "body": [
-        "Detailing is priced by the vehicle and its condition. Call (985) 258-1414 for a quote. Tell us what you drive, how it is used and which areas need attention.",
-        "Ask what the quote includes before booking. A compact daily driver and a large work truck may need different work. Semis and tanker trailers are quoted separately, so mention the size of the rig when you call."
+        "The price depends on the size of your vehicle, the shape it's in and whether you want the inside, the outside or both. Call (985) 258-1414 with your year, make and model for a quote. Semis and tanker trailers are quoted by the rig."
       ]
     }
   ],
@@ -90,19 +93,19 @@ export const autoDetailing: ServicePageContent = {
     ]
   },
   process: {
-    "h2": "Booking a detail at our shop",
+    "h2": "How to book your detail",
     "steps": [
       {
-        "name": "Tell us about the vehicle",
-        "text": "Call with the year, make and model. Describe the condition inside and out and any areas you want addressed."
+        "name": "Call or book online",
+        "text": "Give us your year, make and model and tell us what shape it's in."
       },
       {
-        "name": "Confirm the work",
-        "text": "Ask which services fit your vehicle, what the quote includes and how to arrange drop-off and pickup."
+        "name": "Get your price",
+        "text": "Pick interior, exterior or both, and add wax if you want more gloss."
       },
       {
-        "name": "Bring it to Lockport",
-        "text": "Detailing takes place at our shop at 5609 LA-1. Call ahead for an oversized truck or trailer so we can make room."
+        "name": "Drop it off on LA-1",
+        "text": "Bring it to 5609 LA-1 in Lockport. Driving something oversized? Call ahead so we have room ready."
       }
     ]
   },
@@ -113,27 +116,27 @@ export const autoDetailing: ServicePageContent = {
   faqs: [
     {
       "q": "What is included in a full auto detail?",
-      "a": "We offer full interior and exterior detailing. Call with your vehicle and the areas you want addressed to confirm the specific work included in your quote."
+      "a": "A full detail covers the inside and the outside of your vehicle. You can also book interior only or exterior only, and add wax for more gloss."
     },
     {
-      "q": "Can you clean a heavily soiled work truck?",
-      "a": "Call (985) 258-1414 and describe the condition inside and out. Tell us about any stains or damage so we can discuss what cleaning may address and quote the work."
+      "q": "Can you clean a really dirty work truck?",
+      "a": "Yes. Work trucks are a regular part of what we do. Call (985) 258-1414, tell us what you drive and how bad it is, and we'll quote it."
     },
     {
       "q": "Can you get stains out of my seats?",
-      "a": "It depends on the stain, the seat material and how long it has set. Tell us what you're dealing with when you call and we'll give you an honest answer before we quote."
+      "a": "A lot depends on the stain, the seat material and how long it's been there. Tell us what you're dealing with at (985) 258-1414 and we'll give you a straight answer."
     },
     {
       "q": "Do you detail semi trucks?",
-      "a": "Yes. We detail and polish semi trucks and aluminum tanker trailers at the Lockport shop. Call ahead with the type and size of the rig so we can make room."
+      "a": "Yes. We detail and polish semi trucks and aluminum tanker trailers at our Lockport shop. Call ahead with the type and size of your rig so we have room ready."
     },
     {
       "q": "How much does car detailing cost?",
-      "a": "Call (985) 258-1414 for a quote. Vehicle size, condition and the work you want affect the price. Semi trucks and tanker trailers are quoted separately."
+      "a": "It depends on the size of your vehicle, its condition and whether you want the inside, the outside or both. Call (985) 258-1414 with your year, make and model for a quote."
     },
     {
       "q": "Should I get a detail before ceramic coating?",
-      "a": "Tell us you want a coating when you call. Coating prep follows this order: wash and decontaminate, inspect in the shop under the hexagon LED ceiling, correct, then coat. Ask separately about any interior detailing you need."
+      "a": "You don't need to book a separate exterior detail. Every ceramic coating starts with a wash and decontamination, then paint correction. Want the inside cleaned at the same time? Add an interior detail to your quote."
     },
     {
       "q": "Do you offer car waxing in Lockport?",
@@ -148,7 +151,7 @@ export const autoDetailing: ServicePageContent = {
     "semi-truck-detailing-aluminum-polishing"
   ],
   cta: {
-    h2: "Book a detail at our Lockport shop",
-    body: "Call (985) 258-1414 or use the contact form to set up a time. Tell us what you drive and what shape the inside is in, and we will quote it.",
+    h2: "Get your vehicle cleaned up",
+    body: "Call (985) 258-1414 or book online. Tell us what you drive and what shape it's in, and we'll quote your detail.",
   },
 }

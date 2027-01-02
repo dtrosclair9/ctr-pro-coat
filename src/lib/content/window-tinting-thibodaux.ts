@@ -23,7 +23,7 @@ export const windowTintingThibodaux: ServicePageContent = {
       "Thibodaux runs along both banks of Bayou Lafourche, with LA-1 on one side and LA-308 on the other. If you live off Canal Boulevard or near downtown on St. Mary Street, you already know how much of your driving is short trips in full sun with the windows rolled up and the A/C fighting to keep up.",
       "Nicholls State brings in students and faculty who park in open lots all day while they are in class. A car parked there through a September afternoon comes back with seats too hot to sit on. Staff and visitors at Thibodaux Regional deal with the same thing, and so does anybody who commutes from Thibodaux to work in Raceland or Houma.",
       "Fall adds sugar cane harvest to the mix. From roughly October into the winter, cane trucks and tractors share LA-1 and LA-308 with everyone else, traffic slows to a crawl behind them, and the low afternoon sun hits right in your eyes heading west. Tint cuts that glare while you wait to get around a loaded cane trailer.",
-      "Our shop at 5609 LA-1 in Lockport is about 20 miles south of Thibodaux. Take LA-1 or LA-308 down the bayou through Raceland and you are here in about 25 minutes. It is a straight drive with no interstate. Call to confirm drop-off and pickup arrangements before heading down."
+      "Our shop at 5609 LA-1 in Lockport is about 20 miles south of Thibodaux. Take LA-1 or LA-308 down the bayou through Raceland and you are here in about 25 minutes. It is a straight drive with no interstate. Call (985) 258-1414 and we'll set up your drop-off."
     ]
   },
   sections: [
@@ -31,7 +31,7 @@ export const windowTintingThibodaux: ServicePageContent = {
       "h2": "Car window tinting for Nicholls students and first cars",
       "body": [
         "Heading to class at Nicholls or commuting through Thibodaux? Tell us where the sun hits you on the drive and which windows you want tinted.",
-        "For a vehicle parked in an open campus lot, ask about heat and glare control at a legal shade. Darker film does not always mean better heat control. Call to ask which films we install for your vehicle."
+        "If your car sits in an open campus lot all day, go with a film made to reject heat. It can keep the cab cooler in a lighter, legal shade, so you don't have to go as dark as you might think."
       ]
     },
     {
@@ -95,7 +95,7 @@ export const windowTintingThibodaux: ServicePageContent = {
     },
     {
       "q": "Can you tint a Nicholls student car that already has old tint?",
-      "a": "If your vehicle already has tint, call before booking and we'll tell you what it needs."
+      "a": "Tell us which windows have old film and what shape it's in when you call (985) 258-1414. We'll tell you what we can do and set up a drop-off time."
     },
     {
       "q": "Does tint help with glare during cane season on LA-1?",
@@ -103,7 +103,7 @@ export const windowTintingThibodaux: ServicePageContent = {
     },
     {
       "q": "Will 25 percent film pass in Thibodaux?",
-      "a": "For passenger cars, Louisiana requires at least 25% light transmission on front and rear side windows and 12% on the back glass, with factory glass and film measured together. Trucks, SUVs and other multipurpose vehicles have no darkness limit behind the driver, though front doors still must meet 25%."
+      "a": "Not always. Your factory glass already blocks some light, and Louisiana measures the glass and film together. Passenger cars need at least 25% light transmission on the front and rear side windows and 12% on the back glass. Trucks and SUVs need 25% on the front doors, with no limit behind the driver. We pick the film with your factory glass in mind."
     }
   ],
   related: [

@@ -23,23 +23,23 @@ export const windowTintingHouma: ServicePageContent = {
       "Houma drivers sit in a lot of stop-and-go sun. Martin Luther King Boulevard backs up at lunch and again after work, and West Park Avenue on Hwy 24 is a slow crawl past the shopping centers between Bayou Cane and downtown. When your truck idles at those lights in August with the sun beating through the driver window, the cab heats up fast.",
       "A big share of Terrebonne works on the water or in the oil patch. People drive out to the fab yards and shipyards around the Port of Terrebonne and the Houma-Terrebonne Airport, and offshore crews leave trucks parked for a full hitch. Folks in Bayou Blue, Gray and Schriever put serious miles on their vehicles just getting to work and back. A vehicle that sits outside for two weeks bakes the dash, the seats and anything left on the console.",
       "From most of Houma, our shop at 5609 LA-1 in Lockport is around 20 miles away, usually about 25 to 30 minutes depending on your route and the traffic. Some people come across through Bayou Blue and pick up LA-1 along Bayou Lafourche, and others take US-90 to Raceland and head south on LA-1.",
-      "Call before making the drive from Houma to confirm drop-off and pickup arrangements. Tell us which windows you want tinted and whether there is film on them now."
+      "Call (985) 258-1414 to set up your drop-off. Tell us which windows you want tinted and whether there is film on them now."
     ]
   },
   sections: [
     {
       "h2": "Window tinting for Houma commutes and long hitches",
       "body": [
-        "On the drive from Houma to Fourchon or a job site, glare and heat through the side glass can make the trip uncomfortable. Think about those two concerns when you ask about film, rather than picking a shade only by how dark it looks.",
-        "Film performance varies by product. Ask about heat control at a legal shade and how the film works with your factory glass. Call to ask which films we install for your vehicle.",
-        "For a truck parked through an offshore hitch, tint does not replace shade or basic interior care. Avoid leaving heat-sensitive items on the dash and ask which film suits the way you use your vehicle."
+        "The drive from Houma to Fourchon or a job site puts the sun right in your side glass. Good window film cuts that heat and glare, so the A/C catches up faster and the ride is easier on your eyes.",
+        "Darker doesn't always mean cooler. A film made to reject heat can do more in a lighter, legal shade. Tell us how you use your truck and we'll help you pick the right one.",
+        "If your truck sits in a lot through an offshore hitch, tint helps there too. Quality film blocks most UV, and UV is what fades dashes and cracks leather."
       ]
     },
     {
       "h2": "Legal car window tinting for Terrebonne Parish drivers",
       "body": [
         "For passenger cars, Louisiana requires at least 25 percent light transmission on front and rear side windows and 12 percent on the back glass, with film and factory glass measured together. On trucks, SUVs and other multipurpose vehicles, the light-transmission rule does not apply behind the driver. See our Louisiana tint law guide for the full rules.",
-        "Because the reading includes your glass, the film has to be picked with your glass in mind. Ask us to check your windows before you settle on a shade, so a stop on Martin Luther King Boulevard or West Park Avenue does not turn into a tint ticket."
+        "Because the reading includes your glass, we pick the film with your glass in mind. That keeps you legal on Martin Luther King Boulevard, West Park Avenue and everywhere else you drive."
       ]
     },
     {
@@ -69,7 +69,7 @@ export const windowTintingHouma: ServicePageContent = {
     "steps": [
       {
         "name": "Call and book a drop-off",
-        "text": "Tell us your vehicle and the windows you want tinted. Call to confirm drop-off and pickup arrangements before making the trip."
+        "text": "Tell us your vehicle and the windows you want tinted. We'll set your drop-off and pickup times before you make the trip."
       },
       {
         "name": "Drop it off on LA-1",
@@ -96,11 +96,11 @@ export const windowTintingHouma: ServicePageContent = {
     },
     {
       "q": "Can I leave my truck for the day while I work in Houma?",
-      "a": "Call (985) 258-1414 before booking to confirm drop-off and pickup arrangements. Tell us when you need the truck back so we can discuss the schedule."
+      "a": "Call (985) 258-1414 and tell us when you need the truck back. We'll set up a drop-off and pickup that works with your schedule."
     },
     {
       "q": "What tint is a good fit for a truck parked outside during an offshore hitch?",
-      "a": "Ask about heat control and glare at a legal shade. Film performance varies, and a darker shade does not always mean better heat control. Call to ask which films we install for your vehicle."
+      "a": "Go with a film made to reject heat, in a legal shade. Heat rejection matters more than how dark it looks, and quality film blocks most of the UV that fades your dash and seats."
     },
     {
       "q": "Do Houma police use the same tint rules as the rest of Louisiana?",
@@ -116,6 +116,6 @@ export const windowTintingHouma: ServicePageContent = {
   ],
   cta: {
     "h2": "Book a tint drop-off from Houma",
-    "body": "Call (985) 258-1414 with your vehicle and the windows you want tinted. We will quote the job and discuss drop-off and pickup at the Lockport shop."
+    "body": "Call (985) 258-1414 with your vehicle and the windows you want tinted. We'll quote the job and set up your drop-off in Lockport."
   },
 }

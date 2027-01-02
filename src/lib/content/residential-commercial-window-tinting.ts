@@ -6,7 +6,7 @@ export const residentialCommercialWindowTinting: ServicePageContent = {
   slug: 'residential-commercial-window-tinting',
   kind: 'hub',
   service: 'Residential & Commercial Window Tinting',
-  metaTitle: "Residential & Commercial Window Tint | Houma & Thibodaux",
+  metaTitle: "Residential & Commercial Window Tint | Lockport & Houma",
   metaDescription: "On-site residential and commercial window tinting in Houma, Thibodaux and Lockport. Heat control, sun control and daytime privacy film. Call (985) 258-1414.",
   h1: 'Residential & Commercial Window Tinting in Houma, Thibodaux and Lockport',
   eyebrow: 'Home and business window film',
@@ -35,7 +35,7 @@ export const residentialCommercialWindowTinting: ServicePageContent = {
     {
       h2: "Film for your existing glass",
       body: [
-        "Let us know if you have double-pane windows or film already on the glass. We'll tell you which film suits your windows and what warranty, if any, applies."
+        "Let us know if you have double-pane windows or film already on the glass. We'll tell you which film suits your windows."
       ],
     },
     {
@@ -67,7 +67,7 @@ export const residentialCommercialWindowTinting: ServicePageContent = {
     { q: 'Will privacy film keep people from seeing in at night?', a: 'Reflective film works for privacy in daylight when it is brighter outside. At night with the lights on inside, people can see in. Use blinds or curtains when you need privacy after dark.' },
     { q: 'Can film be installed on double-pane glass?', a: "Double-pane and specialty glass need a film matched to that glass. Let us know about it when you call and we'll go over what fits before we quote." },
     { q: 'Does Louisiana car tint law apply to house windows?', a: 'No. Louisiana vehicle tint limits cover vehicles, not homes or storefronts. Film for a property should be chosen around its glass, sunlight and privacy needs.' },
-    { q: 'What should I have ready for a quote?', a: "The address, number of windows, glass type and access affect the quote. The “Get a window tint quote” section above covers the details." },
+    { q: 'What should I have ready for a quote?', a: "Your address, a rough window count and which rooms or work areas you want tinted. Tell us about double-pane glass, old film or hard-to-reach windows too. Call (985) 258-1414 and we'll quote it." },
   ],
   related: ['window-tinting', 'window-tinting-houma-la', 'window-tinting-thibodaux-la', 'louisiana-window-tint-law'],
   cta: { h2: 'Call about film for your home or business', body: "We install heat control, sun control and privacy film at homes, offices and storefronts across Lafourche and Terrebonne." },

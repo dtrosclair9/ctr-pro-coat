@@ -54,11 +54,17 @@ export const windowTinting: ServicePageContent = {
       ]
     },
     {
+      "h2": "Window tinting near Raceland",
+      "body": [
+        "Our shop is down LA-1 from Raceland, so you don't have to drive to Houma or Thibodaux for tint. Call (985) 258-1414 with your vehicle and the windows you want done. We'll help you pick a legal shade and install the film indoors."
+      ]
+    },
+    {
       "h2": "How long to wait before rolling your windows down",
       "body": [
         "Keep the windows up for a few days while the film cures; we'll tell you how long when you pick up.",
         "A little haze or small water pockets can appear while film cures. Weather and the film itself affect how long that takes. If you see peeling, bubbling or a spot that concerns you, call the shop before trying to fix it.",
-        "Ask when it is safe to clean the inside glass. Use a soft towel and a cleaner suitable for window film, and avoid scraping at the edges."
+        "When you clean the inside glass, use a soft towel and a cleaner suitable for window film, and avoid scraping at the edges."
       ]
     }
   ],
@@ -105,7 +111,7 @@ export const windowTinting: ServicePageContent = {
     },
     {
       "q": "Is ceramic tint worth it over regular tint?",
-      "a": "Ceramic films can offer heat control in a lighter shade, but performance varies by product. Compare the film specifications and your budget, rather than shade alone. Call to ask which films we install for your vehicle."
+      "a": "If a cooler cab is your main goal, yes. A film made to reject heat can keep the cab cooler in a lighter, legal shade, so you don't have to go darker to feel it. Call (985) 258-1414 with what you drive and we'll recommend a film for your budget."
     },
     {
       "q": "How much does window tinting cost in Lockport, LA?",
@@ -121,11 +127,11 @@ export const windowTinting: ServicePageContent = {
     },
     {
       "q": "Do you check that my tint is legal?",
-      "a": "Ask us to check your glass when you call or drop the vehicle off. Louisiana reads legal tint as film and factory glass together, so the shade has to account for your glass. We can talk through which shade makes sense before the film goes on."
+      "a": "Yes. Louisiana measures the film and your factory glass together, so we account for both when we help you pick a shade."
     },
     {
       "q": "Can you remove old, bubbled or purple tint?",
-      "a": "If your vehicle already has old tint on the glass, call (985) 258-1414 before booking and we will tell you whether we can take the job."
+      "a": "Tell us about the old film when you call (985) 258-1414. Let us know which windows have it and what shape it's in, and we'll tell you what we can do."
     }
   ],
   related: [
